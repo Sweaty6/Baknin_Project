@@ -4,9 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#174c36">
-  <meta name="description" content="Отзывы об аграрных университетах: источники, тональность и темы студенческого опыта.">
+  <meta name="description" content="Сравните аграрные вузы по отзывам об учёбе, практике и общежитиях. Составьте вопросы для приёмной комиссии.">
   <meta name="baknin-base" content="/Baknin_Project/">
   <title>Анализ отзыва — АГРО / ОТЗЫВЫ</title>
+  <link rel="icon" type="image/x-icon" href="/Baknin_Project/static/favicon.ico">
   <link rel="stylesheet" href="/Baknin_Project/static/style.css">
   
   <script src="/Baknin_Project/static/pages-nlp.js" defer></script>
@@ -19,8 +20,8 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="/Baknin_Project/" aria-label="АГРО / ОТЗЫВЫ — главная">
-        <span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><path d="M18 30V11M18 21C9 21 7 15 8 9c7 0 10 5 10 12ZM18 15c0-7 5-11 11-11 1 7-3 11-11 11Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        <span>АГРО<span class="brand-slash"> / </span>ОТЗЫВЫ<span class="brand-caption">Университет глазами студентов</span></span>
+        <img class="brand-symbol" src="/Baknin_Project/static/brand.png" width="43" height="43" alt="">
+        <span>АГРО<span class="brand-slash"> / </span>ОТЗЫВЫ</span>
       </a>
       <nav class="main-nav" aria-label="Основная навигация">
         <a href="/Baknin_Project/" >Университеты</a>
@@ -32,24 +33,36 @@
   </header>
   <main id="main"><noscript><div class="container browser-note">Включите JavaScript в браузере, чтобы загрузить каталог, использовать фильтры и анализировать отзывы.</div></noscript>
 <section class="container page-section">
-  <div class="page-heading"><span class="eyebrow">ОТ ТЕКСТА К СМЫСЛУ</span><h1>Что стоит за отзывом?</h1><p>Проверьте тональность текста и посмотрите, какие стороны студенческой жизни в нём упоминаются.</p></div>
+  <div class="page-heading"><h1>Разбор отзыва о вузе</h1><p>Если вы выбираете аграрный вуз, вставьте отзыв, чтобы понять, что автор хвалит или критикует. Укажите его оценку, чтобы сопоставить звёзды с тональностью текста.</p></div>
   <div class="analysis-grid">
     <form id="analysis-form" class="panel analysis-editor">
       <div class="editor-heading"><label for="analysis-text">Текст отзыва</label><span id="text-counter">0 / 5 000</span></div>
       <textarea id="analysis-text" name="text" rows="12" maxlength="5000" required placeholder="Вставьте отзыв об университете…" aria-describedby="analysis-hint"></textarea>
       <p id="analysis-hint" class="field-hint">Анализ выполняется в вашем браузере. Текст не отправляется на сервер анализа и не добавляется в каталог отзывов.</p>
+      <div class="field">
+        <label for="analysis-rating">Оценка автора отзыва</label>
+        <select id="analysis-rating" name="rating" aria-describedby="analysis-rating-hint">
+          <option value="">Без оценки</option>
+          <option value="1">1 из 5</option>
+          <option value="2">2 из 5</option>
+          <option value="3">3 из 5</option>
+          <option value="4">4 из 5</option>
+          <option value="5">5 из 5</option>
+        </select>
+        <p id="analysis-rating-hint" class="field-hint">Укажите звёзды из источника, если они есть. Для сравнения 1–2 звезды означают отрицательную оценку, 3 — нейтральную, 4–5 — положительную.</p>
+      </div>
       <div class="editor-actions"><button id="analysis-submit" class="button button-primary" type="submit">Проанализировать <span aria-hidden="true">→</span></button><button class="button button-quiet" type="reset">Очистить</button></div>
     </form>
     <div id="analysis-result" class="panel analysis-output" aria-live="polite" aria-busy="false">
-      <div class="analysis-placeholder"><span class="outline-leaf" aria-hidden="true">✳</span><h2>У каждого текста<br>есть оттенки.</h2><p>Здесь появятся тональность, обнаруженные темы и объяснение результата.</p><span class="placeholder-label">Начните с текста отзыва слева</span></div>
+      <div class="analysis-placeholder"><h2>Результат анализа</h2><p>Вставьте отзыв, чтобы увидеть тональность, темы и сопоставление со звёздами, если они указаны.</p></div>
     </div>
   </div>
-  <div class="quiet-note"><span aria-hidden="true">ⓘ</span><p>Сарказм, сравнения и смешанные впечатления могут быть распознаны неверно. Результат — подсказка для чтения, а не подтверждённая оценка качества университета.</p></div>
+  <div class="quiet-note"><span aria-hidden="true">ⓘ</span><p>Анализ может ошибаться на сарказме, сравнениях и смешанных впечатлениях. Перед выбором вуза прочитайте исходный отзыв и сравните его с другими мнениями на ту же тему.</p></div>
 </section>
 </main>
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong>АГРО / ОТЗЫВЫ</strong><p>Больше контекста для осознанного выбора.</p></div>
+      <div><strong>АГРО / ОТЗЫВЫ</strong></div>
       <p class="footer-note">Автоматический анализ может ошибаться.<br>Читайте сами отзывы и проверяйте их источники.</p>
       <a class="text-link" href="/Baknin_Project/methodology">Принципы и ограничения <span aria-hidden="true">→</span></a>
       <a class="text-link" href="/Baknin_Project/launch">Как опубликовать сайт →</a>

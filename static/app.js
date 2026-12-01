@@ -129,7 +129,7 @@
     if (item.short_name && item.full_name && item.short_name !== item.full_name) card.append(node('p', 'card-full-name', item.full_name));
     const stats = node('div', 'card-stats');
     const positive = node('div');
-    append(positive, node('strong', '', percent(item.positive_percent)), node('span', '', 'положительных отзывов'));
+    append(positive, node('strong', '', percent(item.positive_percent)), node('span', '', `положительных среди проверенных (${integer(item.eligible_reviews ?? 0)})`));
     const reviews = node('div', 'card-reviews');
     append(reviews, node('strong', '', integer(item.reviews_total ?? item.review_count ?? 0)), node('span', '', 'отзывов в базе'));
     append(stats, positive, reviews);
@@ -190,8 +190,12 @@
     append(identity, universityId ? link(universityName, `/universities/${encodeURIComponent(universityId)}`, 'review-university') : node('span', 'review-university', universityName), node('span', 'review-date', date(review.published_at)));
     append(heading, identity, badge(review.sentiment));
     card.append(heading);
+    if (Number.isFinite(review.original_score)) {
+      const format = new Intl.NumberFormat('ru-RU');
+      const maximum = Number.isFinite(review.original_score_max) ? ` из ${format.format(review.original_score_max)}` : '';
+      card.append(node('p', 'review-withheld', `Оценка автора — ${format.format(review.original_score)}${maximum}`));
+    }
     if (review.text && review.display_allowed !== false) card.append(node('p', 'review-text', review.text));
-    else card.append(node('p', 'review-withheld', 'Полный текст не публикуется: разрешение на показ не подтверждено. Прочитайте отзыв на исходной площадке.'));
     const aspects = node('div', 'topic-chips');
     for (const aspect of review.aspects || []) {
       const pending = aspect.approved === false || aspect.approved === 0;
@@ -201,11 +205,11 @@
     }
     if (aspects.childElementCount) card.append(aspects);
     if (review.needs_review) card.append(node('span', 'review-check', 'Тональность требует проверки человеком'));
-    else if (review.manual_reviewed || review.label_origin === 'manual') card.append(node('span', 'review-confirmed', 'Тональность проверена человеком'));
+    else if (review.manual_reviewed || review.label_origin === 'manual') card.append(node('span', 'review-confirmed', 'Тональность по разметке проекта'));
     const source = review.source || {};
     const footer = node('div', 'review-meta');
     const sourceUrl = review.source_url || source.url;
-    append(footer, node('span', '', source.platform || review.platform || 'Источник не указан'), safeUrl(sourceUrl) ? link('Читать источник →', sourceUrl, '', true) : node('span', '', 'Ссылка недоступна'));
+    append(footer, node('span', '', source.platform || review.platform || 'Источник не указан'), safeUrl(sourceUrl) ? link('Читать на площадке →', sourceUrl, '', true) : node('span', '', 'Ссылка недоступна'));
     card.append(footer);
     return card;
   }
@@ -274,7 +278,25 @@
     return /rule|lexicon|dictionary|словар/i.test(String(data.engine || data.model_type || '')) || (!data.engine && data.confidence == null);
   }
 
-  function renderAnalysis(data, container) {
+  function ratingComparison(rating, sentiment) {
+    const expected = [null, 'negative', 'negative', 'neutral', 'positive', 'positive'][rating];
+    if (!expected) return null;
+
+    const section = node('section', 'result-section');
+    let message;
+    if (sentiment === 'mixed') {
+      message = `Сопоставление с оценкой ${rating} из 5 неоднозначно. Проверьте, о каких сторонах вуза автор отзывается по-разному.`;
+    } else if (!['positive', 'neutral', 'negative'].includes(sentiment)) {
+      message = `Для сравнения с оценкой ${rating} из 5 нужно уточнить тональность текста. Прочитайте отзыв целиком.`;
+    } else if (sentiment === expected) {
+      message = `Тональность текста соответствует оценке ${rating} из 5. Посмотрите, какие стороны вуза автор хвалит или критикует.`;
+    } else {
+      message = `Тональность текста расходится с оценкой ${rating} из 5. Сверьте звёзды с источником и проверьте, какую сторону вуза обсуждает автор.`;
+    }
+    return append(section, node('h3', '', 'Текст и оценка в звёздах'), node('p', 'no-margin', message));
+  }
+
+  function renderAnalysis(data, container, rating) {
     container.replaceChildren();
     const rules = isRules(data);
     const top = node('div', 'analysis-result-heading');
@@ -283,6 +305,8 @@
     append(container, top, node('h3', 'result-sentiment', sentimentLabels[sentiment] || 'Тональность не определена'));
     if (!rules && data.confidence != null && Number.isFinite(Number(data.confidence))) container.append(node('p', 'result-summary', `Уверенность модели: ${percent(Number(data.confidence) <= 1 ? Number(data.confidence) * 100 : data.confidence)}. Это оценка модели, а не гарантия правильности.`));
     else container.append(node('p', 'result-summary', 'Оценка по языковым признакам. Подтверждённая вероятность правильного ответа не рассчитана.'));
+    const comparableSentiment = !rules && data.needs_review && !data.mixed ? 'uncertain' : sentiment;
+    append(container, ratingComparison(rating, comparableSentiment));
     const explanation = data.explanation;
     if (explanation) {
       const text = typeof explanation === 'string' ? explanation : Array.isArray(explanation) ? explanation.join(' ') : explanation.summary || explanation.description || explanation.reason;
@@ -318,6 +342,7 @@
   function initAnalysis() {
     const form = $('#analysis-form');
     const textarea = $('#analysis-text');
+    const ratingInput = $('#analysis-rating');
     const result = $('#analysis-result');
     const initial = result.cloneNode(true);
     const submit = $('#analysis-submit');
@@ -328,13 +353,14 @@
       const text = textarea.value.trim();
       textarea.setCustomValidity(text ? '' : 'Введите текст отзыва.');
       if (!form.reportValidity()) return;
+      const rating = Number(ratingInput.value);
       const request = ++activeRequest;
       submit.disabled = true;
       submit.textContent = 'Анализируем…';
       result.setAttribute('aria-busy', 'true');
       try {
         const data = await api('/predict', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({text})});
-        if (request === activeRequest) renderAnalysis(data, result);
+        if (request === activeRequest) renderAnalysis(data, result, rating);
       } catch (error) {
         if (request === activeRequest) result.replaceChildren(node('p', 'inline-error', error.message));
       } finally {
@@ -372,6 +398,42 @@
     return section;
   }
 
+  function applicantTakeaway(university, topics) {
+    const questions = {
+      teaching: 'Какие лабораторные и полевые занятия предусмотрены на первом курсе вашей программы?',
+      career: 'В каких организациях проходит практика по вашей программе и кто договаривается о месте?',
+      dormitory: 'Как первокурснику получить место в общежитии и сколько стоит проживание?',
+      infrastructure: 'В каком корпусе проходят занятия по вашей программе и когда доступны нужные лаборатории?',
+      administration: 'Где уточнить сроки подачи документов на вашу программу и кому задать вопрос о расписании?',
+      student_life: 'Какие клубы и студенческие объединения принимают первокурсников?',
+      finance: 'Сколько стоит год обучения по вашей программе и на какие стипендии можно претендовать?',
+    };
+    const [topic] = (topics || []).filter(item => item.count >= 3).sort((left, right) => right.count - left.count);
+    const section = node('section', 'info-card applicant-takeaway');
+    section.id = 'applicant-takeaway';
+    section.append(node('h2', '', 'Вывод для абитуриента'));
+    if (topic) {
+      section.append(node('p', '', `«${aspectName(topic)}» — одна из самых обсуждаемых тем в собранных отзывах о вузе «${name(university)}». Всего упоминаний с разметкой — ${integer(topic.count)}, из них положительных — ${integer(topic.positive)}, отрицательных — ${integer(topic.negative)}, нейтральных — ${integer(topic.neutral)}.`));
+    } else {
+      section.append(node('p', '', `Проверенных отзывов о вузе «${name(university)}» — ${integer(university.eligible_reviews ?? 0)}. Для вывода по отдельной теме пока мало упоминаний.`));
+    }
+    const question = node('p');
+    question.append(node('strong', '', 'Вопрос для приёмной комиссии'), document.createTextNode(` — ${questions[topic?.aspect] || 'Где проходит практика по вашей программе и как первокурснику получить место в общежитии?'}`));
+    section.append(question);
+    if (topic) {
+      const filters = new URLSearchParams({university_id: university.id, aspect: topic.aspect});
+      section.append(link('Открыть отзывы по теме →', `/reviews?${filters}`, 'text-link'));
+    }
+    const housing = topics?.find(item => item.aspect === 'dormitory');
+    if (topic?.aspect !== 'dormitory' && housing?.negative >= 3) {
+      const filters = new URLSearchParams({university_id: university.id, aspect: 'dormitory'});
+      const advice = node('p', '', `Если планируете переезд, уточните, где поселят первокурсников и можно ли осмотреть корпус. Отрицательных упоминаний общежития в выборке — ${integer(housing.negative)}. `);
+      advice.append(link('Отзывы об общежитии →', `/reviews?${filters}`, 'text-link'));
+      section.append(advice);
+    }
+    return section;
+  }
+
   async function initUniversity() {
     const container = $('#university-detail');
     const id = document.body.dataset.universityId || location.pathname.split('/').filter(Boolean).at(-1);
@@ -389,7 +451,7 @@
         append(heading, copy, safeUrl(university.official_url) ? link('Официальный сайт →', university.official_url, 'text-link official-link', true) : null);
         const navigation = node('nav', 'detail-quick-nav');
         navigation.setAttribute('aria-label', 'Разделы университета');
-        append(navigation, link('Обзор', '#overview'), link('Темы отзывов', '#topics'), link('Динамика', '#dynamics'), link('Отзывы', '#recent-reviews'), link('Источники', '#sources'));
+        append(navigation, link('Вывод для абитуриента', '#applicant-takeaway'), link('Обзор', '#overview'), link('Темы отзывов', '#topics'), link('Динамика', '#dynamics'), link('Отзывы', '#recent-reviews'), link('Источники', '#sources'));
         const stats = node('div', 'detail-metrics');
         stats.id = 'overview';
         append(stats,
@@ -398,7 +460,7 @@
           metric(integer(university.reviews_total ?? university.review_count ?? 0), 'Отзывов в базе', `${integer(university.eligible_reviews ?? 0)} допущено к расчёту`),
           metric(university.rank == null ? '—' : `№ ${integer(university.rank)}`, 'Место в текущей выборке', reliabilityLabels[university.reliability] || 'Достаточность данных не установлена')
         );
-        append(container, heading, navigation, stats);
+        append(container, heading, navigation, applicantTakeaway(university, data.topics), stats);
         if (university.small_sample || university.rank == null) container.append(node('p', 'notice', 'Проверенных отзывов недостаточно для сравнения. Наблюдаемая доля положительных отзывов не подтверждает устойчивый результат; место и сглаженная оценка появятся после достижения порога, описанного в методологии.'));
         const distribution = detailSection('distribution', 'Тональность проверенных отзывов');
         if (university.eligible_reviews > 0) {
@@ -429,14 +491,14 @@
             item.append(top);
             const evidence = (entry.evidence || []).find(review => review.sentiment === tone);
             if (evidence?.text) item.append(node('p', 'aspect-evidence', evidence.text));
-            if (safeUrl(evidence?.source_url)) item.append(link('Источник цитаты →', evidence.source_url, 'text-link', true));
+            if (safeUrl(evidence?.source_url)) item.append(link('Открыть источник →', evidence.source_url, 'text-link', true));
             panel.append(item);
           }
           if (!entries.length) panel.append(node('p', 'text-small muted no-margin', 'Пока недостаточно подтверждённых упоминаний. Это не означает отсутствия сильных сторон или сложностей.'));
           signalsGrid.append(panel);
         }
         signals.append(signalsGrid);
-        const topics = detailSection('topics', 'О чём говорят студенты');
+        const topics = detailSection('topics', 'Темы в отзывах');
         const topicGrid = node('div', 'topic-grid');
         for (const topic of data.topics || []) {
           const card = node('article', 'topic-card');
@@ -446,7 +508,7 @@
           if (Array.isArray(topic.evidence) && topic.evidence.length) {
             const evidence = topic.evidence[0];
             if (evidence.text) card.append(node('p', 'aspect-evidence', evidence.text));
-            if (safeUrl(evidence.source_url)) card.append(link('Источник цитаты →', evidence.source_url, 'text-link', true));
+            if (safeUrl(evidence.source_url)) card.append(link('Открыть источник →', evidence.source_url, 'text-link', true));
           }
           topicGrid.append(card);
         }
