@@ -8,7 +8,7 @@ import {prepareSnapshot} from './lib/public-data.mjs';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const MARKER = 'baknin-pages-v1\n';
-const assets = ['app.js', 'style.css', 'pages-api.js', 'pages-nlp.js'];
+const assets = ['app.js', 'style.css', 'pages-api.js', 'pages-nlp.js', 'brand.png', 'favicon.ico'];
 
 export function normalizeBase(value = '/Baknin_Project/') {
   if (typeof value !== 'string' || !/^\/[A-Za-z0-9_./-]*$/.test(value)) throw new Error('base-path должен иметь вид /Baknin_Project/');
@@ -76,7 +76,7 @@ export async function buildWebsite({output = '_site', basePath = '/Baknin_Projec
   const snapshot = await completeSnapshot(prepareSnapshot(...input, {basePath: base, exportedAt}));
   const engine = new nunjucks.Environment(new nunjucks.FileSystemLoader(path.join(ROOT, 'templates'), {noCache: true}),
     {autoescape: true, throwOnUndefined: true});
-  const settings = {PAGE_MODE: 'pages', PAGE_BASE_PATH: base};
+  const settings = {PAGE_MODE: 'pages', PAGE_BASE_PATH: base, PAGE_DATASET_AVAILABLE: true};
   const config = {get: (key, fallback = undefined) => settings[key] ?? fallback};
   function urlFor(endpoint, options = {}) {
     if (endpoint === 'static' && assets.includes(options.filename)) return '/static/' + options.filename;
@@ -105,6 +105,7 @@ export async function buildWebsite({output = '_site', basePath = '/Baknin_Projec
     }
     await fs.mkdir(path.join(stage, 'data'));
     await fs.writeFile(path.join(stage, 'data/site.json'), JSON.stringify(snapshot, null, 2) + '\n');
+    await fs.writeFile(path.join(stage, 'data/reviews.json'), JSON.stringify(input[1], null, 2) + '\n');
     await fs.mkdir(path.join(stage, 'static'));
     for (const file of assets) await fs.copyFile(path.join(ROOT, 'static', file), path.join(stage, 'static', file));
     await fs.writeFile(path.join(stage, '.nojekyll'), '');

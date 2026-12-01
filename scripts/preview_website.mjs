@@ -12,7 +12,8 @@ try { snapshot = JSON.parse(await fs.readFile(path.join(directory, 'data/site.js
 catch { throw new Error('Сначала соберите сайт: npm run build'); }
 const base = snapshot.base_path;
 const mime = {'.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8',
-  '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml'};
+  '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8',
+  '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon'};
 const server = http.createServer(async (request, response) => {
   if (!['GET', 'HEAD'].includes(request.method)) { response.writeHead(405); return response.end(); }
   try {

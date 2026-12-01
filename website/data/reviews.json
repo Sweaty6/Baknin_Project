@@ -1,1 +1,2106 @@
-[]
+[
+  {
+    "id": 39,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?39=",
+    "source_review_id": "39",
+    "text": null,
+    "published_at": "2015-11-03",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 4174,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?4174=",
+    "source_review_id": "4174",
+    "text": null,
+    "published_at": "2021-07-09",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 4615,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?4615=",
+    "source_review_id": "4615",
+    "text": null,
+    "published_at": "2021-12-21",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 4655,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?4655=",
+    "source_review_id": "4655",
+    "text": null,
+    "published_at": "2022-01-11",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 6166,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?6166=",
+    "source_review_id": "6166",
+    "text": null,
+    "published_at": "2023-02-12",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 7544,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?7544=",
+    "source_review_id": "7544",
+    "text": null,
+    "published_at": "2023-10-25",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 8783,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?8783=",
+    "source_review_id": "8783",
+    "text": null,
+    "published_at": "2024-07-12",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 9194,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?9194=",
+    "source_review_id": "9194",
+    "text": null,
+    "published_at": "2024-10-13",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 10402,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?10402=",
+    "source_review_id": "10402",
+    "text": null,
+    "published_at": "2025-08-06",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 10426,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?10426=",
+    "source_review_id": "10426",
+    "text": null,
+    "published_at": "2025-08-13",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 10659,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?10659=",
+    "source_review_id": "10659",
+    "text": null,
+    "published_at": "2025-10-26",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 12182,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+    "source_review_id": "12182",
+    "text": null,
+    "published_at": "2026-10-18",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 2530,
+    "university_id": "kubsau",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?2530=",
+    "source_review_id": "2530",
+    "text": null,
+    "published_at": "2019-12-14",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 2689,
+    "university_id": "kubsau",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?2689=",
+    "source_review_id": "2689",
+    "text": null,
+    "published_at": "2020-02-21",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 5192,
+    "university_id": "kubsau",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?5192=",
+    "source_review_id": "5192",
+    "text": null,
+    "published_at": "2022-06-10",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 5722,
+    "university_id": "kubsau",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?5722=",
+    "source_review_id": "5722",
+    "text": null,
+    "published_at": "2022-08-21",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 5765,
+    "university_id": "kubsau",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?5765=",
+    "source_review_id": "5765",
+    "text": null,
+    "published_at": "2022-09-08",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 5907,
+    "university_id": "kubsau",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?5907=",
+    "source_review_id": "5907",
+    "text": null,
+    "published_at": "2022-10-31",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 6333,
+    "university_id": "kubsau",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?6333=",
+    "source_review_id": "6333",
+    "text": null,
+    "published_at": "2023-03-24",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 6854,
+    "university_id": "kubsau",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?6854=",
+    "source_review_id": "6854",
+    "text": null,
+    "published_at": "2023-06-23",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 6873,
+    "university_id": "kubsau",
+    "source": {
+      "id": 1,
+      "platform": "Табитуриент",
+      "url": "https://tabiturient.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://tabiturient.ru/sliv/n/?6873=",
+    "source_review_id": "6873",
+    "text": null,
+    "published_at": "2023-06-27",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 312,
+    "university_id": "dongau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/?page=2",
+    "source_review_id": "000093054-2020-03-11T11:21",
+    "text": null,
+    "published_at": "2020-03-11",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 311,
+    "university_id": "dongau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/?page=2",
+    "source_review_id": "000093054-2020-03-12T10:33",
+    "text": null,
+    "published_at": "2020-03-12",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 310,
+    "university_id": "dongau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/?page=2",
+    "source_review_id": "000093054-2020-03-26T05:53",
+    "text": null,
+    "published_at": "2020-03-26",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 309,
+    "university_id": "dongau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+    "source_review_id": "000093054-2020-04-04T18:50",
+    "text": null,
+    "published_at": "2020-04-04",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 308,
+    "university_id": "dongau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+    "source_review_id": "000093054-2020-04-27T15:02",
+    "text": null,
+    "published_at": "2020-04-27",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 307,
+    "university_id": "dongau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+    "source_review_id": "000093054-2020-08-06T05:34",
+    "text": null,
+    "published_at": "2020-08-06",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "career",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 306,
+    "university_id": "dongau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+    "source_review_id": "000093054-2020-08-12T00:27",
+    "text": null,
+    "published_at": "2020-08-12",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 305,
+    "university_id": "dongau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+    "source_review_id": "000093054-2020-09-24T04:37",
+    "text": null,
+    "published_at": "2020-09-24",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 304,
+    "university_id": "dongau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+    "source_review_id": "000093054-2020-10-22T05:47",
+    "text": null,
+    "published_at": "2020-10-22",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 303,
+    "university_id": "dongau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+    "source_review_id": "000093054-2020-11-17T03:04",
+    "text": null,
+    "published_at": "2020-11-17",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 302,
+    "university_id": "dongau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+    "source_review_id": "000093054-2022-07-30T18:02",
+    "text": null,
+    "published_at": "2022-07-30",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 301,
+    "university_id": "dongau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+    "source_review_id": "000093054-2023-01-18T17:31",
+    "text": null,
+    "published_at": "2023-01-18",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 413,
+    "university_id": "kazgau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
+    "source_review_id": "kazgau-fnv64-811a863f323ce2b5",
+    "text": null,
+    "published_at": "2018-09-27",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 412,
+    "university_id": "kazgau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
+    "source_review_id": "kazgau-fnv64-00562c4d5c76cb49",
+    "text": null,
+    "published_at": "2018-11-11",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 411,
+    "university_id": "kazgau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
+    "source_review_id": "kazgau-fnv64-125280f35f429cce",
+    "text": null,
+    "published_at": "2019-04-04",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 410,
+    "university_id": "kazgau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
+    "source_review_id": "kazgau-fnv64-fde017c706c431ed",
+    "text": null,
+    "published_at": "2019-04-11",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 401,
+    "university_id": "kazgau",
+    "source": {
+      "id": 801,
+      "platform": "РосОбразование",
+      "url": "https://ros-obrazovanie.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/?rating=4",
+    "source_review_id": "kazgau-fnv64-24717b75a593b845",
+    "text": null,
+    "published_at": "2019-04-25",
+    "collected_at": "2026-12-01",
+    "original_score": 4,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 402,
+    "university_id": "kazgau",
+    "source": {
+      "id": 801,
+      "platform": "РосОбразование",
+      "url": "https://ros-obrazovanie.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/",
+    "source_review_id": "kazgau-fnv64-259c79fa60294dc8",
+    "text": null,
+    "published_at": "2019-04-25",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 403,
+    "university_id": "kazgau",
+    "source": {
+      "id": 801,
+      "platform": "РосОбразование",
+      "url": "https://ros-obrazovanie.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/?rating=5",
+    "source_review_id": "kazgau-fnv64-daf9631999f7f692",
+    "text": null,
+    "published_at": "2019-04-25",
+    "collected_at": "2026-12-01",
+    "original_score": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 404,
+    "university_id": "kazgau",
+    "source": {
+      "id": 801,
+      "platform": "РосОбразование",
+      "url": "https://ros-obrazovanie.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/?rating=2",
+    "source_review_id": "kazgau-fnv64-54d866b412dd005e",
+    "text": null,
+    "published_at": "2019-04-25",
+    "collected_at": "2026-12-01",
+    "original_score": 2,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 409,
+    "university_id": "kazgau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
+    "source_review_id": "kazgau-fnv64-f97469dc6027c2a5",
+    "text": null,
+    "published_at": "2019-10-04",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 408,
+    "university_id": "kazgau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
+    "source_review_id": "kazgau-fnv64-ff1d27a7d44e3981",
+    "text": null,
+    "published_at": "2019-12-01",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 407,
+    "university_id": "kazgau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
+    "source_review_id": "kazgau-fnv64-c87d2a2a00a204fb",
+    "text": null,
+    "published_at": "2020-03-25",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 406,
+    "university_id": "kazgau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
+    "source_review_id": "kazgau-fnv64-a2bf4443f9e29808",
+    "text": null,
+    "published_at": "2020-04-12",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 405,
+    "university_id": "kazgau",
+    "source": {
+      "id": 802,
+      "platform": "Центр российского образования",
+      "url": "https://rusedu.center/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
+    "source_review_id": "kazgau-fnv64-99a80c5dae341751",
+    "text": null,
+    "published_at": "2021-04-03",
+    "collected_at": "2026-12-01",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 414,
+    "university_id": "omgau",
+    "source": {
+      "id": 801,
+      "platform": "РосОбразование",
+      "url": "https://ros-obrazovanie.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=5",
+    "source_review_id": "omgau-fnv64-4b48eef468a2a369",
+    "text": null,
+    "published_at": "2019-04-30",
+    "collected_at": "2026-12-01",
+    "original_score": 5,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 415,
+    "university_id": "omgau",
+    "source": {
+      "id": 801,
+      "platform": "РосОбразование",
+      "url": "https://ros-obrazovanie.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=4",
+    "source_review_id": "omgau-fnv64-2a1ce447344f1abd",
+    "text": null,
+    "published_at": "2019-04-30",
+    "collected_at": "2026-12-01",
+    "original_score": 4,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 416,
+    "university_id": "omgau",
+    "source": {
+      "id": 801,
+      "platform": "РосОбразование",
+      "url": "https://ros-obrazovanie.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=5",
+    "source_review_id": "omgau-fnv64-3a7c102a3c2735e0",
+    "text": null,
+    "published_at": "2019-04-30",
+    "collected_at": "2026-12-01",
+    "original_score": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 417,
+    "university_id": "omgau",
+    "source": {
+      "id": 801,
+      "platform": "РосОбразование",
+      "url": "https://ros-obrazovanie.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=5",
+    "source_review_id": "omgau-fnv64-0cfd7c470aecc275",
+    "text": null,
+    "published_at": "2019-04-30",
+    "collected_at": "2026-12-01",
+    "original_score": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 418,
+    "university_id": "omgau",
+    "source": {
+      "id": 801,
+      "platform": "РосОбразование",
+      "url": "https://ros-obrazovanie.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=5",
+    "source_review_id": "omgau-fnv64-67aafbbd1e7c4205",
+    "text": null,
+    "published_at": "2019-04-30",
+    "collected_at": "2026-12-01",
+    "original_score": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 419,
+    "university_id": "omgau",
+    "source": {
+      "id": 801,
+      "platform": "РосОбразование",
+      "url": "https://ros-obrazovanie.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=3",
+    "source_review_id": "omgau-fnv64-070320feb83759b4",
+    "text": null,
+    "published_at": "2019-04-30",
+    "collected_at": "2026-12-01",
+    "original_score": 3,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "career",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 420,
+    "university_id": "omgau",
+    "source": {
+      "id": 801,
+      "platform": "РосОбразование",
+      "url": "https://ros-obrazovanie.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=5",
+    "source_review_id": "omgau-fnv64-f95bc4b724483db7",
+    "text": null,
+    "published_at": "2019-04-30",
+    "collected_at": "2026-12-01",
+    "original_score": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 421,
+    "university_id": "omgau",
+    "source": {
+      "id": 801,
+      "platform": "РосОбразование",
+      "url": "https://ros-obrazovanie.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=3",
+    "source_review_id": "omgau-fnv64-ac8fab403dabbbee",
+    "text": null,
+    "published_at": "2019-04-30",
+    "collected_at": "2026-12-01",
+    "original_score": 3,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 422,
+    "university_id": "omgau",
+    "source": {
+      "id": 801,
+      "platform": "РосОбразование",
+      "url": "https://ros-obrazovanie.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=4",
+    "source_review_id": "omgau-fnv64-85e580a6a78b2486",
+    "text": null,
+    "published_at": "2019-04-30",
+    "collected_at": "2026-12-01",
+    "original_score": 4,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 423,
+    "university_id": "omgau",
+    "source": {
+      "id": 801,
+      "platform": "РосОбразование",
+      "url": "https://ros-obrazovanie.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=3",
+    "source_review_id": "omgau-fnv64-d441872a32a29702",
+    "text": null,
+    "published_at": "2019-04-30",
+    "collected_at": "2026-12-01",
+    "original_score": 3,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 424,
+    "university_id": "omgau",
+    "source": {
+      "id": 801,
+      "platform": "РосОбразование",
+      "url": "https://ros-obrazovanie.ru/",
+      "terms_checked_at": "2026-12-01"
+    },
+    "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=5",
+    "source_review_id": "omgau-fnv64-4c5b146ecf180210",
+    "text": null,
+    "published_at": "2019-04-30",
+    "collected_at": "2026-12-01",
+    "original_score": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  }
+]

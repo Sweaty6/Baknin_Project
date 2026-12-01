@@ -3,18 +3,30 @@
 {% block page %}analysis{% endblock %}
 {% block content %}
 <section class="container page-section">
-  <div class="page-heading"><span class="eyebrow">ОТ ТЕКСТА К СМЫСЛУ</span><h1>Что стоит за отзывом?</h1><p>Проверьте тональность текста и посмотрите, какие стороны студенческой жизни в нём упоминаются.</p></div>
+  <div class="page-heading"><h1>Разбор отзыва о вузе</h1><p>Если вы выбираете аграрный вуз, вставьте отзыв, чтобы понять, что автор хвалит или критикует. Укажите его оценку, чтобы сопоставить звёзды с тональностью текста.</p></div>
   <div class="analysis-grid">
     <form id="analysis-form" class="panel analysis-editor">
       <div class="editor-heading"><label for="analysis-text">Текст отзыва</label><span id="text-counter">0 / 5 000</span></div>
       <textarea id="analysis-text" name="text" rows="12" maxlength="5000" required placeholder="Вставьте отзыв об университете…" aria-describedby="analysis-hint"></textarea>
       <p id="analysis-hint" class="field-hint">{% if config.get('PAGE_MODE') == 'pages' %}Анализ выполняется в вашем браузере. Текст не отправляется на сервер анализа и не добавляется в каталог отзывов.{% else %}Текст отправляется на сервер для анализа, но не публикуется в каталоге отзывов.{% endif %}</p>
+      <div class="field">
+        <label for="analysis-rating">Оценка автора отзыва</label>
+        <select id="analysis-rating" name="rating" aria-describedby="analysis-rating-hint">
+          <option value="">Без оценки</option>
+          <option value="1">1 из 5</option>
+          <option value="2">2 из 5</option>
+          <option value="3">3 из 5</option>
+          <option value="4">4 из 5</option>
+          <option value="5">5 из 5</option>
+        </select>
+        <p id="analysis-rating-hint" class="field-hint">Укажите звёзды из источника, если они есть. Для сравнения 1–2 звезды означают отрицательную оценку, 3 — нейтральную, 4–5 — положительную.</p>
+      </div>
       <div class="editor-actions"><button id="analysis-submit" class="button button-primary" type="submit">Проанализировать <span aria-hidden="true">→</span></button><button class="button button-quiet" type="reset">Очистить</button></div>
     </form>
     <div id="analysis-result" class="panel analysis-output" aria-live="polite" aria-busy="false">
-      <div class="analysis-placeholder"><span class="outline-leaf" aria-hidden="true">✳</span><h2>У каждого текста<br>есть оттенки.</h2><p>Здесь появятся тональность, обнаруженные темы и объяснение результата.</p><span class="placeholder-label">Начните с текста отзыва слева</span></div>
+      <div class="analysis-placeholder"><h2>Результат анализа</h2><p>Вставьте отзыв, чтобы увидеть тональность, темы и сопоставление со звёздами, если они указаны.</p></div>
     </div>
   </div>
-  <div class="quiet-note"><span aria-hidden="true">ⓘ</span><p>Сарказм, сравнения и смешанные впечатления могут быть распознаны неверно. Результат — подсказка для чтения, а не подтверждённая оценка качества университета.</p></div>
+  <div class="quiet-note"><span aria-hidden="true">ⓘ</span><p>Анализ может ошибаться на сарказме, сравнениях и смешанных впечатлениях. Перед выбором вуза прочитайте исходный отзыв и сравните его с другими мнениями на ту же тему.</p></div>
 </section>
 {% endblock %}

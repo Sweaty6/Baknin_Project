@@ -16,6 +16,13 @@ test('Node alone builds every public page, local analysis and project-path resou
   assert.equal(result.reviews, inputReviews.length);
   const html = await fs.readFile(path.join(output, 'index.html'), 'utf8');
   assert.match(html, /src="\/Baknin_Project\/static\/pages-api.js"/);
+  assert.match(html, /rel="icon" type="image\/x-icon" href="\/Baknin_Project\/static\/favicon\.ico"/);
+  assert.match(html, /class="brand-symbol" src="\/Baknin_Project\/static\/brand\.png"/);
+  for (const asset of ['brand.png', 'favicon.ico']) {
+    const source = await fs.readFile(path.join(ROOT, 'static', asset));
+    const published = await fs.readFile(path.join(output, 'static', asset));
+    assert.deepEqual(published, source);
+  }
   assert.doesNotMatch(html, /\{%|\{\{/);
   const guide = await fs.readFile(path.join(output, 'launch/index.html'), 'utf8');
   assert.match(guide, /GitHub Actions/);
@@ -28,6 +35,10 @@ test('Node alone builds every public page, local analysis and project-path resou
   assert.match(detail, /href="\/Baknin_Project\/" aria-current="page"/);
   const snapshot = JSON.parse(await fs.readFile(path.join(output, 'data/site.json'), 'utf8'));
   assert.equal(snapshot.reviews.length, inputReviews.length);
+  const dataset = JSON.parse(await fs.readFile(path.join(output, 'data/reviews.json'), 'utf8'));
+  assert.deepEqual(dataset, inputReviews);
+  const methodology = await fs.readFile(path.join(output, 'methodology/index.html'), 'utf8');
+  assert.match(methodology, /href="\/Baknin_Project\/data\/reviews\.json" download=/);
   assert.equal(Object.keys(snapshot.details).length, inputCatalog.universities.length);
   if (!inputReviews.length) assert.equal(snapshot.details[universityId].university.rank, null);
   assert.equal(snapshot.methodology.engine, 'browser_rules');

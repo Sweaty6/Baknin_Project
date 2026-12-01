@@ -127,7 +127,7 @@ function reviewInputs(inputs, universities, rules) {
   const reviews = inputs.map((entry, index) => {
     const label = `reviews[${index}]`;
     object(entry, ['id', 'university_id', 'source', 'source_url', 'source_review_id', 'text', 'published_at',
-      'collected_at', 'original_score', 'sentiment', 'approved', 'verified', 'personal_data_removed', 'display_allowed', 'aspects'], label);
+      'collected_at', 'original_score', 'original_score_max', 'sentiment', 'approved', 'verified', 'personal_data_removed', 'display_allowed', 'aspects'], label);
     const id = identifier(entry.id, `${label}.id`);
     if (ids.has(id)) fail(`${label}.id`, 'повторный ID отзыва');
     ids.add(id);
@@ -189,6 +189,11 @@ function reviewInputs(inputs, universities, rules) {
     if (collectedAt < publishedAt) fail(`${label}.collected_at`, 'дата сбора не может быть раньше публикации');
     const originalScore = entry.original_score === undefined ? null : entry.original_score;
     if (originalScore !== null && (typeof originalScore !== 'number' || !Number.isFinite(originalScore))) fail(`${label}.original_score`, 'ожидается конечное число или null');
+    const originalScoreMax = entry.original_score_max ?? null;
+    if (originalScoreMax !== null && (!Number.isFinite(originalScoreMax) || originalScoreMax <= 0 ||
+        originalScore === null || originalScore < 0 || originalScore > originalScoreMax)) {
+      fail(`${label}.original_score_max`, 'ожидается положительный максимум шкалы, включающей исходную оценку');
+    }
     const inputAspects = entry.aspects === undefined ? [] : entry.aspects;
     if (!Array.isArray(inputAspects)) fail(`${label}.aspects`, 'ожидается список');
     const aspectIds = new Set();
@@ -213,7 +218,8 @@ function reviewInputs(inputs, universities, rules) {
       id, university_id: university.id, full_name: university.full_name, short_name: university.short_name,
       source: {id: source.id, platform: source.platform, url: source.url, terms_checked_at: source.terms_checked_at},
       source_url: sourceUrl.href, source_review_id: externalId, text, published_at: publishedAt, collected_at: collectedAt,
-      original_score: originalScore, sentiment: sentiment(entry.sentiment, `${label}.sentiment`), approved,
+      original_score: originalScore, original_score_max: originalScoreMax,
+      sentiment: sentiment(entry.sentiment, `${label}.sentiment`), approved,
       verified: true, personal_data_removed: true, display_allowed: displayAllowed, aspects,
       needs_review: !approved, label_origin: 'manual', model_version: 'manual-labels-v1', confidence: null, manual_reviewed: approved,
     };
@@ -254,11 +260,11 @@ export function prepareSnapshot(catalog, reviewRecords, ruleDefinitions, options
       metrics_available: false, metrics: null, server_api_available: false, deployment: 'github_pages', snapshot: true, exported_at: exportedAt,
       aspects: Object.entries(rules.aspect_labels).map(([id, label]) => ({id, label})),
       sections: [
-        {title: 'Источники', text: 'Публикуются только реальные отзывы с вручную проверенными источником, принадлежностью вузу и правом показа. Персональные данные удалены; тексты без разрешения заранее заменены на null.'},
-        {title: 'Тональность и проверка', text: 'Метки корпуса проверяет человек. В рейтинг входят только approved=true. Словарный анализ нового текста выполняется локально в браузере, не имеет калиброванной уверенности и требует ручной проверки.'},
+        {title: 'Источники', text: 'Для каждой записи указана площадка и ссылка на публикацию. В пилотной выборке доступны метаданные и тематические метки. Исходные тексты можно прочитать на площадке.'},
+        {title: 'Тональность и проверка', text: 'В статистику входят записи, принятые по разметке проекта. Метки ставятся по содержанию, отдельно от оценок авторов. Независимая экспертная проверка не проводилась. Словарный анализ нового текста выполняется в браузере и требует проверки по самому отзыву.'},
         {title: 'Рейтинг', text: `P — положительные, N — отрицательные, U — нейтральные проверенные отзывы. Среднее p₀ считается до фильтров. Вес сглаживания — ${smoothing}; при менее чем ${minimum} отзывах место и оценка не публикуются.`},
         {title: 'Аспекты', text: 'Проверенная тема учитывается один раз на отзыв. Сильная или слабая сторона требует не менее трёх подтверждений соответствующей тональности. Непроверенные темы исключаются.'},
-        {title: 'Ограничения', text: 'Корпус пока не содержит реальных отзывов, если показано пустое состояние. Отзывы не являются репрезентативным опросом и не устанавливают объективное качество образования; размер выборки не устраняет систематическое смещение.'},
+        {title: 'Ограничения', text: 'Выборка собрана из открытых публикаций и отражает опыт их авторов. Источники и периоды различаются по вузам. Для решения о поступлении проверяйте повторяющиеся темы и актуальные условия конкретной программы.'},
       ],
     },
     health: {status: 'ok', database: 'public_snapshot', model: 'ready', engine: 'browser_rules', model_version: modelVersion,

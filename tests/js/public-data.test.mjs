@@ -67,6 +67,14 @@ test('public text remains verbatim so aspect quotes stay exact', () => {
   assert.equal(build([review({text})]).reviews[0].text, text);
 });
 
+test('known rating scales keep their original scores and reject inconsistent values', () => {
+  const record = build([review({original_score: 4, original_score_max: 5})]).reviews[0];
+  assert.equal(record.original_score, 4);
+  assert.equal(record.original_score_max, 5);
+  assert.throws(() => build([review({original_score: 6, original_score_max: 5})]), /original_score_max/);
+  assert.throws(() => build([review({original_score_max: 5})]), /original_score_max/);
+});
+
 test('hidden text and context must already be null before Git/publication', () => {
   assert.throws(() => build([review({display_allowed: false})]), /текст должен быть null/);
   assert.throws(() => build([review({display_allowed: false, text: null})]), /контекст должен быть null/);
