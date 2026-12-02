@@ -5491,5 +5491,633 @@
         "context": null
       }
     ]
+  },
+  {
+    "id": 17001,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+    "source_review_id": "visible-text-sha256:db707a885e67e6e2681de299888d046e7ceab271e86507be0e2aa6800548bc63",
+    "text": null,
+    "published_at": "2025-10-23",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 17002,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+    "source_review_id": "visible-text-sha256:21518f7e7c5e9502b068c7b1d6f4262ff7ea97ca58ae383d14104169fa31a0ff",
+    "text": null,
+    "published_at": "2024-05-07",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 17003,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+    "source_review_id": "visible-text-sha256:fdcf34b02c771ccefcb44801049bfe1ad7ce20bd57dd79a0dfb1b50f618d1e71",
+    "text": null,
+    "published_at": "2025-02-26",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 17004,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+    "source_review_id": "visible-text-sha256:dc67c41277b37de9dfd19dc6e37756183518f523b269e8f9f727a6436bd6f9bc",
+    "text": null,
+    "published_at": "2023-11-21",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 17005,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+    "source_review_id": "visible-text-sha256:7e11c5e9bc6dc294b60b5e5a596683f33625ff322417c8d13ed1d0efd33b3716",
+    "text": null,
+    "published_at": "2022-05-05",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 17006,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+    "source_review_id": "visible-text-sha256:be0fd08f225a9676eb075b6885472ad5a95d5a934ed1529d89128322f15a874a",
+    "text": null,
+    "published_at": "2025-08-28",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 17007,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+    "source_review_id": "visible-text-sha256:4da2586b67acf3cde1c168010b11768f39871868e9d2cda32c303f68813535bc",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "university_unit": "МГАУ им. В. П. Горячкина"
+  },
+  {
+    "id": 17008,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+    "source_review_id": "visible-text-sha256:1f521c392e899d17df00dd18e9c041efc110f6030e54d1eb454406a1da8fd7dc",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "neutral",
+    "approved": false,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [],
+    "university_unit": "МГАУ им. В. П. Горячкина"
+  },
+  {
+    "id": 17009,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+    "source_review_id": "visible-text-sha256:872ff821ac09ff96601955fd85be4a0ebb93f3456212cf534b09634d0db59bd3",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "university_unit": "МГАУ им. В. П. Горячкина"
+  },
+  {
+    "id": 17010,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+    "source_review_id": "visible-text-sha256:be62b2f24411d04705c2eb1281383ee927b0ac18993fd9c9ebc34d4f1a004953",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "university_unit": "МГАУ им. В. П. Горячкина"
+  },
+  {
+    "id": 17011,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+    "source_review_id": "visible-text-sha256:76d6cdd35fcde766dbceef32fc04b8df29ee3e5b6c92bcb44e85ccf468f238a2",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "university_unit": "МГАУ им. В. П. Горячкина"
+  },
+  {
+    "id": 17012,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+    "source_review_id": "visible-text-sha256:748eaf93e2e04539bbed101f7068e480e14e43cf3bf0c51d45096f3967610294",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "university_unit": "МГАУ им. В. П. Горячкина"
+  },
+  {
+    "id": 17013,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+    "source_review_id": "visible-text-sha256:c06c3623be4eacde0eed04158996b97ec9d5b5542bfd26b080bfdfbf4e1b8aba",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "university_unit": "МГАУ им. В. П. Горячкина"
+  },
+  {
+    "id": 17014,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+    "source_review_id": "visible-text-sha256:4b8398ad6656cc8e71a0dabe923a9bb6d3e6badfdea589e62abd2540a8be4d57",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "university_unit": "МГАУ им. В. П. Горячкина"
+  },
+  {
+    "id": 17015,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+    "source_review_id": "visible-text-sha256:980900c85aa7a6129924b7dfb1375f3413b7bcd13929a06295c1a1609da543da",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "university_unit": "МГАУ им. В. П. Горячкина"
+  },
+  {
+    "id": 17016,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+    "source_review_id": "visible-text-sha256:0fec2c2935d4ab3ecd6d7eb89a48371f631923c39a3613045317c963dee4a5fa",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "university_unit": "МГАУ им. В. П. Горячкина"
+  },
+  {
+    "id": 17017,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+    "source_review_id": "visible-text-sha256:2a2ec72a0b360296c824f627ce2def31db22dd5e127de2dc5f6dc54b0db8dc93",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "university_unit": "МГАУ им. В. П. Горячкина"
+  },
+  {
+    "id": 17018,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+    "source_review_id": "visible-text-sha256:3b161ddbb079e52bd7e1981a4ed2219fa4d90f53092687f1cc8ed993dfc18600",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [],
+    "university_unit": "МГАУ им. В. П. Горячкина"
   }
 ]

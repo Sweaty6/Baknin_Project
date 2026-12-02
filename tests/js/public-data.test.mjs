@@ -75,6 +75,15 @@ test('known rating scales keep their original scores and reject inconsistent val
   assert.throws(() => build([review({original_score_max: 5})]), /original_score_max/);
 });
 
+test('a public university unit is trimmed, preserved and optional', () => {
+  const record = build([review({university_unit: '  Пример института  '})]).reviews[0];
+  assert.equal(record.university_unit, 'Пример института');
+  assert.equal(Object.hasOwn(build([review()]).reviews[0], 'university_unit'), false);
+  for (const university_unit of [null, 8, '  ', 'я'.repeat(201)]) {
+    assert.throws(() => build([review({university_unit})]), /university_unit/);
+  }
+});
+
 test('hidden text and context must already be null before Git/publication', () => {
   assert.throws(() => build([review({display_allowed: false})]), /текст должен быть null/);
   assert.throws(() => build([review({display_allowed: false, text: null})]), /контекст должен быть null/);

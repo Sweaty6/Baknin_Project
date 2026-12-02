@@ -126,7 +126,7 @@ function reviewInputs(inputs, universities, rules) {
   const sources = new Map(), sourceBindings = new Map(), sourcePages = new Map();
   const reviews = inputs.map((entry, index) => {
     const label = `reviews[${index}]`;
-    object(entry, ['id', 'university_id', 'source', 'source_url', 'source_review_id', 'text', 'published_at',
+    object(entry, ['id', 'university_id', 'university_unit', 'source', 'source_url', 'source_review_id', 'text', 'published_at',
       'collected_at', 'original_score', 'original_score_max', 'sentiment', 'approved', 'verified', 'personal_data_removed', 'display_allowed', 'aspects'], label);
     const id = identifier(entry.id, `${label}.id`);
     if (ids.has(id)) fail(`${label}.id`, 'повторный ID отзыва');
@@ -216,6 +216,7 @@ function reviewInputs(inputs, universities, rules) {
     }).sort((left, right) => left.aspect < right.aspect ? -1 : left.aspect > right.aspect ? 1 : 0);
     return {
       id, university_id: university.id, full_name: university.full_name, short_name: university.short_name,
+      ...(entry.university_unit === undefined ? {} : {university_unit: string(entry.university_unit, `${label}.university_unit`, 200)}),
       source: {id: source.id, platform: source.platform, url: source.url, terms_checked_at: source.terms_checked_at},
       source_url: sourceUrl.href, source_review_id: externalId, text, published_at: publishedAt, collected_at: collectedAt,
       original_score: originalScore, original_score_max: originalScoreMax,
