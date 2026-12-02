@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "exported_at": "2026-12-02T01:07:04Z",
+  "exported_at": "2026-12-02T01:22:33Z",
   "base_path": "/Baknin_Project/",
   "rules": {
     "version": "ru-aspect-rules-1",
@@ -100,6 +100,277 @@
   "universities": {
     "items": [
       {
+        "id": "kubsau",
+        "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+        "short_name": "Кубанский ГАУ",
+        "city": "Краснодар",
+        "region": "Краснодарский край",
+        "official_url": "https://kubsau.ru/",
+        "official_url_live_verified": false,
+        "reviews_total": 34,
+        "eligible_reviews": 34,
+        "pending_reviews": 0,
+        "positive": 20,
+        "negative": 13,
+        "neutral": 1,
+        "positive_percent": 58.8235294117647,
+        "smoothed_score": 56.69191919191919,
+        "rank": 1,
+        "small_sample": false,
+        "eligible": true,
+        "status": "ranked",
+        "reliability": "moderate",
+        "strengths": [
+          {
+            "aspect": "career",
+            "count": 6,
+            "positive": 4,
+            "negative": 2,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 18005,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80315641413,
+                "text": null,
+                "source_url": "https://otzovik.com/review_15641413.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 6854,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?6854=",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 6333,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?6333=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 5722,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?5722=",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "infrastructure",
+            "count": 23,
+            "positive": 20,
+            "negative": 3,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 18003,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 18004,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80317331205,
+                "text": null,
+                "source_url": "https://otzovik.com/review_17331205.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 18005,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 18006,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              }
+            ]
+          },
+          {
+            "aspect": "student_life",
+            "count": 10,
+            "positive": 8,
+            "negative": 2,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 18002,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 18007,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 18008,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80315641413,
+                "text": null,
+                "source_url": "https://otzovik.com/review_15641413.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 6854,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?6854=",
+                "sentiment": "positive"
+              }
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "aspect": "administration",
+            "count": 7,
+            "positive": 3,
+            "negative": 4,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 18002,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 18004,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 18005,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80314830580,
+                "text": null,
+                "source_url": "https://otzovik.com/review_14830580.html",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 5765,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?5765=",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "dormitory",
+            "count": 15,
+            "positive": 4,
+            "negative": 9,
+            "neutral": 2,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 18003,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80317331205,
+                "text": null,
+                "source_url": "https://otzovik.com/review_17331205.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 6873,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?6873=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 6854,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?6854=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 80314811079,
+                "text": null,
+                "source_url": "https://otzovik.com/review_14811079.html",
+                "sentiment": "positive"
+              }
+            ]
+          },
+          {
+            "aspect": "teaching",
+            "count": 21,
+            "positive": 8,
+            "negative": 10,
+            "neutral": 3,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 18004,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 18005,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 18007,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 18008,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80315641413,
+                "text": null,
+                "source_url": "https://otzovik.com/review_15641413.html",
+                "sentiment": "positive"
+              }
+            ]
+          }
+        ],
+        "baseline_positive_fraction": 0.49444444444444446,
+        "period_start": "2019-12-14T00:00:00Z",
+        "period_end": "2025-07-23T00:00:00Z",
+        "last_collected_at": "2026-12-02T00:00:00Z",
+        "pending_percent": 0
+      },
+      {
         "id": "omgau",
         "full_name": "Омский государственный аграрный университет имени П. А. Столыпина",
         "short_name": "Омский ГАУ",
@@ -114,8 +385,8 @@
         "negative": 6,
         "neutral": 5,
         "positive_percent": 57.69230769230769,
-        "smoothed_score": 54.64071856287425,
-        "rank": 1,
+        "smoothed_score": 55.401234567901234,
+        "rank": 2,
         "small_sample": false,
         "eligible": true,
         "status": "ranked",
@@ -311,7 +582,7 @@
           }
         ],
         "weaknesses": [],
-        "baseline_positive_fraction": 0.46706586826347307,
+        "baseline_positive_fraction": 0.49444444444444446,
         "period_start": "2018-07-24T00:00:00Z",
         "period_end": "2022-04-16T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -332,8 +603,8 @@
         "negative": 17,
         "neutral": 3,
         "positive_percent": 50,
-        "smoothed_score": 49.34131736526946,
-        "rank": 2,
+        "smoothed_score": 49.888888888888886,
+        "rank": 3,
         "small_sample": false,
         "eligible": true,
         "status": "ranked",
@@ -622,7 +893,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.46706586826347307,
+        "baseline_positive_fraction": 0.49444444444444446,
         "period_start": "2015-11-03T00:00:00Z",
         "period_end": "2026-10-18T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -643,8 +914,8 @@
         "negative": 19,
         "neutral": 5,
         "positive_percent": 45.45454545454545,
-        "smoothed_score": 45.686404967842094,
-        "rank": 3,
+        "smoothed_score": 46.19341563786008,
+        "rank": 4,
         "small_sample": false,
         "eligible": true,
         "status": "ranked",
@@ -893,242 +1164,11 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.46706586826347307,
+        "baseline_positive_fraction": 0.49444444444444446,
         "period_start": "2015-01-22T00:00:00Z",
         "period_end": "2025-12-09T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
         "pending_percent": 2.2222222222222223
-      },
-      {
-        "id": "kubsau",
-        "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
-        "short_name": "Кубанский ГАУ",
-        "city": "Краснодар",
-        "region": "Краснодарский край",
-        "official_url": "https://kubsau.ru/",
-        "official_url_live_verified": false,
-        "reviews_total": 21,
-        "eligible_reviews": 21,
-        "pending_reviews": 0,
-        "positive": 9,
-        "negative": 11,
-        "neutral": 1,
-        "positive_percent": 42.857142857142854,
-        "smoothed_score": 44.09889897624107,
-        "rank": 4,
-        "small_sample": false,
-        "eligible": true,
-        "status": "ranked",
-        "reliability": "limited",
-        "strengths": [
-          {
-            "aspect": "career",
-            "count": 5,
-            "positive": 3,
-            "negative": 2,
-            "neutral": 0,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 80315641413,
-                "text": null,
-                "source_url": "https://otzovik.com/review_15641413.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 6854,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?6854=",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 6333,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?6333=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 5722,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?5722=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 12052,
-                "text": null,
-                "source_url": "https://2gis.ru/krasnodar/firm/3237490513155597/tab/reviews",
-                "sentiment": "positive"
-              }
-            ]
-          },
-          {
-            "aspect": "infrastructure",
-            "count": 13,
-            "positive": 10,
-            "negative": 3,
-            "neutral": 0,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 80317331205,
-                "text": null,
-                "source_url": "https://otzovik.com/review_17331205.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80315641413,
-                "text": null,
-                "source_url": "https://otzovik.com/review_15641413.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80314830580,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14830580.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80314811079,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14811079.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80314304753,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14304753.html",
-                "sentiment": "positive"
-              }
-            ]
-          },
-          {
-            "aspect": "student_life",
-            "count": 7,
-            "positive": 5,
-            "negative": 2,
-            "neutral": 0,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 80315641413,
-                "text": null,
-                "source_url": "https://otzovik.com/review_15641413.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 6854,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?6854=",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80314830580,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14830580.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80314203195,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14203195.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 5907,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?5907=",
-                "sentiment": "negative"
-              }
-            ]
-          }
-        ],
-        "weaknesses": [
-          {
-            "aspect": "dormitory",
-            "count": 14,
-            "positive": 3,
-            "negative": 9,
-            "neutral": 2,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 80317331205,
-                "text": null,
-                "source_url": "https://otzovik.com/review_17331205.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 6873,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?6873=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 6854,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?6854=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80314811079,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14811079.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80314304753,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14304753.html",
-                "sentiment": "neutral"
-              }
-            ]
-          },
-          {
-            "aspect": "teaching",
-            "count": 17,
-            "positive": 5,
-            "negative": 9,
-            "neutral": 3,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 80315641413,
-                "text": null,
-                "source_url": "https://otzovik.com/review_15641413.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 6873,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?6873=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 6854,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?6854=",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80314830580,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14830580.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80314811079,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14811079.html",
-                "sentiment": "positive"
-              }
-            ]
-          }
-        ],
-        "baseline_positive_fraction": 0.46706586826347307,
-        "period_start": "2019-12-14T00:00:00Z",
-        "period_end": "2025-05-13T00:00:00Z",
-        "last_collected_at": "2026-12-02T00:00:00Z",
-        "pending_percent": 0
       },
       {
         "id": "kazgau",
@@ -1145,7 +1185,7 @@
         "negative": 19,
         "neutral": 3,
         "positive_percent": 38.888888888888886,
-        "smoothed_score": 40.588388440510286,
+        "smoothed_score": 41.18357487922705,
         "rank": 5,
         "small_sample": false,
         "eligible": true,
@@ -1355,7 +1395,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.46706586826347307,
+        "baseline_positive_fraction": 0.49444444444444446,
         "period_start": "2017-01-23T00:00:00Z",
         "period_end": "2025-10-11T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -1374,7 +1414,7 @@
       "smoothing": 10,
       "total": 5,
       "parameter_status": "Пилотные параметры; калибровка на реальном корпусе ещё не выполнена.",
-      "exported_at": "2026-12-02T01:07:04Z"
+      "exported_at": "2026-12-02T01:22:33Z"
     }
   },
   "reviews": [
@@ -9089,9 +9129,1702 @@
       "model_version": "manual-labels-v1",
       "confidence": null,
       "manual_reviewed": true
+    },
+    {
+      "id": 18001,
+      "university_id": "kubsau",
+      "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+      "short_name": "Кубанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+      "source_review_id": "visible-text-sha256:10cbb43e3d681f063c8adadefe82801bd6afa8ba987e1495851bcade95a3baa6",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 18002,
+      "university_id": "kubsau",
+      "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+      "short_name": "Кубанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+      "source_review_id": "visible-text-sha256:6119612f301b9db9e4a67746636daf398dc1a2afe22bb0be2c2b73aaec4d4225",
+      "text": null,
+      "published_at": "2025-07-23T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "student_life",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 18003,
+      "university_id": "kubsau",
+      "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+      "short_name": "Кубанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+      "source_review_id": "visible-text-sha256:b5e8f35e8766b5ba8235060d51d8164dbb7da46d87478573666a1382d3dd96d0",
+      "text": null,
+      "published_at": "2025-06-25T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "dormitory",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 18004,
+      "university_id": "kubsau",
+      "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+      "short_name": "Кубанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+      "source_review_id": "visible-text-sha256:d1bd4f47f38c82da3c543ed899789927b2580ba4fe0a42250a1fb8d96d4c8024",
+      "text": null,
+      "published_at": "2025-06-24T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 18005,
+      "university_id": "kubsau",
+      "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+      "short_name": "Кубанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+      "source_review_id": "visible-text-sha256:b6333af3917b8081236a672916e34c55b4c2d7ee7c1031133e4e46bdacd8a134",
+      "text": null,
+      "published_at": "2025-01-10T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "career",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 18006,
+      "university_id": "kubsau",
+      "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+      "short_name": "Кубанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+      "source_review_id": "visible-text-sha256:086747d11a1e42cfc910609e47ea49b87d7d78dd83e9cdad579a2699185c4c17",
+      "text": null,
+      "published_at": "2024-12-23T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 18007,
+      "university_id": "kubsau",
+      "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+      "short_name": "Кубанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+      "source_review_id": "visible-text-sha256:78377a693379655faefa82c8a939902fe3d90fad78e404c35e845031f6bfb664",
+      "text": null,
+      "published_at": "2024-11-24T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "student_life",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 18008,
+      "university_id": "kubsau",
+      "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+      "short_name": "Кубанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+      "source_review_id": "visible-text-sha256:8f7bc9f139f574cd3048f2a7144d3ec47dd86ecf44e569cd115a31a5c3cf8012",
+      "text": null,
+      "published_at": "2024-06-17T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "student_life",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 18009,
+      "university_id": "kubsau",
+      "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+      "short_name": "Кубанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+      "source_review_id": "visible-text-sha256:b37ea0ee0e139ec3a3eb48ac8aeda929768315525b3269ff081c07b557f38e2e",
+      "text": null,
+      "published_at": "2023-01-17T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 18010,
+      "university_id": "kubsau",
+      "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+      "short_name": "Кубанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+      "source_review_id": "visible-text-sha256:a1fac8dc0fb6b952433b6922944446c62d2c2f213370338f192da66637f242dd",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 18011,
+      "university_id": "kubsau",
+      "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+      "short_name": "Кубанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+      "source_review_id": "visible-text-sha256:84e1cbb57adc0497f4f99f988bbf913745b9ddac240ad140b63dca883e46a007",
+      "text": null,
+      "published_at": "2023-10-07T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 4,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 18012,
+      "university_id": "kubsau",
+      "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+      "short_name": "Кубанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+      "source_review_id": "visible-text-sha256:d7eaffe65ddee12b9e7d0519aa4472964f4119c956ba3127d8ec73531261fe8e",
+      "text": null,
+      "published_at": "2024-07-26T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 18013,
+      "university_id": "kubsau",
+      "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+      "short_name": "Кубанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+      "source_review_id": "visible-text-sha256:986071dde6a2500a66aedf988423490bd81d3a3933a726615db29bb3a68277cd",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
     }
   ],
   "details": {
+    "kubsau": {
+      "university": {
+        "id": "kubsau",
+        "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+        "short_name": "Кубанский ГАУ",
+        "city": "Краснодар",
+        "region": "Краснодарский край",
+        "official_url": "https://kubsau.ru/",
+        "official_url_live_verified": false,
+        "reviews_total": 34,
+        "eligible_reviews": 34,
+        "pending_reviews": 0,
+        "positive": 20,
+        "negative": 13,
+        "neutral": 1,
+        "positive_percent": 58.8235294117647,
+        "smoothed_score": 56.69191919191919,
+        "rank": 1,
+        "small_sample": false,
+        "eligible": true,
+        "status": "ranked",
+        "reliability": "moderate",
+        "strengths": [
+          {
+            "aspect": "career",
+            "count": 6,
+            "positive": 4,
+            "negative": 2,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 18005,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80315641413,
+                "text": null,
+                "source_url": "https://otzovik.com/review_15641413.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 6854,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?6854=",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 6333,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?6333=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 5722,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?5722=",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "infrastructure",
+            "count": 23,
+            "positive": 20,
+            "negative": 3,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 18003,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 18004,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80317331205,
+                "text": null,
+                "source_url": "https://otzovik.com/review_17331205.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 18005,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 18006,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              }
+            ]
+          },
+          {
+            "aspect": "student_life",
+            "count": 10,
+            "positive": 8,
+            "negative": 2,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 18002,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 18007,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 18008,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80315641413,
+                "text": null,
+                "source_url": "https://otzovik.com/review_15641413.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 6854,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?6854=",
+                "sentiment": "positive"
+              }
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "aspect": "administration",
+            "count": 7,
+            "positive": 3,
+            "negative": 4,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 18002,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 18004,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 18005,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80314830580,
+                "text": null,
+                "source_url": "https://otzovik.com/review_14830580.html",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 5765,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?5765=",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "dormitory",
+            "count": 15,
+            "positive": 4,
+            "negative": 9,
+            "neutral": 2,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 18003,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80317331205,
+                "text": null,
+                "source_url": "https://otzovik.com/review_17331205.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 6873,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?6873=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 6854,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?6854=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 80314811079,
+                "text": null,
+                "source_url": "https://otzovik.com/review_14811079.html",
+                "sentiment": "positive"
+              }
+            ]
+          },
+          {
+            "aspect": "teaching",
+            "count": 21,
+            "positive": 8,
+            "negative": 10,
+            "neutral": 3,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 18004,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 18005,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 18007,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 18008,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80315641413,
+                "text": null,
+                "source_url": "https://otzovik.com/review_15641413.html",
+                "sentiment": "positive"
+              }
+            ]
+          }
+        ],
+        "baseline_positive_fraction": 0.49444444444444446,
+        "period_start": "2019-12-14T00:00:00Z",
+        "period_end": "2025-07-23T00:00:00Z",
+        "last_collected_at": "2026-12-02T00:00:00Z",
+        "pending_percent": 0
+      },
+      "dynamics": [
+        {
+          "month": "2019-12",
+          "total": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1,
+          "needs_review": 0
+        },
+        {
+          "month": "2020-02",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2022-06",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2022-08",
+          "total": 2,
+          "positive": 0,
+          "negative": 2,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2022-09",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2022-10",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2023-01",
+          "total": 2,
+          "positive": 2,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2023-02",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2023-03",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2023-06",
+          "total": 4,
+          "positive": 2,
+          "negative": 2,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2023-10",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2024-01",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2024-06",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2024-07",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2024-11",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2024-12",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2025-01",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2025-05",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2025-06",
+          "total": 2,
+          "positive": 1,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2025-07",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        }
+      ],
+      "topics": [
+        {
+          "aspect": "administration",
+          "count": 7,
+          "positive": 3,
+          "negative": 4,
+          "neutral": 0,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 18002,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 18004,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 18005,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 80314830580,
+              "text": null,
+              "source_url": "https://otzovik.com/review_14830580.html",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 5765,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?5765=",
+              "sentiment": "negative"
+            }
+          ]
+        },
+        {
+          "aspect": "career",
+          "count": 6,
+          "positive": 4,
+          "negative": 2,
+          "neutral": 0,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 18005,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 80315641413,
+              "text": null,
+              "source_url": "https://otzovik.com/review_15641413.html",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 6854,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?6854=",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 6333,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?6333=",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 5722,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?5722=",
+              "sentiment": "negative"
+            }
+          ]
+        },
+        {
+          "aspect": "dormitory",
+          "count": 15,
+          "positive": 4,
+          "negative": 9,
+          "neutral": 2,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 18003,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 80317331205,
+              "text": null,
+              "source_url": "https://otzovik.com/review_17331205.html",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 6873,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?6873=",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 6854,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?6854=",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 80314811079,
+              "text": null,
+              "source_url": "https://otzovik.com/review_14811079.html",
+              "sentiment": "positive"
+            }
+          ]
+        },
+        {
+          "aspect": "finance",
+          "count": 2,
+          "positive": 0,
+          "negative": 2,
+          "neutral": 0,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 80314304753,
+              "text": null,
+              "source_url": "https://otzovik.com/review_14304753.html",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 5765,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?5765=",
+              "sentiment": "negative"
+            }
+          ]
+        },
+        {
+          "aspect": "infrastructure",
+          "count": 23,
+          "positive": 20,
+          "negative": 3,
+          "neutral": 0,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 18003,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 18004,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 80317331205,
+              "text": null,
+              "source_url": "https://otzovik.com/review_17331205.html",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 18005,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 18006,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+              "sentiment": "positive"
+            }
+          ]
+        },
+        {
+          "aspect": "student_life",
+          "count": 10,
+          "positive": 8,
+          "negative": 2,
+          "neutral": 0,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 18002,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 18007,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 18008,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 80315641413,
+              "text": null,
+              "source_url": "https://otzovik.com/review_15641413.html",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 6854,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?6854=",
+              "sentiment": "positive"
+            }
+          ]
+        },
+        {
+          "aspect": "teaching",
+          "count": 21,
+          "positive": 8,
+          "negative": 10,
+          "neutral": 3,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 18004,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 18005,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 18007,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 18008,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 80315641413,
+              "text": null,
+              "source_url": "https://otzovik.com/review_15641413.html",
+              "sentiment": "positive"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": 804,
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/",
+          "terms_checked_at": "2026-12-02T00:00:00Z",
+          "review_count": 5
+        },
+        {
+          "id": 803,
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/",
+          "terms_checked_at": "2026-12-02T00:00:00Z",
+          "review_count": 7
+        },
+        {
+          "id": 1,
+          "platform": "Табитуриент",
+          "url": "https://tabiturient.ru/",
+          "terms_checked_at": "2026-12-01T00:00:00Z",
+          "review_count": 9
+        },
+        {
+          "id": 806,
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/",
+          "terms_checked_at": "2026-12-02T00:00:00Z",
+          "review_count": 13
+        }
+      ],
+      "recent_reviews": [
+        {
+          "id": 18002,
+          "university_id": "kubsau",
+          "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+          "short_name": "Кубанский ГАУ",
+          "source": {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
+          },
+          "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+          "source_review_id": "visible-text-sha256:6119612f301b9db9e4a67746636daf398dc1a2afe22bb0be2c2b73aaec4d4225",
+          "text": null,
+          "published_at": "2025-07-23T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 5,
+          "original_score_max": 5,
+          "sentiment": "positive",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "administration",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "student_life",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        },
+        {
+          "id": 18003,
+          "university_id": "kubsau",
+          "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+          "short_name": "Кубанский ГАУ",
+          "source": {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
+          },
+          "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+          "source_review_id": "visible-text-sha256:b5e8f35e8766b5ba8235060d51d8164dbb7da46d87478573666a1382d3dd96d0",
+          "text": null,
+          "published_at": "2025-06-25T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 5,
+          "original_score_max": 5,
+          "sentiment": "positive",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "dormitory",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "infrastructure",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        },
+        {
+          "id": 18004,
+          "university_id": "kubsau",
+          "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+          "short_name": "Кубанский ГАУ",
+          "source": {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
+          },
+          "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+          "source_review_id": "visible-text-sha256:d1bd4f47f38c82da3c543ed899789927b2580ba4fe0a42250a1fb8d96d4c8024",
+          "text": null,
+          "published_at": "2025-06-24T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 1,
+          "original_score_max": 5,
+          "sentiment": "negative",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "administration",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "infrastructure",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "teaching",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        },
+        {
+          "id": 80317331205,
+          "university_id": "kubsau",
+          "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+          "short_name": "Кубанский ГАУ",
+          "source": {
+            "id": 803,
+            "platform": "Отзовик",
+            "url": "https://otzovik.com/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
+          },
+          "source_url": "https://otzovik.com/review_17331205.html",
+          "source_review_id": "17331205",
+          "text": null,
+          "published_at": "2025-05-13T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 4,
+          "original_score_max": 5,
+          "sentiment": "positive",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "dormitory",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "infrastructure",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        },
+        {
+          "id": 18005,
+          "university_id": "kubsau",
+          "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
+          "short_name": "Кубанский ГАУ",
+          "source": {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
+          },
+          "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+          "source_review_id": "visible-text-sha256:b6333af3917b8081236a672916e34c55b4c2d7ee7c1031133e4e46bdacd8a134",
+          "text": null,
+          "published_at": "2025-01-10T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 5,
+          "original_score_max": 5,
+          "sentiment": "positive",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "administration",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "career",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "infrastructure",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "teaching",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        }
+      ],
+      "methodology": {
+        "version": "public-data-v1",
+        "timezone": "Europe/Moscow",
+        "counts": {
+          "universities": 5,
+          "reviews": 182,
+          "approved": 180,
+          "pending_moderation": 2,
+          "sources": 7
+        },
+        "stats": {
+          "universities": 5,
+          "reviews": 182,
+          "approved": 180,
+          "pending_moderation": 2,
+          "sources": 7
+        },
+        "sources": [
+          {
+            "id": 804,
+            "platform": "2ГИС",
+            "url": "https://2gis.ru/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 15
+          },
+          {
+            "id": 805,
+            "platform": "Google Maps",
+            "url": "https://www.google.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 21
+          },
+          {
+            "id": 803,
+            "platform": "Отзовик",
+            "url": "https://otzovik.com/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 32
+          },
+          {
+            "id": 801,
+            "platform": "РосОбразование",
+            "url": "https://ros-obrazovanie.ru/",
+            "terms_checked_at": "2026-12-01T00:00:00Z",
+            "review_count": 14
+          },
+          {
+            "id": 1,
+            "platform": "Табитуриент",
+            "url": "https://tabiturient.ru/",
+            "terms_checked_at": "2026-12-01T00:00:00Z",
+            "review_count": 21
+          },
+          {
+            "id": 802,
+            "platform": "Центр российского образования",
+            "url": "https://rusedu.center/",
+            "terms_checked_at": "2026-12-01T00:00:00Z",
+            "review_count": 18
+          },
+          {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 61
+          }
+        ],
+        "last_updated": "2026-12-02T00:00:00Z",
+        "requires_corpus": false,
+        "models": [
+          {
+            "model_version": "manual-labels-v1",
+            "predictions": 0,
+            "reviews": 182
+          }
+        ],
+        "min_reviews": 10,
+        "smoothing": 10,
+        "min_topic_reviews": 3,
+        "score_formula": "100 × (P + 10 × p₀) / (P + N + U + 10)",
+        "positive_percent_formula": "100 × P / (P + N + U)",
+        "baseline_scope": "Все проверенные отзывы корпуса до применения фильтров",
+        "parameter_status": "Пилотные параметры; калибровка на реальном корпусе ещё не выполнена.",
+        "engine": "browser_rules",
+        "model_version": "ru-aspect-rules-1-browser",
+        "metrics_available": false,
+        "metrics": null,
+        "server_api_available": false,
+        "deployment": "github_pages",
+        "snapshot": true,
+        "exported_at": "2026-12-02T01:22:33Z",
+        "aspects": [
+          {
+            "id": "teaching",
+            "label": "Преподавание и учебный процесс"
+          },
+          {
+            "id": "career",
+            "label": "Практика и трудоустройство"
+          },
+          {
+            "id": "dormitory",
+            "label": "Общежитие"
+          },
+          {
+            "id": "infrastructure",
+            "label": "Инфраструктура"
+          },
+          {
+            "id": "administration",
+            "label": "Администрация"
+          },
+          {
+            "id": "student_life",
+            "label": "Студенческая жизнь"
+          },
+          {
+            "id": "finance",
+            "label": "Стоимость и финансы"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Источники",
+            "text": "Для каждой записи указана площадка и ссылка на публикацию. В пилотной выборке доступны метаданные и тематические метки. Исходные тексты можно прочитать на площадке."
+          },
+          {
+            "title": "Тональность и проверка",
+            "text": "В статистику входят записи, принятые по разметке проекта. Метки ставятся по содержанию, отдельно от оценок авторов. Независимая экспертная проверка не проводилась. Словарный анализ нового текста выполняется в браузере и требует проверки по самому отзыву."
+          },
+          {
+            "title": "Рейтинг",
+            "text": "P — положительные, N — отрицательные, U — нейтральные проверенные отзывы. Среднее p₀ считается до фильтров. Вес сглаживания — 10; при менее чем 10 отзывах место и оценка не публикуются."
+          },
+          {
+            "title": "Аспекты",
+            "text": "Проверенная тема учитывается один раз на отзыв. Сильная или слабая сторона требует не менее трёх подтверждений соответствующей тональности. Непроверенные темы исключаются."
+          },
+          {
+            "title": "Ограничения",
+            "text": "Выборка собрана из открытых публикаций и отражает опыт их авторов. Источники и периоды различаются по вузам. Для решения о поступлении проверяйте повторяющиеся темы и актуальные условия конкретной программы."
+          }
+        ]
+      }
+    },
     "omgau": {
       "university": {
         "id": "omgau",
@@ -9108,8 +10841,8 @@
         "negative": 6,
         "neutral": 5,
         "positive_percent": 57.69230769230769,
-        "smoothed_score": 54.64071856287425,
-        "rank": 1,
+        "smoothed_score": 55.401234567901234,
+        "rank": 2,
         "small_sample": false,
         "eligible": true,
         "status": "ranked",
@@ -9305,7 +11038,7 @@
           }
         ],
         "weaknesses": [],
-        "baseline_positive_fraction": 0.46706586826347307,
+        "baseline_positive_fraction": 0.49444444444444446,
         "period_start": "2018-07-24T00:00:00Z",
         "period_end": "2022-04-16T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -9898,15 +11631,15 @@
         "timezone": "Europe/Moscow",
         "counts": {
           "universities": 5,
-          "reviews": 169,
-          "approved": 167,
+          "reviews": 182,
+          "approved": 180,
           "pending_moderation": 2,
           "sources": 7
         },
         "stats": {
           "universities": 5,
-          "reviews": 169,
-          "approved": 167,
+          "reviews": 182,
+          "approved": 180,
           "pending_moderation": 2,
           "sources": 7
         },
@@ -9958,7 +11691,7 @@
             "platform": "Яндекс Карты",
             "url": "https://yandex.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 48
+            "review_count": 61
           }
         ],
         "last_updated": "2026-12-02T00:00:00Z",
@@ -9967,7 +11700,7 @@
           {
             "model_version": "manual-labels-v1",
             "predictions": 0,
-            "reviews": 169
+            "reviews": 182
           }
         ],
         "min_reviews": 10,
@@ -9984,7 +11717,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T01:07:04Z",
+        "exported_at": "2026-12-02T01:22:33Z",
         "aspects": [
           {
             "id": "teaching",
@@ -10055,8 +11788,8 @@
         "negative": 17,
         "neutral": 3,
         "positive_percent": 50,
-        "smoothed_score": 49.34131736526946,
-        "rank": 2,
+        "smoothed_score": 49.888888888888886,
+        "rank": 3,
         "small_sample": false,
         "eligible": true,
         "status": "ranked",
@@ -10345,7 +12078,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.46706586826347307,
+        "baseline_positive_fraction": 0.49444444444444446,
         "period_start": "2015-11-03T00:00:00Z",
         "period_end": "2026-10-18T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -11114,15 +12847,15 @@
         "timezone": "Europe/Moscow",
         "counts": {
           "universities": 5,
-          "reviews": 169,
-          "approved": 167,
+          "reviews": 182,
+          "approved": 180,
           "pending_moderation": 2,
           "sources": 7
         },
         "stats": {
           "universities": 5,
-          "reviews": 169,
-          "approved": 167,
+          "reviews": 182,
+          "approved": 180,
           "pending_moderation": 2,
           "sources": 7
         },
@@ -11174,7 +12907,7 @@
             "platform": "Яндекс Карты",
             "url": "https://yandex.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 48
+            "review_count": 61
           }
         ],
         "last_updated": "2026-12-02T00:00:00Z",
@@ -11183,7 +12916,7 @@
           {
             "model_version": "manual-labels-v1",
             "predictions": 0,
-            "reviews": 169
+            "reviews": 182
           }
         ],
         "min_reviews": 10,
@@ -11200,7 +12933,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T01:07:04Z",
+        "exported_at": "2026-12-02T01:22:33Z",
         "aspects": [
           {
             "id": "teaching",
@@ -11271,8 +13004,8 @@
         "negative": 19,
         "neutral": 5,
         "positive_percent": 45.45454545454545,
-        "smoothed_score": 45.686404967842094,
-        "rank": 3,
+        "smoothed_score": 46.19341563786008,
+        "rank": 4,
         "small_sample": false,
         "eligible": true,
         "status": "ranked",
@@ -11521,7 +13254,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.46706586826347307,
+        "baseline_positive_fraction": 0.49444444444444446,
         "period_start": "2015-01-22T00:00:00Z",
         "period_end": "2025-12-09T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -12303,15 +14036,15 @@
         "timezone": "Europe/Moscow",
         "counts": {
           "universities": 5,
-          "reviews": 169,
-          "approved": 167,
+          "reviews": 182,
+          "approved": 180,
           "pending_moderation": 2,
           "sources": 7
         },
         "stats": {
           "universities": 5,
-          "reviews": 169,
-          "approved": 167,
+          "reviews": 182,
+          "approved": 180,
           "pending_moderation": 2,
           "sources": 7
         },
@@ -12363,7 +14096,7 @@
             "platform": "Яндекс Карты",
             "url": "https://yandex.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 48
+            "review_count": 61
           }
         ],
         "last_updated": "2026-12-02T00:00:00Z",
@@ -12372,7 +14105,7 @@
           {
             "model_version": "manual-labels-v1",
             "predictions": 0,
-            "reviews": 169
+            "reviews": 182
           }
         ],
         "min_reviews": 10,
@@ -12389,1021 +14122,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T01:07:04Z",
-        "aspects": [
-          {
-            "id": "teaching",
-            "label": "Преподавание и учебный процесс"
-          },
-          {
-            "id": "career",
-            "label": "Практика и трудоустройство"
-          },
-          {
-            "id": "dormitory",
-            "label": "Общежитие"
-          },
-          {
-            "id": "infrastructure",
-            "label": "Инфраструктура"
-          },
-          {
-            "id": "administration",
-            "label": "Администрация"
-          },
-          {
-            "id": "student_life",
-            "label": "Студенческая жизнь"
-          },
-          {
-            "id": "finance",
-            "label": "Стоимость и финансы"
-          }
-        ],
-        "sections": [
-          {
-            "title": "Источники",
-            "text": "Для каждой записи указана площадка и ссылка на публикацию. В пилотной выборке доступны метаданные и тематические метки. Исходные тексты можно прочитать на площадке."
-          },
-          {
-            "title": "Тональность и проверка",
-            "text": "В статистику входят записи, принятые по разметке проекта. Метки ставятся по содержанию, отдельно от оценок авторов. Независимая экспертная проверка не проводилась. Словарный анализ нового текста выполняется в браузере и требует проверки по самому отзыву."
-          },
-          {
-            "title": "Рейтинг",
-            "text": "P — положительные, N — отрицательные, U — нейтральные проверенные отзывы. Среднее p₀ считается до фильтров. Вес сглаживания — 10; при менее чем 10 отзывах место и оценка не публикуются."
-          },
-          {
-            "title": "Аспекты",
-            "text": "Проверенная тема учитывается один раз на отзыв. Сильная или слабая сторона требует не менее трёх подтверждений соответствующей тональности. Непроверенные темы исключаются."
-          },
-          {
-            "title": "Ограничения",
-            "text": "Выборка собрана из открытых публикаций и отражает опыт их авторов. Источники и периоды различаются по вузам. Для решения о поступлении проверяйте повторяющиеся темы и актуальные условия конкретной программы."
-          }
-        ]
-      }
-    },
-    "kubsau": {
-      "university": {
-        "id": "kubsau",
-        "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
-        "short_name": "Кубанский ГАУ",
-        "city": "Краснодар",
-        "region": "Краснодарский край",
-        "official_url": "https://kubsau.ru/",
-        "official_url_live_verified": false,
-        "reviews_total": 21,
-        "eligible_reviews": 21,
-        "pending_reviews": 0,
-        "positive": 9,
-        "negative": 11,
-        "neutral": 1,
-        "positive_percent": 42.857142857142854,
-        "smoothed_score": 44.09889897624107,
-        "rank": 4,
-        "small_sample": false,
-        "eligible": true,
-        "status": "ranked",
-        "reliability": "limited",
-        "strengths": [
-          {
-            "aspect": "career",
-            "count": 5,
-            "positive": 3,
-            "negative": 2,
-            "neutral": 0,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 80315641413,
-                "text": null,
-                "source_url": "https://otzovik.com/review_15641413.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 6854,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?6854=",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 6333,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?6333=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 5722,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?5722=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 12052,
-                "text": null,
-                "source_url": "https://2gis.ru/krasnodar/firm/3237490513155597/tab/reviews",
-                "sentiment": "positive"
-              }
-            ]
-          },
-          {
-            "aspect": "infrastructure",
-            "count": 13,
-            "positive": 10,
-            "negative": 3,
-            "neutral": 0,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 80317331205,
-                "text": null,
-                "source_url": "https://otzovik.com/review_17331205.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80315641413,
-                "text": null,
-                "source_url": "https://otzovik.com/review_15641413.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80314830580,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14830580.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80314811079,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14811079.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80314304753,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14304753.html",
-                "sentiment": "positive"
-              }
-            ]
-          },
-          {
-            "aspect": "student_life",
-            "count": 7,
-            "positive": 5,
-            "negative": 2,
-            "neutral": 0,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 80315641413,
-                "text": null,
-                "source_url": "https://otzovik.com/review_15641413.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 6854,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?6854=",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80314830580,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14830580.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80314203195,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14203195.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 5907,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?5907=",
-                "sentiment": "negative"
-              }
-            ]
-          }
-        ],
-        "weaknesses": [
-          {
-            "aspect": "dormitory",
-            "count": 14,
-            "positive": 3,
-            "negative": 9,
-            "neutral": 2,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 80317331205,
-                "text": null,
-                "source_url": "https://otzovik.com/review_17331205.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 6873,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?6873=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 6854,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?6854=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80314811079,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14811079.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80314304753,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14304753.html",
-                "sentiment": "neutral"
-              }
-            ]
-          },
-          {
-            "aspect": "teaching",
-            "count": 17,
-            "positive": 5,
-            "negative": 9,
-            "neutral": 3,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 80315641413,
-                "text": null,
-                "source_url": "https://otzovik.com/review_15641413.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 6873,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?6873=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 6854,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?6854=",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80314830580,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14830580.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80314811079,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14811079.html",
-                "sentiment": "positive"
-              }
-            ]
-          }
-        ],
-        "baseline_positive_fraction": 0.46706586826347307,
-        "period_start": "2019-12-14T00:00:00Z",
-        "period_end": "2025-05-13T00:00:00Z",
-        "last_collected_at": "2026-12-02T00:00:00Z",
-        "pending_percent": 0
-      },
-      "dynamics": [
-        {
-          "month": "2019-12",
-          "total": 1,
-          "positive": 0,
-          "negative": 0,
-          "neutral": 1,
-          "needs_review": 0
-        },
-        {
-          "month": "2020-02",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2022-06",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2022-08",
-          "total": 2,
-          "positive": 0,
-          "negative": 2,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2022-09",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2022-10",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2023-01",
-          "total": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2023-02",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2023-03",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2023-06",
-          "total": 4,
-          "positive": 2,
-          "negative": 2,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2024-01",
-          "total": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2025-05",
-          "total": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0,
-          "needs_review": 0
-        }
-      ],
-      "topics": [
-        {
-          "aspect": "administration",
-          "count": 2,
-          "positive": 0,
-          "negative": 2,
-          "neutral": 0,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 80314830580,
-              "text": null,
-              "source_url": "https://otzovik.com/review_14830580.html",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 5765,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?5765=",
-              "sentiment": "negative"
-            }
-          ]
-        },
-        {
-          "aspect": "career",
-          "count": 5,
-          "positive": 3,
-          "negative": 2,
-          "neutral": 0,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 80315641413,
-              "text": null,
-              "source_url": "https://otzovik.com/review_15641413.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 6854,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?6854=",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 6333,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?6333=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 5722,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?5722=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 12052,
-              "text": null,
-              "source_url": "https://2gis.ru/krasnodar/firm/3237490513155597/tab/reviews",
-              "sentiment": "positive"
-            }
-          ]
-        },
-        {
-          "aspect": "dormitory",
-          "count": 14,
-          "positive": 3,
-          "negative": 9,
-          "neutral": 2,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 80317331205,
-              "text": null,
-              "source_url": "https://otzovik.com/review_17331205.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 6873,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?6873=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 6854,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?6854=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 80314811079,
-              "text": null,
-              "source_url": "https://otzovik.com/review_14811079.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 80314304753,
-              "text": null,
-              "source_url": "https://otzovik.com/review_14304753.html",
-              "sentiment": "neutral"
-            }
-          ]
-        },
-        {
-          "aspect": "finance",
-          "count": 2,
-          "positive": 0,
-          "negative": 2,
-          "neutral": 0,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 80314304753,
-              "text": null,
-              "source_url": "https://otzovik.com/review_14304753.html",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 5765,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?5765=",
-              "sentiment": "negative"
-            }
-          ]
-        },
-        {
-          "aspect": "infrastructure",
-          "count": 13,
-          "positive": 10,
-          "negative": 3,
-          "neutral": 0,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 80317331205,
-              "text": null,
-              "source_url": "https://otzovik.com/review_17331205.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 80315641413,
-              "text": null,
-              "source_url": "https://otzovik.com/review_15641413.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 80314830580,
-              "text": null,
-              "source_url": "https://otzovik.com/review_14830580.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 80314811079,
-              "text": null,
-              "source_url": "https://otzovik.com/review_14811079.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 80314304753,
-              "text": null,
-              "source_url": "https://otzovik.com/review_14304753.html",
-              "sentiment": "positive"
-            }
-          ]
-        },
-        {
-          "aspect": "student_life",
-          "count": 7,
-          "positive": 5,
-          "negative": 2,
-          "neutral": 0,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 80315641413,
-              "text": null,
-              "source_url": "https://otzovik.com/review_15641413.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 6854,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?6854=",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 80314830580,
-              "text": null,
-              "source_url": "https://otzovik.com/review_14830580.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 80314203195,
-              "text": null,
-              "source_url": "https://otzovik.com/review_14203195.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 5907,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?5907=",
-              "sentiment": "negative"
-            }
-          ]
-        },
-        {
-          "aspect": "teaching",
-          "count": 17,
-          "positive": 5,
-          "negative": 9,
-          "neutral": 3,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 80315641413,
-              "text": null,
-              "source_url": "https://otzovik.com/review_15641413.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 6873,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?6873=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 6854,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?6854=",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 80314830580,
-              "text": null,
-              "source_url": "https://otzovik.com/review_14830580.html",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 80314811079,
-              "text": null,
-              "source_url": "https://otzovik.com/review_14811079.html",
-              "sentiment": "positive"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "id": 804,
-          "platform": "2ГИС",
-          "url": "https://2gis.ru/",
-          "terms_checked_at": "2026-12-02T00:00:00Z",
-          "review_count": 5
-        },
-        {
-          "id": 803,
-          "platform": "Отзовик",
-          "url": "https://otzovik.com/",
-          "terms_checked_at": "2026-12-02T00:00:00Z",
-          "review_count": 7
-        },
-        {
-          "id": 1,
-          "platform": "Табитуриент",
-          "url": "https://tabiturient.ru/",
-          "terms_checked_at": "2026-12-01T00:00:00Z",
-          "review_count": 9
-        }
-      ],
-      "recent_reviews": [
-        {
-          "id": 80317331205,
-          "university_id": "kubsau",
-          "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
-          "short_name": "Кубанский ГАУ",
-          "source": {
-            "id": 803,
-            "platform": "Отзовик",
-            "url": "https://otzovik.com/",
-            "terms_checked_at": "2026-12-02T00:00:00Z"
-          },
-          "source_url": "https://otzovik.com/review_17331205.html",
-          "source_review_id": "17331205",
-          "text": null,
-          "published_at": "2025-05-13T00:00:00Z",
-          "collected_at": "2026-12-02T00:00:00Z",
-          "original_score": 4,
-          "original_score_max": 5,
-          "sentiment": "positive",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "dormitory",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "infrastructure",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        },
-        {
-          "id": 80315641413,
-          "university_id": "kubsau",
-          "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
-          "short_name": "Кубанский ГАУ",
-          "source": {
-            "id": 803,
-            "platform": "Отзовик",
-            "url": "https://otzovik.com/",
-            "terms_checked_at": "2026-12-02T00:00:00Z"
-          },
-          "source_url": "https://otzovik.com/review_15641413.html",
-          "source_review_id": "15641413",
-          "text": null,
-          "published_at": "2024-01-08T00:00:00Z",
-          "collected_at": "2026-12-02T00:00:00Z",
-          "original_score": 5,
-          "original_score_max": 5,
-          "sentiment": "positive",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "career",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "infrastructure",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "student_life",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "teaching",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        },
-        {
-          "id": 6873,
-          "university_id": "kubsau",
-          "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
-          "short_name": "Кубанский ГАУ",
-          "source": {
-            "id": 1,
-            "platform": "Табитуриент",
-            "url": "https://tabiturient.ru/",
-            "terms_checked_at": "2026-12-01T00:00:00Z"
-          },
-          "source_url": "https://tabiturient.ru/sliv/n/?6873=",
-          "source_review_id": "6873",
-          "text": null,
-          "published_at": "2023-06-27T00:00:00Z",
-          "collected_at": "2026-12-01T00:00:00Z",
-          "original_score": null,
-          "original_score_max": null,
-          "sentiment": "negative",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "dormitory",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "teaching",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        },
-        {
-          "id": 6854,
-          "university_id": "kubsau",
-          "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
-          "short_name": "Кубанский ГАУ",
-          "source": {
-            "id": 1,
-            "platform": "Табитуриент",
-            "url": "https://tabiturient.ru/",
-            "terms_checked_at": "2026-12-01T00:00:00Z"
-          },
-          "source_url": "https://tabiturient.ru/sliv/n/?6854=",
-          "source_review_id": "6854",
-          "text": null,
-          "published_at": "2023-06-23T00:00:00Z",
-          "collected_at": "2026-12-01T00:00:00Z",
-          "original_score": null,
-          "original_score_max": null,
-          "sentiment": "positive",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "career",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "dormitory",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "student_life",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "teaching",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        },
-        {
-          "id": 80314830580,
-          "university_id": "kubsau",
-          "full_name": "Кубанский государственный аграрный университет имени И. Т. Трубилина",
-          "short_name": "Кубанский ГАУ",
-          "source": {
-            "id": 803,
-            "platform": "Отзовик",
-            "url": "https://otzovik.com/",
-            "terms_checked_at": "2026-12-02T00:00:00Z"
-          },
-          "source_url": "https://otzovik.com/review_14830580.html",
-          "source_review_id": "14830580",
-          "text": null,
-          "published_at": "2023-06-12T00:00:00Z",
-          "collected_at": "2026-12-02T00:00:00Z",
-          "original_score": 5,
-          "original_score_max": 5,
-          "sentiment": "negative",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "administration",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "infrastructure",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "student_life",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "teaching",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        }
-      ],
-      "methodology": {
-        "version": "public-data-v1",
-        "timezone": "Europe/Moscow",
-        "counts": {
-          "universities": 5,
-          "reviews": 169,
-          "approved": 167,
-          "pending_moderation": 2,
-          "sources": 7
-        },
-        "stats": {
-          "universities": 5,
-          "reviews": 169,
-          "approved": 167,
-          "pending_moderation": 2,
-          "sources": 7
-        },
-        "sources": [
-          {
-            "id": 804,
-            "platform": "2ГИС",
-            "url": "https://2gis.ru/",
-            "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 15
-          },
-          {
-            "id": 805,
-            "platform": "Google Maps",
-            "url": "https://www.google.com/maps/",
-            "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 21
-          },
-          {
-            "id": 803,
-            "platform": "Отзовик",
-            "url": "https://otzovik.com/",
-            "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 32
-          },
-          {
-            "id": 801,
-            "platform": "РосОбразование",
-            "url": "https://ros-obrazovanie.ru/",
-            "terms_checked_at": "2026-12-01T00:00:00Z",
-            "review_count": 14
-          },
-          {
-            "id": 1,
-            "platform": "Табитуриент",
-            "url": "https://tabiturient.ru/",
-            "terms_checked_at": "2026-12-01T00:00:00Z",
-            "review_count": 21
-          },
-          {
-            "id": 802,
-            "platform": "Центр российского образования",
-            "url": "https://rusedu.center/",
-            "terms_checked_at": "2026-12-01T00:00:00Z",
-            "review_count": 18
-          },
-          {
-            "id": 806,
-            "platform": "Яндекс Карты",
-            "url": "https://yandex.com/maps/",
-            "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 48
-          }
-        ],
-        "last_updated": "2026-12-02T00:00:00Z",
-        "requires_corpus": false,
-        "models": [
-          {
-            "model_version": "manual-labels-v1",
-            "predictions": 0,
-            "reviews": 169
-          }
-        ],
-        "min_reviews": 10,
-        "smoothing": 10,
-        "min_topic_reviews": 3,
-        "score_formula": "100 × (P + 10 × p₀) / (P + N + U + 10)",
-        "positive_percent_formula": "100 × P / (P + N + U)",
-        "baseline_scope": "Все проверенные отзывы корпуса до применения фильтров",
-        "parameter_status": "Пилотные параметры; калибровка на реальном корпусе ещё не выполнена.",
-        "engine": "browser_rules",
-        "model_version": "ru-aspect-rules-1-browser",
-        "metrics_available": false,
-        "metrics": null,
-        "server_api_available": false,
-        "deployment": "github_pages",
-        "snapshot": true,
-        "exported_at": "2026-12-02T01:07:04Z",
+        "exported_at": "2026-12-02T01:22:33Z",
         "aspects": [
           {
             "id": "teaching",
@@ -13474,7 +14193,7 @@
         "negative": 19,
         "neutral": 3,
         "positive_percent": 38.888888888888886,
-        "smoothed_score": 40.588388440510286,
+        "smoothed_score": 41.18357487922705,
         "rank": 5,
         "small_sample": false,
         "eligible": true,
@@ -13684,7 +14403,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.46706586826347307,
+        "baseline_positive_fraction": 0.49444444444444446,
         "period_start": "2017-01-23T00:00:00Z",
         "period_end": "2025-10-11T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -14353,15 +15072,15 @@
         "timezone": "Europe/Moscow",
         "counts": {
           "universities": 5,
-          "reviews": 169,
-          "approved": 167,
+          "reviews": 182,
+          "approved": 180,
           "pending_moderation": 2,
           "sources": 7
         },
         "stats": {
           "universities": 5,
-          "reviews": 169,
-          "approved": 167,
+          "reviews": 182,
+          "approved": 180,
           "pending_moderation": 2,
           "sources": 7
         },
@@ -14413,7 +15132,7 @@
             "platform": "Яндекс Карты",
             "url": "https://yandex.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 48
+            "review_count": 61
           }
         ],
         "last_updated": "2026-12-02T00:00:00Z",
@@ -14422,7 +15141,7 @@
           {
             "model_version": "manual-labels-v1",
             "predictions": 0,
-            "reviews": 169
+            "reviews": 182
           }
         ],
         "min_reviews": 10,
@@ -14439,7 +15158,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T01:07:04Z",
+        "exported_at": "2026-12-02T01:22:33Z",
         "aspects": [
           {
             "id": "teaching",
@@ -14500,15 +15219,15 @@
     "timezone": "Europe/Moscow",
     "counts": {
       "universities": 5,
-      "reviews": 169,
-      "approved": 167,
+      "reviews": 182,
+      "approved": 180,
       "pending_moderation": 2,
       "sources": 7
     },
     "stats": {
       "universities": 5,
-      "reviews": 169,
-      "approved": 167,
+      "reviews": 182,
+      "approved": 180,
       "pending_moderation": 2,
       "sources": 7
     },
@@ -14560,7 +15279,7 @@
         "platform": "Яндекс Карты",
         "url": "https://yandex.com/maps/",
         "terms_checked_at": "2026-12-02T00:00:00Z",
-        "review_count": 48
+        "review_count": 61
       }
     ],
     "last_updated": "2026-12-02T00:00:00Z",
@@ -14569,7 +15288,7 @@
       {
         "model_version": "manual-labels-v1",
         "predictions": 0,
-        "reviews": 169
+        "reviews": 182
       }
     ],
     "min_reviews": 10,
@@ -14586,7 +15305,7 @@
     "server_api_available": false,
     "deployment": "github_pages",
     "snapshot": true,
-    "exported_at": "2026-12-02T01:07:04Z",
+    "exported_at": "2026-12-02T01:22:33Z",
     "aspects": [
       {
         "id": "teaching",
@@ -14649,7 +15368,7 @@
     "ml_trained": false,
     "model_diagnostic": null,
     "deployment": "github_pages",
-    "exported_at": "2026-12-02T01:07:04Z",
+    "exported_at": "2026-12-02T01:22:33Z",
     "limitation": "Публичные данные обновляются через GitHub. Анализ работает локально; обученная модель не подключена."
   }
 }
