@@ -22,6 +22,7 @@
   });
 
   function calendarDate(value) {
+    if (value === null) return null;
     const parsed = new Date(value);
     if (!Number.isFinite(parsed.getTime())) throw new Error("В опубликованных данных есть неверная дата отзыва");
     const parts = Object.fromEntries(calendarFormatter.formatToParts(parsed).map(part => [part.type, part.value]));
@@ -99,9 +100,12 @@
       if (selected.sentiment && review.sentiment !== selected.sentiment) return false;
       if (selected.source_id && String(review.source?.id) !== selected.source_id) return false;
       if (selected.aspect && !(review.aspects || []).some(aspect => aspect.aspect === selected.aspect)) return false;
-      const publishedDay = calendarDate(review.published_at);
-      if (selected.date_from && publishedDay < selected.date_from) return false;
-      if (selected.date_to && publishedDay > selected.date_to) return false;
+      if (selected.date_from || selected.date_to) {
+        const publishedDay = calendarDate(review.published_at);
+        if (publishedDay === null) return false;
+        if (selected.date_from && publishedDay < selected.date_from) return false;
+        if (selected.date_to && publishedDay > selected.date_to) return false;
+      }
       if (searchText && query) {
         const publicText = approved(review.display_allowed) ? review.text : null;
         if (![publicText, university.full_name, university.short_name].some(value => casefold(value).includes(query))) return false;
@@ -111,7 +115,7 @@
   }
 
   function reviewOrder(left, right) {
-    return compare(right.published_at, left.published_at) || compare(Number(right.id), Number(left.id));
+    return compare(right.published_at ?? "", left.published_at ?? "") || compare(Number(right.id), Number(left.id));
   }
 
   function topics(reviews) {
@@ -153,7 +157,7 @@
       const small = count < minimum;
       const counts = Object.fromEntries([...sentiments].map(sentiment => [sentiment, validRows.filter(review => review.sentiment === sentiment).length]));
       const signals = topics(validRows);
-      const publications = rows.map(review => review.published_at).sort(compare);
+      const publications = rows.map(review => review.published_at).filter(value => value !== null).sort(compare);
       const collections = rows.map(review => review.collected_at).sort(compare);
       const identity = Object.fromEntries(Object.entries(university).filter(([key]) => !aggregateKeys.has(key)));
       return {
@@ -212,11 +216,13 @@
     const monthly = new Map();
     const sources = new Map();
     for (const review of reviews) {
-      const month = calendarDate(review.published_at).slice(0, 7);
-      if (!monthly.has(month)) monthly.set(month, {month, total: 0, positive: 0, negative: 0, neutral: 0, needs_review: 0});
-      const counts = monthly.get(month);
-      counts.total += 1;
-      counts[eligible(review) ? review.sentiment : "needs_review"] += 1;
+      const month = calendarDate(review.published_at)?.slice(0, 7);
+      if (month) {
+        if (!monthly.has(month)) monthly.set(month, {month, total: 0, positive: 0, negative: 0, neutral: 0, needs_review: 0});
+        const counts = monthly.get(month);
+        counts.total += 1;
+        counts[eligible(review) ? review.sentiment : "needs_review"] += 1;
+      }
       const source = review.source;
       if (!sources.has(source.id)) sources.set(source.id, {
         id: source.id, platform: source.platform, url: source.url, terms_checked_at: source.terms_checked_at, review_count: 0,
