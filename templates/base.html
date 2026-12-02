@@ -9,10 +9,10 @@
   <title>{% block title %}АГРО / ОТЗЫВЫ — выбор аграрного вуза{% endblock %}</title>
   <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}">
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-  {% if config.get('PAGE_MODE') == 'pages' %}
+{% if config.get('PAGE_MODE') == 'pages' %}
   <script src="{{ url_for('static', filename='pages-nlp.js') }}" defer></script>
   <script src="{{ url_for('static', filename='pages-api.js') }}" defer></script>
-  {% endif %}
+{% endif %}
   <script src="{{ url_for('static', filename='app.js') }}" defer></script>
 </head>
 <body data-page="{% block page %}home{% endblock %}" {% block body_attributes %}{% endblock %}>

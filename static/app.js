@@ -130,13 +130,20 @@
     const stats = node('div', 'card-stats');
     const positive = node('div');
     append(positive, node('strong', '', percent(item.positive_percent)), node('span', '', `положительных среди проверенных (${integer(item.eligible_reviews ?? 0)})`));
+    const reviewCount = item.reviews_total ?? item.review_count ?? 0;
     const reviews = node('div', 'card-reviews');
-    append(reviews, node('strong', '', integer(item.reviews_total ?? item.review_count ?? 0)), node('span', '', 'отзывов в базе'));
+    append(reviews, node('strong', '', integer(reviewCount)), node('span', '', 'отзывов в базе'));
     append(stats, positive, reviews);
     const footer = node('div', 'card-footer');
     const actions = node('div', 'catalog-card-actions');
     const universityId = encodeURIComponent(item.id);
-    append(actions, link('Подробнее →', `/universities/${universityId}`), link('Отзывы', `/reviews?university_id=${universityId}`));
+    const detailUrl = `/universities/${universityId}`;
+    actions.append(link('Подробнее →', detailUrl));
+    if (reviewCount > 0) {
+      actions.append(link('Отзывы', `/reviews?university_id=${universityId}`));
+    } else if (item.review_sources?.some(source => safeUrl(source.url))) {
+      actions.append(link('Отзывы', `${detailUrl}#sources`));
+    }
     append(footer, actions, node('span', 'reliability', reliabilityLabels[item.reliability] || (item.small_sample ? 'Недостаточно данных' : '')));
     append(card, stats, footer);
     return card;
@@ -579,17 +586,14 @@
           wrap.append(table);
           dynamics.append(wrap);
         } else dynamics.append(empty('История ещё не сформирована', 'Для отображения динамики нужны отзывы с датами публикации.'));
-        const reviews = detailSection('recent-reviews', 'Последние отзывы', link('Все отзывы →', `/reviews?university_id=${encodeURIComponent(id)}`, 'text-link'));
-        const reviewGrid = node('div', 'review-grid');
-        for (const review of data.recent_reviews || []) reviewGrid.append(reviewCard({...review, university, university_id: id}));
-        reviews.append(reviewGrid.childElementCount ? reviewGrid : empty('Пока нет отзывов', 'В базе ещё нет подтверждённых отзывов об этом университете. Случайные примеры не используются для рейтинга.'));
         const sources = detailSection('sources', 'Источники данных', link('Правила работы с данными →', '/methodology#sources', 'text-link'));
         const reviewPages = node('div', 'source-list');
         for (const source of university.review_sources || []) {
           if (!safeUrl(source.url)) continue;
           reviewPages.append(link(`Отзывы на площадке «${source.platform}» →`, source.url, 'source-card text-link', true));
         }
-        if (reviewPages.childElementCount) {
+        const hasReviewPages = reviewPages.childElementCount > 0;
+        if (hasReviewPages) {
           const reviewDirectory = node('div', 'info-card');
           append(reviewDirectory, node('h3', '', 'Где читать отзывы'), reviewPages);
           sources.append(reviewDirectory);
@@ -604,9 +608,19 @@
           sourceList.append(card);
         }
         if (sourceList.childElementCount) sources.append(sourceList);
-        else if (!reviewPages.childElementCount) sources.append(empty('Источники ещё не подключены', 'Для сбора и показа отзывов необходимо проверить условия использования каждой площадки.'));
+        else if (!hasReviewPages) sources.append(empty('Ссылок на отзывы пока нет', 'В открытых источниках не удалось подтвердить страницу с отзывами об этом вузе.'));
+        const reviewGrid = node('div', 'review-grid');
+        for (const review of data.recent_reviews || []) reviewGrid.append(reviewCard({...review, university, university_id: id}));
+        const hasRecentReviews = reviewGrid.childElementCount > 0;
+        const reviews = detailSection('recent-reviews', 'Последние отзывы', hasRecentReviews
+          ? link('Все отзывы →', `/reviews?university_id=${encodeURIComponent(id)}`, 'text-link') : null);
+        reviews.append(hasRecentReviews ? reviewGrid : empty('Пока нет отзывов в базе',
+          hasReviewPages ? 'Отзывы о вузе можно прочитать на площадках из списка источников.' : 'В базе ещё нет подтверждённых отзывов об этом университете.',
+          hasReviewPages ? link('Где читать отзывы →', '#sources', 'text-link') : null));
         append(container, distribution, signals, topics, dynamics, reviews, sources);
         container.setAttribute('aria-busy', 'false');
+        const fragment = document.getElementById(location.hash.slice(1));
+        if (fragment && container.contains(fragment)) fragment.scrollIntoView({block: 'start', behavior: 'instant'});
       } catch (error) { fail(container, error, load); }
     };
     await load();

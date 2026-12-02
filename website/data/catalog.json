@@ -112,6 +112,861 @@
           "url": "https://yandex.ru/maps/org/omskiy_gosudarstvenny_agrarny_universitet_imeni_p_a_stolypina/1200981853/reviews/"
         }
       ]
+    },
+    {
+      "id": "belgau",
+      "full_name": "Белгородский государственный аграрный университет имени В. Я. Горина",
+      "short_name": "Белгородский ГАУ",
+      "city": "Майский",
+      "region": "Белгородская область",
+      "official_url": "https://belgau.ru/about/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/belgorodskiy_gosudarstvenny_agrarny_universitet_imeni_v_ya_gorina/193841040058/reviews/"
+        },
+        {
+          "platform": "2ГИС · приёмная ректора",
+          "url": "https://2gis.ru/belgorod/firm/6474908011866262"
+        },
+        {
+          "platform": "Вузопедия",
+          "url": "https://vuzopedia.ru/vuz/3855/otziv"
+        },
+        {
+          "platform": "Поступашкин",
+          "url": "https://www.postupashkin.ru/catalog/belgorodskiy-gau/otzyvy"
+        }
+      ]
+    },
+    {
+      "id": "bryanskgau",
+      "full_name": "Брянский государственный аграрный университет",
+      "short_name": "Брянский ГАУ",
+      "city": "Кокино",
+      "region": "Брянская область",
+      "official_url": "https://www.bgsha.com/ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/bryanskiy_gosudarstvenny_agrarny_universitet/1591856089/reviews/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/bryansk/firm/8726252559009015"
+        },
+        {
+          "platform": "Проверили.ру",
+          "url": "https://proverili.ru/bryansk/bgau/otzyvi"
+        }
+      ]
+    },
+    {
+      "id": "voronezhgau",
+      "full_name": "Воронежский государственный аграрный университет имени императора Петра I",
+      "short_name": "Воронежский ГАУ",
+      "city": "Воронеж",
+      "region": "Воронежская область",
+      "official_url": "https://www.vsau.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/voronezhskiy_gosudarstvenny_agrarny_universitet_imeni_imperatora_petra_i/1266422156/reviews/"
+        },
+        {
+          "platform": "2ГИС · экономический факультет",
+          "url": "https://2gis.ru/voronezh/firm/4363845686702229/tab/reviews"
+        },
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/reviews/voronezhskiy_gosudarstvenniy_agrarniy_universitet_imeni_petra_i_russia_voronezh/"
+        }
+      ]
+    },
+    {
+      "id": "kostromagskha",
+      "full_name": "Костромская государственная сельскохозяйственная академия",
+      "short_name": "Костромская ГСХА",
+      "city": "Караваево",
+      "region": "Костромская область",
+      "official_url": "https://kgsxa.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты · главный корпус",
+          "url": "https://yandex.com/maps/org/kostromskaya_gskha_glavny_korpus/1124013243/reviews/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/kostroma/firm/4785602885060357/tab/reviews"
+        },
+        {
+          "platform": "Поступашкин",
+          "url": "https://www.postupashkin.ru/catalog/fgbou-vpo-kostromskaya-gsha/otzyvy"
+        }
+      ]
+    },
+    {
+      "id": "kurskgau",
+      "full_name": "Курский государственный аграрный университет имени И. И. Иванова",
+      "short_name": "Курский ГАУ",
+      "city": "Курск",
+      "region": "Курская область",
+      "official_url": "https://kursksau.ru/",
+      "official_url_live_verified": false,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/kurskiy_gosudarstvenny_agrarny_universitet/1002002855/reviews/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/kursk/firm/10274364930918481"
+        },
+        {
+          "platform": "Поступашкин",
+          "url": "https://www.postupashkin.ru/catalog/kurskiy-gau/otzyvy"
+        }
+      ]
+    },
+    {
+      "id": "skryabin",
+      "full_name": "Московская государственная академия ветеринарной медицины и биотехнологии — МВА имени К. И. Скрябина",
+      "short_name": "МВА имени К. И. Скрябина",
+      "city": "Москва",
+      "region": "Москва",
+      "official_url": "https://mgavm.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/moskovskaya_gosudarstvennaya_akademiya_veterinarnoy_meditsiny_i_biotekhnologii_mva_imeni_k_i_skryabina/1206437993/reviews/"
+        },
+        {
+          "platform": "2ГИС · приёмная ректора",
+          "url": "https://2gis.ru/moscow/firm/4504583175018874/tab/reviews"
+        },
+        {
+          "platform": "Табитуриент",
+          "url": "https://tabiturient.ru/vuzu/mgavm/"
+        }
+      ]
+    },
+    {
+      "id": "vernadsky",
+      "full_name": "Российский государственный университет народного хозяйства имени В. И. Вернадского",
+      "short_name": "РГУНХ имени В. И. Вернадского",
+      "city": "Балашиха",
+      "region": "Московская область",
+      "official_url": "https://rgunh.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_universitet_narodnogo_khozyaystva_imeni_v_i_vernadskogo/1259983151/reviews/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/balashikha/firm/4504583183337938"
+        },
+        {
+          "platform": "Учёба.ру",
+          "url": "https://www.ucheba.ru/uz/5954/opinions"
+        }
+      ]
+    },
+    {
+      "id": "ryazangatu",
+      "full_name": "Рязанский государственный агротехнологический университет имени П. А. Костычева",
+      "short_name": "Рязанский ГАТУ",
+      "city": "Рязань",
+      "region": "Рязанская область",
+      "official_url": "https://rgatu.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/ryazanskiy_gosudarstvenny_agrotekhnologicheskiy_universitet_imeni_p_a_kostycheva/1801132910/reviews/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/ryazan/firm/6192977768623868/tab/reviews"
+        },
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/reviews/ryazanskiy_gosudarstvenniy_agrotehnologicheskiy_universitet_imeni_p_a_kosticheva_russia_ryazanskaya_oblast/"
+        }
+      ]
+    },
+    {
+      "id": "smolenskgskha",
+      "full_name": "Смоленская государственная сельскохозяйственная академия",
+      "short_name": "Смоленская ГСХА",
+      "city": "Смоленск",
+      "region": "Смоленская область",
+      "official_url": "https://sgsha.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/smolenskaya_gosudarstvennaya_selskokhozyaystvennaya_akademiya/1115870418/reviews/"
+        },
+        {
+          "platform": "2ГИС · учебные корпуса № 2 и 3",
+          "url": "https://2gis.ru/smolensk/firm/8866991047972062"
+        },
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/reviews/smolenskaya_gosudarstvennaya_selskohozyaystvennaya_akademiya_russia_smolensk/"
+        }
+      ]
+    },
+    {
+      "id": "tvergskha",
+      "full_name": "Тверская государственная сельскохозяйственная академия",
+      "short_name": "Тверская ГСХА",
+      "city": "Тверь",
+      "region": "Тверская область",
+      "official_url": "https://tvgsha.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/tverskaya_gosudarstvennaya_selskokhozyaystvennaya_akademiya/1782313918/reviews/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/tver/firm/6615190233680529/tab/reviews"
+        }
+      ]
+    },
+    {
+      "id": "velikielukigskha",
+      "full_name": "Великолукская государственная сельскохозяйственная академия",
+      "short_name": "Великолукская ГСХА",
+      "city": "Великие Луки",
+      "region": "Псковская область",
+      "official_url": "https://vgsa.ru/",
+      "official_url_live_verified": false,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/velikolukskaya_gosudarstvennaya_selskokhozyaystvennaya_akademiya/1065286730/reviews/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/velikie-luki/firm/70000001038974173"
+        },
+        {
+          "platform": "Поступашкин",
+          "url": "https://www.postupashkin.ru/catalog/fgbou-vo-velikolukskaya-gsha/otzyvy"
+        }
+      ]
+    },
+    {
+      "id": "vologdagmkha",
+      "full_name": "Вологодская государственная молочнохозяйственная академия имени Н. В. Верещагина",
+      "short_name": "Вологодская ГМХА",
+      "city": "Вологда, с. Молочное",
+      "region": "Вологодская область",
+      "official_url": "https://molochnoe.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/vologodskaya_gosudarstvennaya_molochnokhozyaystvennaya_akademiya_imeni_n_v_vereshchagina/69317745906/reviews/"
+        },
+        {
+          "platform": "2ГИС · технологический факультет",
+          "url": "https://2gis.ru/vologda/firm/10978507639238753"
+        }
+      ]
+    },
+    {
+      "id": "spbgau",
+      "full_name": "Санкт-Петербургский государственный аграрный университет",
+      "short_name": "СПбГАУ",
+      "city": "Санкт-Петербург, Пушкин",
+      "region": "Санкт-Петербург",
+      "official_url": "https://spbgau.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/sankt_peterburgskiy_gosudarstvenny_agrarny_universitet/1519999609/reviews/"
+        },
+        {
+          "platform": "2ГИС · приёмная ректора",
+          "url": "https://2gis.ru/spb/firm/5349008105194768"
+        },
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/reviews/universitiet_spbgau_russia_pushkin/"
+        }
+      ]
+    },
+    {
+      "id": "spbguvm",
+      "full_name": "Санкт-Петербургский государственный университет ветеринарной медицины",
+      "short_name": "СПбГУВМ",
+      "city": "Санкт-Петербург",
+      "region": "Санкт-Петербург",
+      "official_url": "https://new.spbguvm.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/sankt_peterburgskiy_gosudarstvenny_universitet_veterinarnoy_meditsiny/1021528354/reviews/"
+        },
+        {
+          "platform": "2ГИС · факультет ветеринарной медицины",
+          "url": "https://2gis.ru/spb/firm/5349008106536311"
+        },
+        {
+          "platform": "Табитуриент",
+          "url": "https://tabiturient.ru/vuzu/spbguvm/"
+        }
+      ]
+    },
+    {
+      "id": "stgau",
+      "full_name": "Ставропольский государственный аграрный университет",
+      "short_name": "Ставропольский ГАУ",
+      "city": "Ставрополь",
+      "region": "Ставропольский край",
+      "official_url": "https://stgau.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/stavropolskiy_gosudarstvenny_agrarny_universitet/1137162847/reviews/"
+        },
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/reviews/stavropolskiy_gosudarstvenniy_agrarniy_universitet_russia_stavropol/"
+        },
+        {
+          "platform": "2ГИС · факультет ветеринарной медицины",
+          "url": "https://2gis.ru/stavropol/firm/8022565117349215"
+        },
+        {
+          "platform": "Табитуриент",
+          "url": "https://tabiturient.ru/vuzu/stgau/"
+        }
+      ]
+    },
+    {
+      "id": "gorskigau",
+      "full_name": "Горский государственный аграрный университет",
+      "short_name": "Горский ГАУ",
+      "city": "Владикавказ",
+      "region": "Республика Северная Осетия — Алания",
+      "official_url": "https://www.gorskigau.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/gorskiy_gosudarstvenny_agrarny_universitet/180201360099/reviews/"
+        },
+        {
+          "platform": "Fulledu",
+          "url": "https://vladikavkaz.fulledu.ru/vuzi/gorskiy-gosudarstvennyy-agrarnyy-universitet/about/"
+        }
+      ]
+    },
+    {
+      "id": "daggau",
+      "full_name": "Дагестанский государственный аграрный университет имени М. М. Джамбулатова",
+      "short_name": "Дагестанский ГАУ",
+      "city": "Махачкала",
+      "region": "Республика Дагестан",
+      "official_url": "https://xn--80aaiac8g.xn--p1ai/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/dagestanskiy_gosudarstvenny_agrarny_universitet_imeni_m_m_dzhambulatova/1230587919/reviews/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/makhachkala/firm/70000001022058992/tab/reviews"
+        }
+      ]
+    },
+    {
+      "id": "kbgau",
+      "full_name": "Кабардино-Балкарский государственный аграрный университет имени В. М. Кокова",
+      "short_name": "Кабардино-Балкарский ГАУ",
+      "city": "Нальчик",
+      "region": "Кабардино-Балкарская Республика",
+      "official_url": "https://kbgau.ru/sveden/common/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/kabardino_balkarskiy_gosudarstvenny_agrarny_universitet_imeni_v_m_kokova/1135396102/reviews/"
+        }
+      ]
+    },
+    {
+      "id": "urgau",
+      "full_name": "Уральский государственный аграрный университет",
+      "short_name": "Уральский ГАУ",
+      "city": "Екатеринбург",
+      "region": "Свердловская область",
+      "official_url": "https://urgau.ru/",
+      "official_url_live_verified": false,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/uralskiy_gosudarstvenny_agrarny_universitet/1710281172/reviews/"
+        },
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/reviews/uralskiy_gosudarstvenniy_agrarniy_universitet_russia_ekaterinburg/"
+        },
+        {
+          "platform": "2ГИС · Институт экономики, финансов и менеджмента",
+          "url": "https://2gis.ru/ekaterinburg/firm/1267620943424616"
+        }
+      ]
+    },
+    {
+      "id": "sursau",
+      "full_name": "Южно-Уральский государственный аграрный университет",
+      "short_name": "Южно-Уральский ГАУ",
+      "city": "Троицк",
+      "region": "Челябинская область",
+      "official_url": "https://xn--80af2bld5d.xn--p1ai/",
+      "official_url_live_verified": false,
+      "review_sources": [
+        {
+          "platform": "2ГИС · Троицк",
+          "url": "https://2gis.ru/troick/firm/70000001040493199/tab/reviews"
+        },
+        {
+          "platform": "EduNetwork",
+          "url": "https://vuz.edunetwork.ru/74/469/v686/opinions/"
+        }
+      ]
+    },
+    {
+      "id": "altgau",
+      "full_name": "Алтайский государственный аграрный университет",
+      "short_name": "Алтайский ГАУ",
+      "city": "Барнаул",
+      "region": "Алтайский край",
+      "official_url": "https://asau.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/altaysky_gosudarstvenny_agrarny_universitet/1121481678/reviews/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/barnaul/firm/563478234401210/tab/reviews"
+        },
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/reviews/altayskiy_gosudarstvenniy_agrarniy_universitet_russia_barnaul/"
+        }
+      ]
+    },
+    {
+      "id": "bgsha",
+      "full_name": "Бурятская государственная сельскохозяйственная академия имени В. Р. Филиппова",
+      "short_name": "Бурятская ГСХА",
+      "city": "Улан-Удэ",
+      "region": "Республика Бурятия",
+      "official_url": "https://bgsha.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/buryatskaya_gosudarstvennaya_selskokhozyaystvennaya_akademiya_imeni_v_r_filippova/1078357459/reviews/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/ulanude/firm/5207815350125167/tab/reviews"
+        },
+        {
+          "platform": "Учёба.ру",
+          "url": "https://russia.ucheba.ru/uz/18866/opinions"
+        },
+        {
+          "platform": "Вузопедия",
+          "url": "https://vuzopedia.ru/vuz/6317"
+        }
+      ]
+    },
+    {
+      "id": "bashgau",
+      "full_name": "Башкирский государственный аграрный университет",
+      "short_name": "Башкирский ГАУ",
+      "city": "Уфа",
+      "region": "Республика Башкортостан",
+      "official_url": "https://www.bsau.ru/",
+      "official_url_live_verified": false,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/1328169997/reviews/"
+        },
+        {
+          "platform": "2ГИС · Механический факультет",
+          "url": "https://2gis.ru/ufa/firm/2393066583354135"
+        },
+        {
+          "platform": "2ГИС · Приёмная комиссия",
+          "url": "https://2gis.ru/ufa/firm/2393520849588674/tab/reviews"
+        },
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/review_12343603.html"
+        }
+      ]
+    },
+    {
+      "id": "vgatu",
+      "full_name": "Вятский государственный агротехнологический университет",
+      "short_name": "Вятский ГАТУ",
+      "city": "Киров",
+      "region": "Кировская область",
+      "official_url": "https://vgatu.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/1742802010/reviews/"
+        },
+        {
+          "platform": "2ГИС · Приёмная комиссия",
+          "url": "https://2gis.ru/kirov/firm/70000001027928727/tab/reviews"
+        },
+        {
+          "platform": "Поступашкин · Сводка отзывов",
+          "url": "https://www.postupashkin.ru/catalog/postupi-vgsxa/otzyvy"
+        }
+      ]
+    },
+    {
+      "id": "udgau",
+      "full_name": "Удмуртский государственный аграрный университет",
+      "short_name": "Удмуртский ГАУ",
+      "city": "Ижевск",
+      "region": "Удмуртская Республика",
+      "official_url": "https://udgau.ru/",
+      "official_url_live_verified": false,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/44011686221/reviews/"
+        },
+        {
+          "platform": "Отзывы выпускников Удмуртского ГАУ",
+          "url": "https://udgau.ru/fakultety/fakultet-nepreryvnogo-professionalnogo-obrazovaniya/otzyvy-vypusknikov-ob-akademii-i-fnpo.html"
+        },
+        {
+          "platform": "Вузопедия",
+          "url": "https://vuzopedia.ru/vuz/2846"
+        }
+      ]
+    },
+    {
+      "id": "orengau",
+      "full_name": "Оренбургский государственный аграрный университет",
+      "short_name": "Оренбургский ГАУ",
+      "city": "Оренбург",
+      "region": "Оренбургская область",
+      "official_url": "https://orensau.ru/",
+      "official_url_live_verified": false,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/1072917759/reviews/"
+        },
+        {
+          "platform": "2ГИС · Улица Челюскинцев, 18",
+          "url": "https://2gis.ru/orenburg/firm/6755927722040645/tab/reviews"
+        },
+        {
+          "platform": "2ГИС · Ленинская улица, 59",
+          "url": "https://2gis.ru/orenburg/firm/6755927722040641/tab/reviews"
+        }
+      ]
+    },
+    {
+      "id": "penzagau",
+      "full_name": "Пензенский государственный аграрный университет",
+      "short_name": "Пензенский ГАУ",
+      "city": "Пенза",
+      "region": "Пензенская область",
+      "official_url": "https://pgau.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/1104667449/reviews/"
+        },
+        {
+          "platform": "2ГИС · Приёмная ректора",
+          "url": "https://2gis.ru/penza/firm/5911958058438551"
+        },
+        {
+          "platform": "Вузопедия",
+          "url": "https://vuzopedia.ru/vuz/3721"
+        }
+      ]
+    },
+    {
+      "id": "samgau",
+      "full_name": "Самарский государственный аграрный университет",
+      "short_name": "Самарский ГАУ",
+      "city": "Усть-Кинельский",
+      "region": "Самарская область",
+      "official_url": "https://ssaa.ru/",
+      "official_url_live_verified": false,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/107331394046/reviews/"
+        },
+        {
+          "platform": "2ГИС · Факультет биотехнологии и ветеринарной медицины",
+          "url": "https://2gis.ru/samara/firm/70000001036025246"
+        }
+      ]
+    },
+    {
+      "id": "ulgau",
+      "full_name": "Ульяновский государственный аграрный университет имени П. А. Столыпина",
+      "short_name": "Ульяновский ГАУ",
+      "city": "Ульяновск",
+      "region": "Ульяновская область",
+      "official_url": "https://www.ulsau.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/ulyanovskiy_gosudarstvenny_agrarny_universitet_imeni_p_a_stolypina/176943681511/reviews/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/ulyanovsk/firm/7741090140544181"
+        },
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/review_15845822.html"
+        },
+        {
+          "platform": "Вузопедия",
+          "url": "https://vuzopedia.ru/vuz/6500"
+        }
+      ]
+    },
+    {
+      "id": "chuvgau",
+      "full_name": "Чувашский государственный аграрный университет",
+      "short_name": "Чувашский ГАУ",
+      "city": "Чебоксары",
+      "region": "Чувашская Республика",
+      "official_url": "https://academy21.ru/",
+      "official_url_live_verified": false,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/1037035493/reviews/"
+        },
+        {
+          "platform": "2ГИС · Приёмная ректора",
+          "url": "https://2gis.ru/cheboksary/firm/7460070430348302/tab/reviews"
+        },
+        {
+          "platform": "Поступашкин",
+          "url": "https://www.postupashkin.ru/catalog/fgbou-vo-chuvashskaya-gsha/otzyvy"
+        }
+      ]
+    },
+    {
+      "id": "irgau",
+      "full_name": "Иркутский государственный аграрный университет имени А. А. Ежевского",
+      "short_name": "Иркутский ГАУ",
+      "city": "Молодёжный",
+      "region": "Иркутская область",
+      "official_url": "https://irsau.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты · главный корпус",
+          "url": "https://yandex.com/maps/org/irkutskiy_gosudarstvennyy_agrarny_universitet_imeni_a_a_yezhevskogo_glavny_korpus/1019487224/reviews/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/irkutsk/firm/70000001021809299/tab/reviews"
+        },
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/reviews/irkutskiy_gosudarstvennyi_agrarnyi_universitet_im_a_v_ezhevskogo_russia_irkutsk/"
+        }
+      ]
+    },
+    {
+      "id": "kgau",
+      "full_name": "Красноярский государственный аграрный университет",
+      "short_name": "Красноярский ГАУ",
+      "city": "Красноярск",
+      "region": "Красноярский край",
+      "official_url": "https://kgau.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/krasnoyarskiy_gosudarstvenny_agrarny_universitet/6171601441/reviews/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/krasnoyarsk/firm/70000001021516029/tab/reviews"
+        },
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/reviews/krasnoyarskiy_gosudarstvenniy_agrarniy_universitet_russia_krasnoyarsk/"
+        }
+      ]
+    },
+    {
+      "id": "kuzgau",
+      "full_name": "Кузбасский государственный аграрный университет имени В. Н. Полецкова",
+      "short_name": "Кузбасский ГАУ",
+      "city": "Кемерово",
+      "region": "Кемеровская область — Кузбасс",
+      "official_url": "https://www.ksai.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/kuzbasskiy_gosudarstvenny_agrarny_universitet_imeni_v_n_poletskova/137556396367/reviews/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/kemerovo/firm/70000001020878454/tab/reviews"
+        },
+        {
+          "platform": "Поступашкин",
+          "url": "https://www.postupashkin.ru/catalog/fgbou-vo-kuzbasskiy-gau/otzyvy"
+        }
+      ]
+    },
+    {
+      "id": "dalgau",
+      "full_name": "Дальневосточный государственный аграрный университет",
+      "short_name": "Дальневосточный ГАУ",
+      "city": "Благовещенск",
+      "region": "Амурская область",
+      "official_url": "https://dalgau.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/fgbou_vo_dalnevostochny_gau/122733624538/reviews/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/blagoveshchensk/firm/70000001023537519/tab/reviews"
+        },
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/reviews/dalnevostochniy_gosudarstvenniy_agrarniy_universitet_dgau_russia_blagoveshchensk/"
+        }
+      ]
+    },
+    {
+      "id": "agatu",
+      "full_name": "Арктический государственный агротехнологический университет",
+      "short_name": "Арктический ГАТУ",
+      "city": "Якутск",
+      "region": "Республика Саха (Якутия)",
+      "official_url": "https://www.agatu.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/arkticheskiy_gosudarstvenny_agrotekhnologicheskiy_universitet/190460760164/reviews/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/yakutsk/firm/70000001020373879/tab/reviews"
+        }
+      ]
+    },
+    {
+      "id": "guz",
+      "full_name": "Государственный университет по землеустройству",
+      "short_name": "ГУ по землеустройству",
+      "city": "Москва",
+      "region": "Москва",
+      "official_url": "https://new.guz.ru/",
+      "official_url_live_verified": true,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/gosudarstvennyy_universitet_po_zemleustroystvu/1064944958/reviews/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/moscow/firm/4504145356859976/tab/reviews"
+        },
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/reviews/gosudarstvennyy_universitet_po_zemleustroyu_moscow_russia/"
+        },
+        {
+          "platform": "SPR.ru",
+          "url": "https://www.spr.ru/moskva/vuzi/reviews/gosudarstvenniy-universitet-po-zemleustroystvu.html"
+        }
+      ]
+    },
+    {
+      "id": "lgau",
+      "full_name": "Луганский государственный аграрный университет имени К. Е. Ворошилова",
+      "short_name": "Луганский ГАУ",
+      "city": "Луганск",
+      "region": "Луганская область",
+      "official_url": "https://lgau.ru/",
+      "official_url_live_verified": false,
+      "review_sources": [
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/fgbou_vo_lgau_imeni_k_ye_voroshilova/158339303339/reviews/"
+        },
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/reviews/luganskiy_gosudarstvennyi_agrarnyi_universitet_russia_lugansk/"
+        }
+      ]
+    },
+    {
+      "id": "donagra",
+      "full_name": "Донбасская аграрная академия",
+      "short_name": "Донбасская аграрная академия",
+      "city": "Макеевка",
+      "region": "Донецкая область",
+      "official_url": "https://donagra.ru/kontakt.php",
+      "official_url_live_verified": true,
+      "review_sources": []
+    },
+    {
+      "id": "hau",
+      "full_name": "Херсонский аграрный университет",
+      "short_name": "Херсонский аграрный университет",
+      "city": "Антоновка",
+      "region": "Херсонская область",
+      "official_url": "https://hau-edu.ru/",
+      "official_url_live_verified": true,
+      "review_sources": []
     }
   ]
 }
