@@ -78,17 +78,31 @@ function catalogInput(catalog) {
   const ids = new Set();
   const universities = catalog.universities.map((entry, index) => {
     const label = `catalog.universities[${index}]`;
-    object(entry, ['id', 'full_name', 'short_name', 'city', 'region', 'official_url', 'official_url_live_verified'], label);
+    object(entry, ['id', 'full_name', 'short_name', 'city', 'region', 'official_url', 'official_url_live_verified', 'review_sources'], label);
     const id = string(entry.id, `${label}.id`, 80);
     if (!/^[a-z][a-z0-9_-]*$/.test(id) || ['constructor', 'prototype', '__proto__'].includes(id) || ids.has(id)) fail(`${label}.id`, 'неверный или повторный ID вуза');
     ids.add(id);
-    return {
+    const university = {
       id, full_name: string(entry.full_name, `${label}.full_name`, 400),
       short_name: string(entry.short_name, `${label}.short_name`, 200),
       city: string(entry.city, `${label}.city`, 200), region: string(entry.region, `${label}.region`, 200),
       official_url: https(entry.official_url, `${label}.official_url`).href,
       official_url_live_verified: entry.official_url_live_verified === undefined ? false : boolean(entry.official_url_live_verified, `${label}.official_url_live_verified`),
     };
+    if (entry.review_sources !== undefined) {
+      if (!Array.isArray(entry.review_sources)) fail(`${label}.review_sources`, 'ожидается список ссылок');
+      const sourcePages = new Set();
+      university.review_sources = entry.review_sources.map((source, sourceIndex) => {
+        const sourceLabel = `${label}.review_sources[${sourceIndex}]`;
+        object(source, ['platform', 'url'], sourceLabel);
+        const url = https(source.url, `${sourceLabel}.url`);
+        const page = url.href.split('#', 1)[0];
+        if (sourcePages.has(page)) fail(`${sourceLabel}.url`, 'повторная ссылка на страницу отзывов');
+        sourcePages.add(page);
+        return {platform: string(source.platform, `${sourceLabel}.platform`, 150), url: url.href};
+      });
+    }
+    return university;
   });
   return {universities, minimum, smoothing};
 }

@@ -9,7 +9,21 @@
       "city": "Москва",
       "region": "Москва",
       "official_url": "https://www.timacad.ru/",
-      "official_url_live_verified": false
+      "official_url_live_verified": false,
+      "review_sources": [
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/reviews/rgau-msha_im_k_a_timiryazeva_moscow_russia/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/moscow/firm/70000001022253237/tab/reviews"
+        },
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/"
+        }
+      ]
     },
     {
       "id": "kubsau",
@@ -18,7 +32,21 @@
       "city": "Краснодар",
       "region": "Краснодарский край",
       "official_url": "https://kubsau.ru/",
-      "official_url_live_verified": false
+      "official_url_live_verified": false,
+      "review_sources": [
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/reviews/kubanskiy_gosudarstvenniy_agrarniy_universitet_russia_krasnodar/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/krasnodar/firm/3237490513155597/tab/reviews"
+        },
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/kubanskiy_gosudarstvenny_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/"
+        }
+      ]
     },
     {
       "id": "dongau",
@@ -27,7 +55,17 @@
       "city": "Персиановский",
       "region": "Ростовская область",
       "official_url": "https://www.dongau.ru/",
-      "official_url_live_verified": false
+      "official_url_live_verified": false,
+      "review_sources": [
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/reviews/donskoy_gosudarstvenniy_agrarniy_universitet_dgau_russia_persianovskiy/"
+        },
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/"
+        }
+      ]
     },
     {
       "id": "kazgau",
@@ -36,7 +74,21 @@
       "city": "Казань",
       "region": "Республика Татарстан",
       "official_url": "https://kazgau.ru/",
-      "official_url_live_verified": false
+      "official_url_live_verified": false,
+      "review_sources": [
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/reviews/kazanskiy_gosudarstvenniy_agrarniy_universitet_russia_kazan/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/kazan/firm/2956470802992559/tab/reviews"
+        },
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/"
+        }
+      ]
     },
     {
       "id": "omgau",
@@ -45,7 +97,21 @@
       "city": "Омск",
       "region": "Омская область",
       "official_url": "https://www.omgau.ru/",
-      "official_url_live_verified": false
+      "official_url_live_verified": false,
+      "review_sources": [
+        {
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/reviews/omskiy_gosudarstvenniy_agrarniy_universitet_im_p_a_stolipina_russia_omsk/"
+        },
+        {
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/omsk/firm/282458524244754"
+        },
+        {
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.ru/maps/org/omskiy_gosudarstvenny_agrarny_universitet_imeni_p_a_stolypina/1200981853/reviews/"
+        }
+      ]
     }
   ]
 }

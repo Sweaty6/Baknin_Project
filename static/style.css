@@ -20,3 +20,14 @@ h1,h2,h3{overflow-wrap:break-word}.review-confirmed{display:block;font-size:9px;
 .applicant-takeaway p,.applicant-takeaway strong{font-size:13px}
 .applicant-takeaway .text-link{margin-top:12px}
 @media(max-width:600px){.principles-grid .principle{padding-left:0}}
+
+.catalog-card-actions{display:flex;flex-wrap:wrap;gap:4px 12px}
+#university-pagination{flex-wrap:wrap;gap:8px 15px}
+#university-pagination[hidden]{display:none}
+@media(prefers-reduced-motion:no-preference){
+  #university-list .university-card{animation:catalog-card-enter .18s ease-out}
+}
+@keyframes catalog-card-enter{
+  from{opacity:0;transform:translateY(3px)}
+  to{opacity:1;transform:translateY(0)}
+}
