@@ -188,6 +188,7 @@
     const universityId = review.university_id || university.id;
     const universityName = review.university_short_name || review.short_name || university.short_name || review.university_name || university.full_name || review.full_name || 'Отзыв об университете';
     append(identity, universityId ? link(universityName, `/universities/${encodeURIComponent(universityId)}`, 'review-university') : node('span', 'review-university', universityName), node('span', 'review-date', date(review.published_at)));
+    if (review.university_unit) identity.append(node('p', 'text-small muted no-margin', `В карточке источника — ${review.university_unit}`));
     append(heading, identity, badge(review.sentiment));
     card.append(heading);
     if (Number.isFinite(review.original_score)) {

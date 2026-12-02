@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "exported_at": "2026-12-02T00:59:40Z",
+  "exported_at": "2026-12-02T01:07:04Z",
   "base_path": "/Baknin_Project/",
   "rules": {
     "version": "ru-aspect-rules-1",
@@ -114,7 +114,7 @@
         "negative": 6,
         "neutral": 5,
         "positive_percent": 57.69230769230769,
-        "smoothed_score": 54.07407407407408,
+        "smoothed_score": 54.64071856287425,
         "rank": 1,
         "small_sample": false,
         "eligible": true,
@@ -311,11 +311,322 @@
           }
         ],
         "weaknesses": [],
-        "baseline_positive_fraction": 0.44666666666666666,
+        "baseline_positive_fraction": 0.46706586826347307,
         "period_start": "2018-07-24T00:00:00Z",
         "period_end": "2022-04-16T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
         "pending_percent": 0
+      },
+      {
+        "id": "timiryazev",
+        "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+        "short_name": "РГАУ-МСХА",
+        "city": "Москва",
+        "region": "Москва",
+        "official_url": "https://www.timacad.ru/",
+        "official_url_live_verified": false,
+        "reviews_total": 41,
+        "eligible_reviews": 40,
+        "pending_reviews": 1,
+        "positive": 20,
+        "negative": 17,
+        "neutral": 3,
+        "positive_percent": 50,
+        "smoothed_score": 49.34131736526946,
+        "rank": 2,
+        "small_sample": false,
+        "eligible": true,
+        "status": "ranked",
+        "reliability": "moderate",
+        "strengths": [
+          {
+            "aspect": "dormitory",
+            "count": 9,
+            "positive": 4,
+            "negative": 3,
+            "neutral": 2,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 8783,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?8783=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 17002,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80313168752,
+                "text": null,
+                "source_url": "https://otzovik.com/review_13168752.html",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 4615,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?4615=",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 4174,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?4174=",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "infrastructure",
+            "count": 26,
+            "positive": 13,
+            "negative": 10,
+            "neutral": 3,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 12182,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80318094981,
+                "text": null,
+                "source_url": "https://otzovik.com/review_18094981.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 10659,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?10659=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 17001,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80317384948,
+                "text": null,
+                "source_url": "https://otzovik.com/review_17384948.html",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "student_life",
+            "count": 7,
+            "positive": 6,
+            "negative": 1,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 12182,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 80318094981,
+                "text": null,
+                "source_url": "https://otzovik.com/review_18094981.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 17004,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 6166,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?6166=",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 17005,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+                "sentiment": "positive"
+              }
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "aspect": "administration",
+            "count": 16,
+            "positive": 1,
+            "negative": 14,
+            "neutral": 1,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 12182,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 10659,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?10659=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 17006,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 10426,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?10426=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 10402,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?10402=",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "career",
+            "count": 6,
+            "positive": 2,
+            "negative": 4,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 12182,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 8783,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?8783=",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 17004,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 7544,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?7544=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 80313168752,
+                "text": null,
+                "source_url": "https://otzovik.com/review_13168752.html",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "finance",
+            "count": 9,
+            "positive": 1,
+            "negative": 8,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 12182,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 80318094981,
+                "text": null,
+                "source_url": "https://otzovik.com/review_18094981.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 10659,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?10659=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 80317384948,
+                "text": null,
+                "source_url": "https://otzovik.com/review_17384948.html",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 17003,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "teaching",
+            "count": 32,
+            "positive": 14,
+            "negative": 15,
+            "neutral": 3,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 12182,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 80318094981,
+                "text": null,
+                "source_url": "https://otzovik.com/review_18094981.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 10659,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?10659=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 10426,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?10426=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 10402,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?10402=",
+                "sentiment": "negative"
+              }
+            ]
+          }
+        ],
+        "baseline_positive_fraction": 0.46706586826347307,
+        "period_start": "2015-11-03T00:00:00Z",
+        "period_end": "2026-10-18T00:00:00Z",
+        "last_collected_at": "2026-12-02T00:00:00Z",
+        "pending_percent": 2.4390243902439024
       },
       {
         "id": "dongau",
@@ -332,8 +643,8 @@
         "negative": 19,
         "neutral": 5,
         "positive_percent": 45.45454545454545,
-        "smoothed_score": 45.308641975308646,
-        "rank": 2,
+        "smoothed_score": 45.686404967842094,
+        "rank": 3,
         "small_sample": false,
         "eligible": true,
         "status": "ranked",
@@ -582,7 +893,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.44666666666666666,
+        "baseline_positive_fraction": 0.46706586826347307,
         "period_start": "2015-01-22T00:00:00Z",
         "period_end": "2025-12-09T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -603,8 +914,8 @@
         "negative": 11,
         "neutral": 1,
         "positive_percent": 42.857142857142854,
-        "smoothed_score": 43.44086021505377,
-        "rank": 3,
+        "smoothed_score": 44.09889897624107,
+        "rank": 4,
         "small_sample": false,
         "eligible": true,
         "status": "ranked",
@@ -813,320 +1124,9 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.44666666666666666,
+        "baseline_positive_fraction": 0.46706586826347307,
         "period_start": "2019-12-14T00:00:00Z",
         "period_end": "2025-05-13T00:00:00Z",
-        "last_collected_at": "2026-12-02T00:00:00Z",
-        "pending_percent": 0
-      },
-      {
-        "id": "timiryazev",
-        "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
-        "short_name": "РГАУ-МСХА",
-        "city": "Москва",
-        "region": "Москва",
-        "official_url": "https://www.timacad.ru/",
-        "official_url_live_verified": false,
-        "reviews_total": 23,
-        "eligible_reviews": 23,
-        "pending_reviews": 0,
-        "positive": 9,
-        "negative": 13,
-        "neutral": 1,
-        "positive_percent": 39.130434782608695,
-        "smoothed_score": 40.80808080808081,
-        "rank": 4,
-        "small_sample": false,
-        "eligible": true,
-        "status": "ranked",
-        "reliability": "limited",
-        "strengths": [
-          {
-            "aspect": "student_life",
-            "count": 5,
-            "positive": 4,
-            "negative": 1,
-            "neutral": 0,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 12182,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80318094981,
-                "text": null,
-                "source_url": "https://otzovik.com/review_18094981.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 6166,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?6166=",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 4174,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?4174=",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 12010,
-                "text": null,
-                "source_url": "https://2gis.ru/moscow/firm/70000001022253237/tab/reviews",
-                "sentiment": "positive"
-              }
-            ]
-          }
-        ],
-        "weaknesses": [
-          {
-            "aspect": "administration",
-            "count": 13,
-            "positive": 1,
-            "negative": 11,
-            "neutral": 1,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 12182,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 10659,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?10659=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 10426,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?10426=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 10402,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?10402=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80317384948,
-                "text": null,
-                "source_url": "https://otzovik.com/review_17384948.html",
-                "sentiment": "negative"
-              }
-            ]
-          },
-          {
-            "aspect": "career",
-            "count": 5,
-            "positive": 1,
-            "negative": 4,
-            "neutral": 0,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 12182,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 8783,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?8783=",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 7544,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?7544=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80313168752,
-                "text": null,
-                "source_url": "https://otzovik.com/review_13168752.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 4174,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?4174=",
-                "sentiment": "negative"
-              }
-            ]
-          },
-          {
-            "aspect": "dormitory",
-            "count": 7,
-            "positive": 2,
-            "negative": 3,
-            "neutral": 2,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 8783,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?8783=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80313168752,
-                "text": null,
-                "source_url": "https://otzovik.com/review_13168752.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 4615,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?4615=",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 4174,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?4174=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 39,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?39=",
-                "sentiment": "neutral"
-              }
-            ]
-          },
-          {
-            "aspect": "finance",
-            "count": 8,
-            "positive": 1,
-            "negative": 7,
-            "neutral": 0,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 12182,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80318094981,
-                "text": null,
-                "source_url": "https://otzovik.com/review_18094981.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 10659,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?10659=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80317384948,
-                "text": null,
-                "source_url": "https://otzovik.com/review_17384948.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 9194,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?9194=",
-                "sentiment": "negative"
-              }
-            ]
-          },
-          {
-            "aspect": "infrastructure",
-            "count": 16,
-            "positive": 5,
-            "negative": 8,
-            "neutral": 3,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 12182,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80318094981,
-                "text": null,
-                "source_url": "https://otzovik.com/review_18094981.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 10659,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?10659=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80317384948,
-                "text": null,
-                "source_url": "https://otzovik.com/review_17384948.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 8783,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?8783=",
-                "sentiment": "negative"
-              }
-            ]
-          },
-          {
-            "aspect": "teaching",
-            "count": 20,
-            "positive": 7,
-            "negative": 11,
-            "neutral": 2,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 12182,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80318094981,
-                "text": null,
-                "source_url": "https://otzovik.com/review_18094981.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 10659,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?10659=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 10426,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?10426=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 10402,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?10402=",
-                "sentiment": "negative"
-              }
-            ]
-          }
-        ],
-        "baseline_positive_fraction": 0.44666666666666666,
-        "period_start": "2015-11-03T00:00:00Z",
-        "period_end": "2026-10-18T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
         "pending_percent": 0
       },
@@ -1145,7 +1145,7 @@
         "negative": 19,
         "neutral": 3,
         "positive_percent": 38.888888888888886,
-        "smoothed_score": 40.14492753623189,
+        "smoothed_score": 40.588388440510286,
         "rank": 5,
         "small_sample": false,
         "eligible": true,
@@ -1355,7 +1355,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.44666666666666666,
+        "baseline_positive_fraction": 0.46706586826347307,
         "period_start": "2017-01-23T00:00:00Z",
         "period_end": "2025-10-11T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -1374,7 +1374,7 @@
       "smoothing": 10,
       "total": 5,
       "parameter_status": "Пилотные параметры; калибровка на реальном корпусе ещё не выполнена.",
-      "exported_at": "2026-12-02T00:59:40Z"
+      "exported_at": "2026-12-02T01:07:04Z"
     }
   },
   "reviews": [
@@ -8304,6 +8304,791 @@
       "model_version": "manual-labels-v1",
       "confidence": null,
       "manual_reviewed": true
+    },
+    {
+      "id": 17001,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+      "source_review_id": "visible-text-sha256:db707a885e67e6e2681de299888d046e7ceab271e86507be0e2aa6800548bc63",
+      "text": null,
+      "published_at": "2025-10-23T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 17002,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+      "source_review_id": "visible-text-sha256:21518f7e7c5e9502b068c7b1d6f4262ff7ea97ca58ae383d14104169fa31a0ff",
+      "text": null,
+      "published_at": "2024-05-07T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "dormitory",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 17003,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+      "source_review_id": "visible-text-sha256:fdcf34b02c771ccefcb44801049bfe1ad7ce20bd57dd79a0dfb1b50f618d1e71",
+      "text": null,
+      "published_at": "2025-02-26T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "finance",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "infrastructure",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 17004,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+      "source_review_id": "visible-text-sha256:dc67c41277b37de9dfd19dc6e37756183518f523b269e8f9f727a6436bd6f9bc",
+      "text": null,
+      "published_at": "2023-11-21T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "career",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "student_life",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 17005,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+      "source_review_id": "visible-text-sha256:7e11c5e9bc6dc294b60b5e5a596683f33625ff322417c8d13ed1d0efd33b3716",
+      "text": null,
+      "published_at": "2022-05-05T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "student_life",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 17006,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+      "source_review_id": "visible-text-sha256:be0fd08f225a9676eb075b6885472ad5a95d5a934ed1529d89128322f15a874a",
+      "text": null,
+      "published_at": "2025-08-28T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 17007,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "university_unit": "МГАУ им. В. П. Горячкина",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+      "source_review_id": "visible-text-sha256:4da2586b67acf3cde1c168010b11768f39871868e9d2cda32c303f68813535bc",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "infrastructure",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 17008,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "university_unit": "МГАУ им. В. П. Горячкина",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+      "source_review_id": "visible-text-sha256:1f521c392e899d17df00dd18e9c041efc110f6030e54d1eb454406a1da8fd7dc",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "neutral",
+      "approved": false,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [],
+      "needs_review": true,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": false
+    },
+    {
+      "id": 17009,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "university_unit": "МГАУ им. В. П. Горячкина",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+      "source_review_id": "visible-text-sha256:872ff821ac09ff96601955fd85be4a0ebb93f3456212cf534b09634d0db59bd3",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 17010,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "university_unit": "МГАУ им. В. П. Горячкина",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+      "source_review_id": "visible-text-sha256:be62b2f24411d04705c2eb1281383ee927b0ac18993fd9c9ebc34d4f1a004953",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 4,
+      "original_score_max": 5,
+      "sentiment": "neutral",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "neutral",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 17011,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "university_unit": "МГАУ им. В. П. Горячкина",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+      "source_review_id": "visible-text-sha256:76d6cdd35fcde766dbceef32fc04b8df29ee3e5b6c92bcb44e85ccf468f238a2",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "teaching",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 17012,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "university_unit": "МГАУ им. В. П. Горячкина",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+      "source_review_id": "visible-text-sha256:748eaf93e2e04539bbed101f7068e480e14e43cf3bf0c51d45096f3967610294",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 4,
+      "original_score_max": 5,
+      "sentiment": "neutral",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "dormitory",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 17013,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "university_unit": "МГАУ им. В. П. Горячкина",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+      "source_review_id": "visible-text-sha256:c06c3623be4eacde0eed04158996b97ec9d5b5542bfd26b080bfdfbf4e1b8aba",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "teaching",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 17014,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "university_unit": "МГАУ им. В. П. Горячкина",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+      "source_review_id": "visible-text-sha256:4b8398ad6656cc8e71a0dabe923a9bb6d3e6badfdea589e62abd2540a8be4d57",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "teaching",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 17015,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "university_unit": "МГАУ им. В. П. Горячкина",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+      "source_review_id": "visible-text-sha256:980900c85aa7a6129924b7dfb1375f3413b7bcd13929a06295c1a1609da543da",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "teaching",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 17016,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "university_unit": "МГАУ им. В. П. Горячкина",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+      "source_review_id": "visible-text-sha256:0fec2c2935d4ab3ecd6d7eb89a48371f631923c39a3613045317c963dee4a5fa",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 17017,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "university_unit": "МГАУ им. В. П. Горячкина",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+      "source_review_id": "visible-text-sha256:2a2ec72a0b360296c824f627ce2def31db22dd5e127de2dc5f6dc54b0db8dc93",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 17018,
+      "university_id": "timiryazev",
+      "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+      "short_name": "РГАУ-МСХА",
+      "university_unit": "МГАУ им. В. П. Горячкина",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%B3%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B0%D0%B3%D1%80%D0%BE%D0%B8%D0%BD%D0%B6%D0%B5%D0%BD%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8+%D0%92.+%D0%9F.+%D0%93%D0%BE%D1%80%D1%8F%D1%87%D0%BA%D0%B8%D0%BD%D0%B0%2C+%D0%A2%D0%B8%D0%BC%D0%B8%D1%80%D1%8F%D0%B7%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+58%2C+%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0",
+      "source_review_id": "visible-text-sha256:3b161ddbb079e52bd7e1981a4ed2219fa4d90f53092687f1cc8ed993dfc18600",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
     }
   ],
   "details": {
@@ -8323,7 +9108,7 @@
         "negative": 6,
         "neutral": 5,
         "positive_percent": 57.69230769230769,
-        "smoothed_score": 54.07407407407408,
+        "smoothed_score": 54.64071856287425,
         "rank": 1,
         "small_sample": false,
         "eligible": true,
@@ -8520,7 +9305,7 @@
           }
         ],
         "weaknesses": [],
-        "baseline_positive_fraction": 0.44666666666666666,
+        "baseline_positive_fraction": 0.46706586826347307,
         "period_start": "2018-07-24T00:00:00Z",
         "period_end": "2022-04-16T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -9113,16 +9898,16 @@
         "timezone": "Europe/Moscow",
         "counts": {
           "universities": 5,
-          "reviews": 151,
-          "approved": 150,
-          "pending_moderation": 1,
+          "reviews": 169,
+          "approved": 167,
+          "pending_moderation": 2,
           "sources": 7
         },
         "stats": {
           "universities": 5,
-          "reviews": 151,
-          "approved": 150,
-          "pending_moderation": 1,
+          "reviews": 169,
+          "approved": 167,
+          "pending_moderation": 2,
           "sources": 7
         },
         "sources": [
@@ -9138,7 +9923,7 @@
             "platform": "Google Maps",
             "url": "https://www.google.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 9
+            "review_count": 21
           },
           {
             "id": 803,
@@ -9173,7 +9958,7 @@
             "platform": "Яндекс Карты",
             "url": "https://yandex.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 42
+            "review_count": 48
           }
         ],
         "last_updated": "2026-12-02T00:00:00Z",
@@ -9182,7 +9967,7 @@
           {
             "model_version": "manual-labels-v1",
             "predictions": 0,
-            "reviews": 151
+            "reviews": 169
           }
         ],
         "min_reviews": 10,
@@ -9199,7 +9984,1223 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T00:59:40Z",
+        "exported_at": "2026-12-02T01:07:04Z",
+        "aspects": [
+          {
+            "id": "teaching",
+            "label": "Преподавание и учебный процесс"
+          },
+          {
+            "id": "career",
+            "label": "Практика и трудоустройство"
+          },
+          {
+            "id": "dormitory",
+            "label": "Общежитие"
+          },
+          {
+            "id": "infrastructure",
+            "label": "Инфраструктура"
+          },
+          {
+            "id": "administration",
+            "label": "Администрация"
+          },
+          {
+            "id": "student_life",
+            "label": "Студенческая жизнь"
+          },
+          {
+            "id": "finance",
+            "label": "Стоимость и финансы"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Источники",
+            "text": "Для каждой записи указана площадка и ссылка на публикацию. В пилотной выборке доступны метаданные и тематические метки. Исходные тексты можно прочитать на площадке."
+          },
+          {
+            "title": "Тональность и проверка",
+            "text": "В статистику входят записи, принятые по разметке проекта. Метки ставятся по содержанию, отдельно от оценок авторов. Независимая экспертная проверка не проводилась. Словарный анализ нового текста выполняется в браузере и требует проверки по самому отзыву."
+          },
+          {
+            "title": "Рейтинг",
+            "text": "P — положительные, N — отрицательные, U — нейтральные проверенные отзывы. Среднее p₀ считается до фильтров. Вес сглаживания — 10; при менее чем 10 отзывах место и оценка не публикуются."
+          },
+          {
+            "title": "Аспекты",
+            "text": "Проверенная тема учитывается один раз на отзыв. Сильная или слабая сторона требует не менее трёх подтверждений соответствующей тональности. Непроверенные темы исключаются."
+          },
+          {
+            "title": "Ограничения",
+            "text": "Выборка собрана из открытых публикаций и отражает опыт их авторов. Источники и периоды различаются по вузам. Для решения о поступлении проверяйте повторяющиеся темы и актуальные условия конкретной программы."
+          }
+        ]
+      }
+    },
+    "timiryazev": {
+      "university": {
+        "id": "timiryazev",
+        "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+        "short_name": "РГАУ-МСХА",
+        "city": "Москва",
+        "region": "Москва",
+        "official_url": "https://www.timacad.ru/",
+        "official_url_live_verified": false,
+        "reviews_total": 41,
+        "eligible_reviews": 40,
+        "pending_reviews": 1,
+        "positive": 20,
+        "negative": 17,
+        "neutral": 3,
+        "positive_percent": 50,
+        "smoothed_score": 49.34131736526946,
+        "rank": 2,
+        "small_sample": false,
+        "eligible": true,
+        "status": "ranked",
+        "reliability": "moderate",
+        "strengths": [
+          {
+            "aspect": "dormitory",
+            "count": 9,
+            "positive": 4,
+            "negative": 3,
+            "neutral": 2,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 8783,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?8783=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 17002,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80313168752,
+                "text": null,
+                "source_url": "https://otzovik.com/review_13168752.html",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 4615,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?4615=",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 4174,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?4174=",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "infrastructure",
+            "count": 26,
+            "positive": 13,
+            "negative": 10,
+            "neutral": 3,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 12182,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80318094981,
+                "text": null,
+                "source_url": "https://otzovik.com/review_18094981.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 10659,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?10659=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 17001,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 80317384948,
+                "text": null,
+                "source_url": "https://otzovik.com/review_17384948.html",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "student_life",
+            "count": 7,
+            "positive": 6,
+            "negative": 1,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 12182,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 80318094981,
+                "text": null,
+                "source_url": "https://otzovik.com/review_18094981.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 17004,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 6166,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?6166=",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 17005,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+                "sentiment": "positive"
+              }
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "aspect": "administration",
+            "count": 16,
+            "positive": 1,
+            "negative": 14,
+            "neutral": 1,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 12182,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 10659,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?10659=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 17006,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 10426,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?10426=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 10402,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?10402=",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "career",
+            "count": 6,
+            "positive": 2,
+            "negative": 4,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 12182,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 8783,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?8783=",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 17004,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 7544,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?7544=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 80313168752,
+                "text": null,
+                "source_url": "https://otzovik.com/review_13168752.html",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "finance",
+            "count": 9,
+            "positive": 1,
+            "negative": 8,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 12182,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 80318094981,
+                "text": null,
+                "source_url": "https://otzovik.com/review_18094981.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 10659,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?10659=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 80317384948,
+                "text": null,
+                "source_url": "https://otzovik.com/review_17384948.html",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 17003,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "teaching",
+            "count": 32,
+            "positive": 14,
+            "negative": 15,
+            "neutral": 3,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 12182,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 80318094981,
+                "text": null,
+                "source_url": "https://otzovik.com/review_18094981.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 10659,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?10659=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 10426,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?10426=",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 10402,
+                "text": null,
+                "source_url": "https://tabiturient.ru/sliv/n/?10402=",
+                "sentiment": "negative"
+              }
+            ]
+          }
+        ],
+        "baseline_positive_fraction": 0.46706586826347307,
+        "period_start": "2015-11-03T00:00:00Z",
+        "period_end": "2026-10-18T00:00:00Z",
+        "last_collected_at": "2026-12-02T00:00:00Z",
+        "pending_percent": 2.4390243902439024
+      },
+      "dynamics": [
+        {
+          "month": "2015-11",
+          "total": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1,
+          "needs_review": 0
+        },
+        {
+          "month": "2020-09",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2021-07",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2021-12",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2022-01",
+          "total": 2,
+          "positive": 1,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2022-03",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2022-05",
+          "total": 2,
+          "positive": 2,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2022-11",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2022-12",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2023-02",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2023-10",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2023-11",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2024-05",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2024-07",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2024-10",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2025-02",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2025-05",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2025-08",
+          "total": 3,
+          "positive": 0,
+          "negative": 3,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2025-10",
+          "total": 2,
+          "positive": 1,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2026-02",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2026-10",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        }
+      ],
+      "topics": [
+        {
+          "aspect": "administration",
+          "count": 16,
+          "positive": 1,
+          "negative": 14,
+          "neutral": 1,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 12182,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 10659,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?10659=",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 17006,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 10426,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?10426=",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 10402,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?10402=",
+              "sentiment": "negative"
+            }
+          ]
+        },
+        {
+          "aspect": "career",
+          "count": 6,
+          "positive": 2,
+          "negative": 4,
+          "neutral": 0,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 12182,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 8783,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?8783=",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 17004,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 7544,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?7544=",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 80313168752,
+              "text": null,
+              "source_url": "https://otzovik.com/review_13168752.html",
+              "sentiment": "negative"
+            }
+          ]
+        },
+        {
+          "aspect": "dormitory",
+          "count": 9,
+          "positive": 4,
+          "negative": 3,
+          "neutral": 2,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 8783,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?8783=",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 17002,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 80313168752,
+              "text": null,
+              "source_url": "https://otzovik.com/review_13168752.html",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 4615,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?4615=",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 4174,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?4174=",
+              "sentiment": "negative"
+            }
+          ]
+        },
+        {
+          "aspect": "finance",
+          "count": 9,
+          "positive": 1,
+          "negative": 8,
+          "neutral": 0,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 12182,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 80318094981,
+              "text": null,
+              "source_url": "https://otzovik.com/review_18094981.html",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 10659,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?10659=",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 80317384948,
+              "text": null,
+              "source_url": "https://otzovik.com/review_17384948.html",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 17003,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+              "sentiment": "negative"
+            }
+          ]
+        },
+        {
+          "aspect": "infrastructure",
+          "count": 26,
+          "positive": 13,
+          "negative": 10,
+          "neutral": 3,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 12182,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 80318094981,
+              "text": null,
+              "source_url": "https://otzovik.com/review_18094981.html",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 10659,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?10659=",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 17001,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 80317384948,
+              "text": null,
+              "source_url": "https://otzovik.com/review_17384948.html",
+              "sentiment": "negative"
+            }
+          ]
+        },
+        {
+          "aspect": "student_life",
+          "count": 7,
+          "positive": 6,
+          "negative": 1,
+          "neutral": 0,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 12182,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 80318094981,
+              "text": null,
+              "source_url": "https://otzovik.com/review_18094981.html",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 17004,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 6166,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?6166=",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 17005,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+              "sentiment": "positive"
+            }
+          ]
+        },
+        {
+          "aspect": "teaching",
+          "count": 32,
+          "positive": 14,
+          "negative": 15,
+          "neutral": 3,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 12182,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 80318094981,
+              "text": null,
+              "source_url": "https://otzovik.com/review_18094981.html",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 10659,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?10659=",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 10426,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?10426=",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 10402,
+              "text": null,
+              "source_url": "https://tabiturient.ru/sliv/n/?10402=",
+              "sentiment": "negative"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": 804,
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/",
+          "terms_checked_at": "2026-12-02T00:00:00Z",
+          "review_count": 3
+        },
+        {
+          "id": 805,
+          "platform": "Google Maps",
+          "url": "https://www.google.com/maps/",
+          "terms_checked_at": "2026-12-02T00:00:00Z",
+          "review_count": 12
+        },
+        {
+          "id": 803,
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/",
+          "terms_checked_at": "2026-12-02T00:00:00Z",
+          "review_count": 8
+        },
+        {
+          "id": 1,
+          "platform": "Табитуриент",
+          "url": "https://tabiturient.ru/",
+          "terms_checked_at": "2026-12-01T00:00:00Z",
+          "review_count": 12
+        },
+        {
+          "id": 806,
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/",
+          "terms_checked_at": "2026-12-02T00:00:00Z",
+          "review_count": 6
+        }
+      ],
+      "recent_reviews": [
+        {
+          "id": 12182,
+          "university_id": "timiryazev",
+          "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+          "short_name": "РГАУ-МСХА",
+          "source": {
+            "id": 1,
+            "platform": "Табитуриент",
+            "url": "https://tabiturient.ru/",
+            "terms_checked_at": "2026-12-01T00:00:00Z"
+          },
+          "source_url": "https://tabiturient.ru/sliv/n/?12182=",
+          "source_review_id": "12182",
+          "text": null,
+          "published_at": "2026-10-18T00:00:00Z",
+          "collected_at": "2026-12-01T00:00:00Z",
+          "original_score": null,
+          "original_score_max": null,
+          "sentiment": "negative",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "administration",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "career",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "finance",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "infrastructure",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "student_life",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "teaching",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        },
+        {
+          "id": 80318094981,
+          "university_id": "timiryazev",
+          "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+          "short_name": "РГАУ-МСХА",
+          "source": {
+            "id": 803,
+            "platform": "Отзовик",
+            "url": "https://otzovik.com/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
+          },
+          "source_url": "https://otzovik.com/review_18094981.html",
+          "source_review_id": "18094981",
+          "text": null,
+          "published_at": "2026-02-07T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 5,
+          "original_score_max": 5,
+          "sentiment": "positive",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "finance",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "infrastructure",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "student_life",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "teaching",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        },
+        {
+          "id": 10659,
+          "university_id": "timiryazev",
+          "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+          "short_name": "РГАУ-МСХА",
+          "source": {
+            "id": 1,
+            "platform": "Табитуриент",
+            "url": "https://tabiturient.ru/",
+            "terms_checked_at": "2026-12-01T00:00:00Z"
+          },
+          "source_url": "https://tabiturient.ru/sliv/n/?10659=",
+          "source_review_id": "10659",
+          "text": null,
+          "published_at": "2025-10-26T00:00:00Z",
+          "collected_at": "2026-12-01T00:00:00Z",
+          "original_score": null,
+          "original_score_max": null,
+          "sentiment": "negative",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "administration",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "finance",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "infrastructure",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "teaching",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        },
+        {
+          "id": 17001,
+          "university_id": "timiryazev",
+          "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+          "short_name": "РГАУ-МСХА",
+          "source": {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
+          },
+          "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+          "source_review_id": "visible-text-sha256:db707a885e67e6e2681de299888d046e7ceab271e86507be0e2aa6800548bc63",
+          "text": null,
+          "published_at": "2025-10-23T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 5,
+          "original_score_max": 5,
+          "sentiment": "positive",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "infrastructure",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        },
+        {
+          "id": 17006,
+          "university_id": "timiryazev",
+          "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
+          "short_name": "РГАУ-МСХА",
+          "source": {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
+          },
+          "source_url": "https://yandex.com/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/",
+          "source_review_id": "visible-text-sha256:be0fd08f225a9676eb075b6885472ad5a95d5a934ed1529d89128322f15a874a",
+          "text": null,
+          "published_at": "2025-08-28T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 1,
+          "original_score_max": 5,
+          "sentiment": "negative",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "administration",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        }
+      ],
+      "methodology": {
+        "version": "public-data-v1",
+        "timezone": "Europe/Moscow",
+        "counts": {
+          "universities": 5,
+          "reviews": 169,
+          "approved": 167,
+          "pending_moderation": 2,
+          "sources": 7
+        },
+        "stats": {
+          "universities": 5,
+          "reviews": 169,
+          "approved": 167,
+          "pending_moderation": 2,
+          "sources": 7
+        },
+        "sources": [
+          {
+            "id": 804,
+            "platform": "2ГИС",
+            "url": "https://2gis.ru/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 15
+          },
+          {
+            "id": 805,
+            "platform": "Google Maps",
+            "url": "https://www.google.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 21
+          },
+          {
+            "id": 803,
+            "platform": "Отзовик",
+            "url": "https://otzovik.com/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 32
+          },
+          {
+            "id": 801,
+            "platform": "РосОбразование",
+            "url": "https://ros-obrazovanie.ru/",
+            "terms_checked_at": "2026-12-01T00:00:00Z",
+            "review_count": 14
+          },
+          {
+            "id": 1,
+            "platform": "Табитуриент",
+            "url": "https://tabiturient.ru/",
+            "terms_checked_at": "2026-12-01T00:00:00Z",
+            "review_count": 21
+          },
+          {
+            "id": 802,
+            "platform": "Центр российского образования",
+            "url": "https://rusedu.center/",
+            "terms_checked_at": "2026-12-01T00:00:00Z",
+            "review_count": 18
+          },
+          {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 48
+          }
+        ],
+        "last_updated": "2026-12-02T00:00:00Z",
+        "requires_corpus": false,
+        "models": [
+          {
+            "model_version": "manual-labels-v1",
+            "predictions": 0,
+            "reviews": 169
+          }
+        ],
+        "min_reviews": 10,
+        "smoothing": 10,
+        "min_topic_reviews": 3,
+        "score_formula": "100 × (P + 10 × p₀) / (P + N + U + 10)",
+        "positive_percent_formula": "100 × P / (P + N + U)",
+        "baseline_scope": "Все проверенные отзывы корпуса до применения фильтров",
+        "parameter_status": "Пилотные параметры; калибровка на реальном корпусе ещё не выполнена.",
+        "engine": "browser_rules",
+        "model_version": "ru-aspect-rules-1-browser",
+        "metrics_available": false,
+        "metrics": null,
+        "server_api_available": false,
+        "deployment": "github_pages",
+        "snapshot": true,
+        "exported_at": "2026-12-02T01:07:04Z",
         "aspects": [
           {
             "id": "teaching",
@@ -9270,8 +11271,8 @@
         "negative": 19,
         "neutral": 5,
         "positive_percent": 45.45454545454545,
-        "smoothed_score": 45.308641975308646,
-        "rank": 2,
+        "smoothed_score": 45.686404967842094,
+        "rank": 3,
         "small_sample": false,
         "eligible": true,
         "status": "ranked",
@@ -9520,7 +11521,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.44666666666666666,
+        "baseline_positive_fraction": 0.46706586826347307,
         "period_start": "2015-01-22T00:00:00Z",
         "period_end": "2025-12-09T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -10302,16 +12303,16 @@
         "timezone": "Europe/Moscow",
         "counts": {
           "universities": 5,
-          "reviews": 151,
-          "approved": 150,
-          "pending_moderation": 1,
+          "reviews": 169,
+          "approved": 167,
+          "pending_moderation": 2,
           "sources": 7
         },
         "stats": {
           "universities": 5,
-          "reviews": 151,
-          "approved": 150,
-          "pending_moderation": 1,
+          "reviews": 169,
+          "approved": 167,
+          "pending_moderation": 2,
           "sources": 7
         },
         "sources": [
@@ -10327,7 +12328,7 @@
             "platform": "Google Maps",
             "url": "https://www.google.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 9
+            "review_count": 21
           },
           {
             "id": 803,
@@ -10362,7 +12363,7 @@
             "platform": "Яндекс Карты",
             "url": "https://yandex.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 42
+            "review_count": 48
           }
         ],
         "last_updated": "2026-12-02T00:00:00Z",
@@ -10371,7 +12372,7 @@
           {
             "model_version": "manual-labels-v1",
             "predictions": 0,
-            "reviews": 151
+            "reviews": 169
           }
         ],
         "min_reviews": 10,
@@ -10388,7 +12389,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T00:59:40Z",
+        "exported_at": "2026-12-02T01:07:04Z",
         "aspects": [
           {
             "id": "teaching",
@@ -10459,8 +12460,8 @@
         "negative": 11,
         "neutral": 1,
         "positive_percent": 42.857142857142854,
-        "smoothed_score": 43.44086021505377,
-        "rank": 3,
+        "smoothed_score": 44.09889897624107,
+        "rank": 4,
         "small_sample": false,
         "eligible": true,
         "status": "ranked",
@@ -10669,7 +12670,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.44666666666666666,
+        "baseline_positive_fraction": 0.46706586826347307,
         "period_start": "2019-12-14T00:00:00Z",
         "period_end": "2025-05-13T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -11316,16 +13317,16 @@
         "timezone": "Europe/Moscow",
         "counts": {
           "universities": 5,
-          "reviews": 151,
-          "approved": 150,
-          "pending_moderation": 1,
+          "reviews": 169,
+          "approved": 167,
+          "pending_moderation": 2,
           "sources": 7
         },
         "stats": {
           "universities": 5,
-          "reviews": 151,
-          "approved": 150,
-          "pending_moderation": 1,
+          "reviews": 169,
+          "approved": 167,
+          "pending_moderation": 2,
           "sources": 7
         },
         "sources": [
@@ -11341,7 +13342,7 @@
             "platform": "Google Maps",
             "url": "https://www.google.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 9
+            "review_count": 21
           },
           {
             "id": 803,
@@ -11376,7 +13377,7 @@
             "platform": "Яндекс Карты",
             "url": "https://yandex.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 42
+            "review_count": 48
           }
         ],
         "last_updated": "2026-12-02T00:00:00Z",
@@ -11385,7 +13386,7 @@
           {
             "model_version": "manual-labels-v1",
             "predictions": 0,
-            "reviews": 151
+            "reviews": 169
           }
         ],
         "min_reviews": 10,
@@ -11402,1199 +13403,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T00:59:40Z",
-        "aspects": [
-          {
-            "id": "teaching",
-            "label": "Преподавание и учебный процесс"
-          },
-          {
-            "id": "career",
-            "label": "Практика и трудоустройство"
-          },
-          {
-            "id": "dormitory",
-            "label": "Общежитие"
-          },
-          {
-            "id": "infrastructure",
-            "label": "Инфраструктура"
-          },
-          {
-            "id": "administration",
-            "label": "Администрация"
-          },
-          {
-            "id": "student_life",
-            "label": "Студенческая жизнь"
-          },
-          {
-            "id": "finance",
-            "label": "Стоимость и финансы"
-          }
-        ],
-        "sections": [
-          {
-            "title": "Источники",
-            "text": "Для каждой записи указана площадка и ссылка на публикацию. В пилотной выборке доступны метаданные и тематические метки. Исходные тексты можно прочитать на площадке."
-          },
-          {
-            "title": "Тональность и проверка",
-            "text": "В статистику входят записи, принятые по разметке проекта. Метки ставятся по содержанию, отдельно от оценок авторов. Независимая экспертная проверка не проводилась. Словарный анализ нового текста выполняется в браузере и требует проверки по самому отзыву."
-          },
-          {
-            "title": "Рейтинг",
-            "text": "P — положительные, N — отрицательные, U — нейтральные проверенные отзывы. Среднее p₀ считается до фильтров. Вес сглаживания — 10; при менее чем 10 отзывах место и оценка не публикуются."
-          },
-          {
-            "title": "Аспекты",
-            "text": "Проверенная тема учитывается один раз на отзыв. Сильная или слабая сторона требует не менее трёх подтверждений соответствующей тональности. Непроверенные темы исключаются."
-          },
-          {
-            "title": "Ограничения",
-            "text": "Выборка собрана из открытых публикаций и отражает опыт их авторов. Источники и периоды различаются по вузам. Для решения о поступлении проверяйте повторяющиеся темы и актуальные условия конкретной программы."
-          }
-        ]
-      }
-    },
-    "timiryazev": {
-      "university": {
-        "id": "timiryazev",
-        "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
-        "short_name": "РГАУ-МСХА",
-        "city": "Москва",
-        "region": "Москва",
-        "official_url": "https://www.timacad.ru/",
-        "official_url_live_verified": false,
-        "reviews_total": 23,
-        "eligible_reviews": 23,
-        "pending_reviews": 0,
-        "positive": 9,
-        "negative": 13,
-        "neutral": 1,
-        "positive_percent": 39.130434782608695,
-        "smoothed_score": 40.80808080808081,
-        "rank": 4,
-        "small_sample": false,
-        "eligible": true,
-        "status": "ranked",
-        "reliability": "limited",
-        "strengths": [
-          {
-            "aspect": "student_life",
-            "count": 5,
-            "positive": 4,
-            "negative": 1,
-            "neutral": 0,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 12182,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80318094981,
-                "text": null,
-                "source_url": "https://otzovik.com/review_18094981.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 6166,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?6166=",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 4174,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?4174=",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 12010,
-                "text": null,
-                "source_url": "https://2gis.ru/moscow/firm/70000001022253237/tab/reviews",
-                "sentiment": "positive"
-              }
-            ]
-          }
-        ],
-        "weaknesses": [
-          {
-            "aspect": "administration",
-            "count": 13,
-            "positive": 1,
-            "negative": 11,
-            "neutral": 1,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 12182,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 10659,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?10659=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 10426,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?10426=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 10402,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?10402=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80317384948,
-                "text": null,
-                "source_url": "https://otzovik.com/review_17384948.html",
-                "sentiment": "negative"
-              }
-            ]
-          },
-          {
-            "aspect": "career",
-            "count": 5,
-            "positive": 1,
-            "negative": 4,
-            "neutral": 0,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 12182,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 8783,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?8783=",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 7544,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?7544=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80313168752,
-                "text": null,
-                "source_url": "https://otzovik.com/review_13168752.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 4174,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?4174=",
-                "sentiment": "negative"
-              }
-            ]
-          },
-          {
-            "aspect": "dormitory",
-            "count": 7,
-            "positive": 2,
-            "negative": 3,
-            "neutral": 2,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 8783,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?8783=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80313168752,
-                "text": null,
-                "source_url": "https://otzovik.com/review_13168752.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 4615,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?4615=",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 4174,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?4174=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 39,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?39=",
-                "sentiment": "neutral"
-              }
-            ]
-          },
-          {
-            "aspect": "finance",
-            "count": 8,
-            "positive": 1,
-            "negative": 7,
-            "neutral": 0,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 12182,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80318094981,
-                "text": null,
-                "source_url": "https://otzovik.com/review_18094981.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 10659,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?10659=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80317384948,
-                "text": null,
-                "source_url": "https://otzovik.com/review_17384948.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 9194,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?9194=",
-                "sentiment": "negative"
-              }
-            ]
-          },
-          {
-            "aspect": "infrastructure",
-            "count": 16,
-            "positive": 5,
-            "negative": 8,
-            "neutral": 3,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 12182,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 80318094981,
-                "text": null,
-                "source_url": "https://otzovik.com/review_18094981.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 10659,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?10659=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80317384948,
-                "text": null,
-                "source_url": "https://otzovik.com/review_17384948.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 8783,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?8783=",
-                "sentiment": "negative"
-              }
-            ]
-          },
-          {
-            "aspect": "teaching",
-            "count": 20,
-            "positive": 7,
-            "negative": 11,
-            "neutral": 2,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 12182,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 80318094981,
-                "text": null,
-                "source_url": "https://otzovik.com/review_18094981.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 10659,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?10659=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 10426,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?10426=",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 10402,
-                "text": null,
-                "source_url": "https://tabiturient.ru/sliv/n/?10402=",
-                "sentiment": "negative"
-              }
-            ]
-          }
-        ],
-        "baseline_positive_fraction": 0.44666666666666666,
-        "period_start": "2015-11-03T00:00:00Z",
-        "period_end": "2026-10-18T00:00:00Z",
-        "last_collected_at": "2026-12-02T00:00:00Z",
-        "pending_percent": 0
-      },
-      "dynamics": [
-        {
-          "month": "2015-11",
-          "total": 1,
-          "positive": 0,
-          "negative": 0,
-          "neutral": 1,
-          "needs_review": 0
-        },
-        {
-          "month": "2020-09",
-          "total": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2021-07",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2021-12",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2022-01",
-          "total": 2,
-          "positive": 1,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2022-03",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2022-05",
-          "total": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2022-11",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2022-12",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2023-02",
-          "total": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2023-10",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2024-07",
-          "total": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2024-10",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2025-05",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2025-08",
-          "total": 2,
-          "positive": 0,
-          "negative": 2,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2025-10",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2026-02",
-          "total": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2026-10",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        }
-      ],
-      "topics": [
-        {
-          "aspect": "administration",
-          "count": 13,
-          "positive": 1,
-          "negative": 11,
-          "neutral": 1,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 12182,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 10659,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?10659=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 10426,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?10426=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 10402,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?10402=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 80317384948,
-              "text": null,
-              "source_url": "https://otzovik.com/review_17384948.html",
-              "sentiment": "negative"
-            }
-          ]
-        },
-        {
-          "aspect": "career",
-          "count": 5,
-          "positive": 1,
-          "negative": 4,
-          "neutral": 0,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 12182,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 8783,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?8783=",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 7544,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?7544=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 80313168752,
-              "text": null,
-              "source_url": "https://otzovik.com/review_13168752.html",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 4174,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?4174=",
-              "sentiment": "negative"
-            }
-          ]
-        },
-        {
-          "aspect": "dormitory",
-          "count": 7,
-          "positive": 2,
-          "negative": 3,
-          "neutral": 2,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 8783,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?8783=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 80313168752,
-              "text": null,
-              "source_url": "https://otzovik.com/review_13168752.html",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 4615,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?4615=",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 4174,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?4174=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 39,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?39=",
-              "sentiment": "neutral"
-            }
-          ]
-        },
-        {
-          "aspect": "finance",
-          "count": 8,
-          "positive": 1,
-          "negative": 7,
-          "neutral": 0,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 12182,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 80318094981,
-              "text": null,
-              "source_url": "https://otzovik.com/review_18094981.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 10659,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?10659=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 80317384948,
-              "text": null,
-              "source_url": "https://otzovik.com/review_17384948.html",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 9194,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?9194=",
-              "sentiment": "negative"
-            }
-          ]
-        },
-        {
-          "aspect": "infrastructure",
-          "count": 16,
-          "positive": 5,
-          "negative": 8,
-          "neutral": 3,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 12182,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 80318094981,
-              "text": null,
-              "source_url": "https://otzovik.com/review_18094981.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 10659,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?10659=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 80317384948,
-              "text": null,
-              "source_url": "https://otzovik.com/review_17384948.html",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 8783,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?8783=",
-              "sentiment": "negative"
-            }
-          ]
-        },
-        {
-          "aspect": "student_life",
-          "count": 5,
-          "positive": 4,
-          "negative": 1,
-          "neutral": 0,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 12182,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 80318094981,
-              "text": null,
-              "source_url": "https://otzovik.com/review_18094981.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 6166,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?6166=",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 4174,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?4174=",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 12010,
-              "text": null,
-              "source_url": "https://2gis.ru/moscow/firm/70000001022253237/tab/reviews",
-              "sentiment": "positive"
-            }
-          ]
-        },
-        {
-          "aspect": "teaching",
-          "count": 20,
-          "positive": 7,
-          "negative": 11,
-          "neutral": 2,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 12182,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 80318094981,
-              "text": null,
-              "source_url": "https://otzovik.com/review_18094981.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 10659,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?10659=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 10426,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?10426=",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 10402,
-              "text": null,
-              "source_url": "https://tabiturient.ru/sliv/n/?10402=",
-              "sentiment": "negative"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "id": 804,
-          "platform": "2ГИС",
-          "url": "https://2gis.ru/",
-          "terms_checked_at": "2026-12-02T00:00:00Z",
-          "review_count": 3
-        },
-        {
-          "id": 803,
-          "platform": "Отзовик",
-          "url": "https://otzovik.com/",
-          "terms_checked_at": "2026-12-02T00:00:00Z",
-          "review_count": 8
-        },
-        {
-          "id": 1,
-          "platform": "Табитуриент",
-          "url": "https://tabiturient.ru/",
-          "terms_checked_at": "2026-12-01T00:00:00Z",
-          "review_count": 12
-        }
-      ],
-      "recent_reviews": [
-        {
-          "id": 12182,
-          "university_id": "timiryazev",
-          "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
-          "short_name": "РГАУ-МСХА",
-          "source": {
-            "id": 1,
-            "platform": "Табитуриент",
-            "url": "https://tabiturient.ru/",
-            "terms_checked_at": "2026-12-01T00:00:00Z"
-          },
-          "source_url": "https://tabiturient.ru/sliv/n/?12182=",
-          "source_review_id": "12182",
-          "text": null,
-          "published_at": "2026-10-18T00:00:00Z",
-          "collected_at": "2026-12-01T00:00:00Z",
-          "original_score": null,
-          "original_score_max": null,
-          "sentiment": "negative",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "administration",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "career",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "finance",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "infrastructure",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "student_life",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "teaching",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        },
-        {
-          "id": 80318094981,
-          "university_id": "timiryazev",
-          "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
-          "short_name": "РГАУ-МСХА",
-          "source": {
-            "id": 803,
-            "platform": "Отзовик",
-            "url": "https://otzovik.com/",
-            "terms_checked_at": "2026-12-02T00:00:00Z"
-          },
-          "source_url": "https://otzovik.com/review_18094981.html",
-          "source_review_id": "18094981",
-          "text": null,
-          "published_at": "2026-02-07T00:00:00Z",
-          "collected_at": "2026-12-02T00:00:00Z",
-          "original_score": 5,
-          "original_score_max": 5,
-          "sentiment": "positive",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "finance",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "infrastructure",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "student_life",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "teaching",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        },
-        {
-          "id": 10659,
-          "university_id": "timiryazev",
-          "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
-          "short_name": "РГАУ-МСХА",
-          "source": {
-            "id": 1,
-            "platform": "Табитуриент",
-            "url": "https://tabiturient.ru/",
-            "terms_checked_at": "2026-12-01T00:00:00Z"
-          },
-          "source_url": "https://tabiturient.ru/sliv/n/?10659=",
-          "source_review_id": "10659",
-          "text": null,
-          "published_at": "2025-10-26T00:00:00Z",
-          "collected_at": "2026-12-01T00:00:00Z",
-          "original_score": null,
-          "original_score_max": null,
-          "sentiment": "negative",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "administration",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "finance",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "infrastructure",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "teaching",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        },
-        {
-          "id": 10426,
-          "university_id": "timiryazev",
-          "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
-          "short_name": "РГАУ-МСХА",
-          "source": {
-            "id": 1,
-            "platform": "Табитуриент",
-            "url": "https://tabiturient.ru/",
-            "terms_checked_at": "2026-12-01T00:00:00Z"
-          },
-          "source_url": "https://tabiturient.ru/sliv/n/?10426=",
-          "source_review_id": "10426",
-          "text": null,
-          "published_at": "2025-08-13T00:00:00Z",
-          "collected_at": "2026-12-01T00:00:00Z",
-          "original_score": null,
-          "original_score_max": null,
-          "sentiment": "negative",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "administration",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "teaching",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        },
-        {
-          "id": 10402,
-          "university_id": "timiryazev",
-          "full_name": "Российский государственный аграрный университет — МСХА имени К. А. Тимирязева",
-          "short_name": "РГАУ-МСХА",
-          "source": {
-            "id": 1,
-            "platform": "Табитуриент",
-            "url": "https://tabiturient.ru/",
-            "terms_checked_at": "2026-12-01T00:00:00Z"
-          },
-          "source_url": "https://tabiturient.ru/sliv/n/?10402=",
-          "source_review_id": "10402",
-          "text": null,
-          "published_at": "2025-08-06T00:00:00Z",
-          "collected_at": "2026-12-01T00:00:00Z",
-          "original_score": null,
-          "original_score_max": null,
-          "sentiment": "negative",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "administration",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "teaching",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        }
-      ],
-      "methodology": {
-        "version": "public-data-v1",
-        "timezone": "Europe/Moscow",
-        "counts": {
-          "universities": 5,
-          "reviews": 151,
-          "approved": 150,
-          "pending_moderation": 1,
-          "sources": 7
-        },
-        "stats": {
-          "universities": 5,
-          "reviews": 151,
-          "approved": 150,
-          "pending_moderation": 1,
-          "sources": 7
-        },
-        "sources": [
-          {
-            "id": 804,
-            "platform": "2ГИС",
-            "url": "https://2gis.ru/",
-            "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 15
-          },
-          {
-            "id": 805,
-            "platform": "Google Maps",
-            "url": "https://www.google.com/maps/",
-            "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 9
-          },
-          {
-            "id": 803,
-            "platform": "Отзовик",
-            "url": "https://otzovik.com/",
-            "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 32
-          },
-          {
-            "id": 801,
-            "platform": "РосОбразование",
-            "url": "https://ros-obrazovanie.ru/",
-            "terms_checked_at": "2026-12-01T00:00:00Z",
-            "review_count": 14
-          },
-          {
-            "id": 1,
-            "platform": "Табитуриент",
-            "url": "https://tabiturient.ru/",
-            "terms_checked_at": "2026-12-01T00:00:00Z",
-            "review_count": 21
-          },
-          {
-            "id": 802,
-            "platform": "Центр российского образования",
-            "url": "https://rusedu.center/",
-            "terms_checked_at": "2026-12-01T00:00:00Z",
-            "review_count": 18
-          },
-          {
-            "id": 806,
-            "platform": "Яндекс Карты",
-            "url": "https://yandex.com/maps/",
-            "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 42
-          }
-        ],
-        "last_updated": "2026-12-02T00:00:00Z",
-        "requires_corpus": false,
-        "models": [
-          {
-            "model_version": "manual-labels-v1",
-            "predictions": 0,
-            "reviews": 151
-          }
-        ],
-        "min_reviews": 10,
-        "smoothing": 10,
-        "min_topic_reviews": 3,
-        "score_formula": "100 × (P + 10 × p₀) / (P + N + U + 10)",
-        "positive_percent_formula": "100 × P / (P + N + U)",
-        "baseline_scope": "Все проверенные отзывы корпуса до применения фильтров",
-        "parameter_status": "Пилотные параметры; калибровка на реальном корпусе ещё не выполнена.",
-        "engine": "browser_rules",
-        "model_version": "ru-aspect-rules-1-browser",
-        "metrics_available": false,
-        "metrics": null,
-        "server_api_available": false,
-        "deployment": "github_pages",
-        "snapshot": true,
-        "exported_at": "2026-12-02T00:59:40Z",
+        "exported_at": "2026-12-02T01:07:04Z",
         "aspects": [
           {
             "id": "teaching",
@@ -12665,7 +13474,7 @@
         "negative": 19,
         "neutral": 3,
         "positive_percent": 38.888888888888886,
-        "smoothed_score": 40.14492753623189,
+        "smoothed_score": 40.588388440510286,
         "rank": 5,
         "small_sample": false,
         "eligible": true,
@@ -12875,7 +13684,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.44666666666666666,
+        "baseline_positive_fraction": 0.46706586826347307,
         "period_start": "2017-01-23T00:00:00Z",
         "period_end": "2025-10-11T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -13544,16 +14353,16 @@
         "timezone": "Europe/Moscow",
         "counts": {
           "universities": 5,
-          "reviews": 151,
-          "approved": 150,
-          "pending_moderation": 1,
+          "reviews": 169,
+          "approved": 167,
+          "pending_moderation": 2,
           "sources": 7
         },
         "stats": {
           "universities": 5,
-          "reviews": 151,
-          "approved": 150,
-          "pending_moderation": 1,
+          "reviews": 169,
+          "approved": 167,
+          "pending_moderation": 2,
           "sources": 7
         },
         "sources": [
@@ -13569,7 +14378,7 @@
             "platform": "Google Maps",
             "url": "https://www.google.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 9
+            "review_count": 21
           },
           {
             "id": 803,
@@ -13604,7 +14413,7 @@
             "platform": "Яндекс Карты",
             "url": "https://yandex.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 42
+            "review_count": 48
           }
         ],
         "last_updated": "2026-12-02T00:00:00Z",
@@ -13613,7 +14422,7 @@
           {
             "model_version": "manual-labels-v1",
             "predictions": 0,
-            "reviews": 151
+            "reviews": 169
           }
         ],
         "min_reviews": 10,
@@ -13630,7 +14439,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T00:59:40Z",
+        "exported_at": "2026-12-02T01:07:04Z",
         "aspects": [
           {
             "id": "teaching",
@@ -13691,16 +14500,16 @@
     "timezone": "Europe/Moscow",
     "counts": {
       "universities": 5,
-      "reviews": 151,
-      "approved": 150,
-      "pending_moderation": 1,
+      "reviews": 169,
+      "approved": 167,
+      "pending_moderation": 2,
       "sources": 7
     },
     "stats": {
       "universities": 5,
-      "reviews": 151,
-      "approved": 150,
-      "pending_moderation": 1,
+      "reviews": 169,
+      "approved": 167,
+      "pending_moderation": 2,
       "sources": 7
     },
     "sources": [
@@ -13716,7 +14525,7 @@
         "platform": "Google Maps",
         "url": "https://www.google.com/maps/",
         "terms_checked_at": "2026-12-02T00:00:00Z",
-        "review_count": 9
+        "review_count": 21
       },
       {
         "id": 803,
@@ -13751,7 +14560,7 @@
         "platform": "Яндекс Карты",
         "url": "https://yandex.com/maps/",
         "terms_checked_at": "2026-12-02T00:00:00Z",
-        "review_count": 42
+        "review_count": 48
       }
     ],
     "last_updated": "2026-12-02T00:00:00Z",
@@ -13760,7 +14569,7 @@
       {
         "model_version": "manual-labels-v1",
         "predictions": 0,
-        "reviews": 151
+        "reviews": 169
       }
     ],
     "min_reviews": 10,
@@ -13777,7 +14586,7 @@
     "server_api_available": false,
     "deployment": "github_pages",
     "snapshot": true,
-    "exported_at": "2026-12-02T00:59:40Z",
+    "exported_at": "2026-12-02T01:07:04Z",
     "aspects": [
       {
         "id": "teaching",
@@ -13840,7 +14649,7 @@
     "ml_trained": false,
     "model_diagnostic": null,
     "deployment": "github_pages",
-    "exported_at": "2026-12-02T00:59:40Z",
+    "exported_at": "2026-12-02T01:07:04Z",
     "limitation": "Публичные данные обновляются через GitHub. Анализ работает локально; обученная модель не подключена."
   }
 }
