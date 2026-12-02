@@ -6119,5 +6119,461 @@
     "display_allowed": false,
     "aspects": [],
     "university_unit": "МГАУ им. В. П. Горячкина"
+  },
+  {
+    "id": 18001,
+    "university_id": "kubsau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+    "source_review_id": "visible-text-sha256:10cbb43e3d681f063c8adadefe82801bd6afa8ba987e1495851bcade95a3baa6",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 18002,
+    "university_id": "kubsau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+    "source_review_id": "visible-text-sha256:6119612f301b9db9e4a67746636daf398dc1a2afe22bb0be2c2b73aaec4d4225",
+    "text": null,
+    "published_at": "2025-07-23",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 18003,
+    "university_id": "kubsau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+    "source_review_id": "visible-text-sha256:b5e8f35e8766b5ba8235060d51d8164dbb7da46d87478573666a1382d3dd96d0",
+    "text": null,
+    "published_at": "2025-06-25",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 18004,
+    "university_id": "kubsau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+    "source_review_id": "visible-text-sha256:d1bd4f47f38c82da3c543ed899789927b2580ba4fe0a42250a1fb8d96d4c8024",
+    "text": null,
+    "published_at": "2025-06-24",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 18005,
+    "university_id": "kubsau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+    "source_review_id": "visible-text-sha256:b6333af3917b8081236a672916e34c55b4c2d7ee7c1031133e4e46bdacd8a134",
+    "text": null,
+    "published_at": "2025-01-10",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 18006,
+    "university_id": "kubsau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+    "source_review_id": "visible-text-sha256:086747d11a1e42cfc910609e47ea49b87d7d78dd83e9cdad579a2699185c4c17",
+    "text": null,
+    "published_at": "2024-12-23",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 18007,
+    "university_id": "kubsau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+    "source_review_id": "visible-text-sha256:78377a693379655faefa82c8a939902fe3d90fad78e404c35e845031f6bfb664",
+    "text": null,
+    "published_at": "2024-11-24",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 18008,
+    "university_id": "kubsau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+    "source_review_id": "visible-text-sha256:8f7bc9f139f574cd3048f2a7144d3ec47dd86ecf44e569cd115a31a5c3cf8012",
+    "text": null,
+    "published_at": "2024-06-17",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 18009,
+    "university_id": "kubsau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+    "source_review_id": "visible-text-sha256:b37ea0ee0e139ec3a3eb48ac8aeda929768315525b3269ff081c07b557f38e2e",
+    "text": null,
+    "published_at": "2023-01-17",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 18010,
+    "university_id": "kubsau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+    "source_review_id": "visible-text-sha256:a1fac8dc0fb6b952433b6922944446c62d2c2f213370338f192da66637f242dd",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 18011,
+    "university_id": "kubsau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+    "source_review_id": "visible-text-sha256:84e1cbb57adc0497f4f99f988bbf913745b9ddac240ad140b63dca883e46a007",
+    "text": null,
+    "published_at": "2023-10-07",
+    "collected_at": "2026-12-02",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 18012,
+    "university_id": "kubsau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+    "source_review_id": "visible-text-sha256:d7eaffe65ddee12b9e7d0519aa4472964f4119c956ba3127d8ec73531261fe8e",
+    "text": null,
+    "published_at": "2024-07-26",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 18013,
+    "university_id": "kubsau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kubanskiy_gosudarstvennyy_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/",
+    "source_review_id": "visible-text-sha256:986071dde6a2500a66aedf988423490bd81d3a3933a726615db29bb3a68277cd",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
   }
 ]
