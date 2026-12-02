@@ -2323,17 +2323,17 @@
     "id": 304,
     "university_id": "dongau",
     "source": {
-      "id": 802,
-      "platform": "Центр российского образования",
-      "url": "https://rusedu.center/",
-      "terms_checked_at": "2026-12-01"
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
     },
-    "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-    "source_review_id": "000093054-2020-10-22T05:47",
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:64bad9acdf4a986953b3e0bc81a6c650ca9e73d95a1b03590c553b658f64c34d",
     "text": null,
     "published_at": "2020-10-22",
-    "collected_at": "2026-12-01",
-    "original_score": null,
+    "collected_at": "2026-12-02",
+    "original_score": 5,
     "sentiment": "positive",
     "approved": true,
     "verified": true,
@@ -2346,7 +2346,8 @@
         "approved": true,
         "context": null
       }
-    ]
+    ],
+    "original_score_max": 5
   },
   {
     "id": 303,
@@ -2471,17 +2472,17 @@
     "id": 301,
     "university_id": "dongau",
     "source": {
-      "id": 802,
-      "platform": "Центр российского образования",
-      "url": "https://rusedu.center/",
-      "terms_checked_at": "2026-12-01"
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
     },
-    "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-    "source_review_id": "000093054-2023-01-18T17:31",
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:099fb4dbccf810ecc65b4ce2f3cd93d5ea79fe75f1ada7434c881693a0f698ae",
     "text": null,
     "published_at": "2023-01-18",
-    "collected_at": "2026-12-01",
-    "original_score": null,
+    "collected_at": "2026-12-02",
+    "original_score": 5,
     "sentiment": "positive",
     "approved": true,
     "verified": true,
@@ -2500,7 +2501,8 @@
         "approved": true,
         "context": null
       }
-    ]
+    ],
+    "original_score_max": 5
   },
   {
     "id": 13015,
@@ -4899,6 +4901,591 @@
       },
       {
         "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16101,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:a1168a33fac11f23555f0c02a0687308ce4ec896cce62d05b69c04fe7dfdfffa",
+    "text": null,
+    "published_at": "2024-01-26",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16102,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:fa632af28b581eca3549e6c61b97357f39a3af540eb62b715fa4a28970f16302",
+    "text": null,
+    "published_at": "2025-04-08",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 16103,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:21dd3a56a5f460299889c6610334dff23985929fb6c146a9aebee4c32618dd13",
+    "text": null,
+    "published_at": "2024-06-09",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 16104,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:6ea29399c57eb4a765f02d876a256119880ed9d2a5849c1b1e0deada75c07b49",
+    "text": null,
+    "published_at": "2023-10-30",
+    "collected_at": "2026-12-02",
+    "original_score": 2,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "student_life",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16105,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:0e32d91d76dab83c0b808c68668387c7af9c9d1e9119bdcb09793242ba49fbe6",
+    "text": null,
+    "published_at": "2019-04-09",
+    "collected_at": "2026-12-02",
+    "original_score": 2,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16106,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:8cb7e13c21c3448b77e99a3387d9c5a4fea1a6b72fe6a47c411ad73d7fe376d5",
+    "text": null,
+    "published_at": "2018-10-28",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16107,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:bf77891ee91d462c3f6fee6e566c7b4a0f6142ad603bd95007370d76d3d14e5e",
+    "text": null,
+    "published_at": "2024-08-26",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16108,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:0b3cabb3599915e39f97f3983e192c78bf6d26e6993bdbea1d0584bd2a0fdb5c",
+    "text": null,
+    "published_at": "2019-10-29",
+    "collected_at": "2026-12-02",
+    "original_score": 2,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16109,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:9278555f34f31cbab6dadc7ac6ff26e032c97975a97987043181a81f762bedf7",
+    "text": null,
+    "published_at": "2023-10-04",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16110,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:3f3a05545219d4b45c9680dd1a50c6ef8584795fad8836134025a789990c2edb",
+    "text": null,
+    "published_at": "2023-09-24",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16111,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:1099ce9b13258c529655fc14138eca12d853f5ebb1305de4fe0ff6000312fdc7",
+    "text": null,
+    "published_at": "2019-10-30",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16112,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:9a4c5973eee56484dddabc27b38863a69dd0637235563031b13310ffc36d2f6e",
+    "text": null,
+    "published_at": "2025-09-29",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16113,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:de81108c50fc03786f14791d22a1cf86fafc810a6693eeac759201c0b39a12bf",
+    "text": null,
+    "published_at": "2023-09-19",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16114,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:1f21694a2557e172bdc798cef46932810b22a8658963b2da49eddd173bc64c62",
+    "text": null,
+    "published_at": "2024-09-23",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16115,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:9df464f7205ba5ac4549caecf735b4c6b06a0a28c6aba7d24a54a80f8b50624f",
+    "text": null,
+    "published_at": "2024-07-18",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16116,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:39a044a849b6e076af607fdb90405cc05e58c3c8b2661a06967def861a5a376d",
+    "text": null,
+    "published_at": "2025-01-18",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": false,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 16117,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:cddcdb404112df56dc5ed2b1bb8f5dd6d780d43a76c6564dabc2f09d63160f25",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16118,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:c2adde56ce0781049e730f7862451b90d49181b9ebd6f23f10db01d4ff586851",
+    "text": null,
+    "published_at": "2019-03-16",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16119,
+    "university_id": "dongau",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/search/?api=1&query=%D0%94%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B9+%D0%93%D0%90%D0%A3%2C+%D0%A4%D0%93%D0%91%D0%9E%D0%A3+%D0%92%D0%9E%2C+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+%D0%9A%D1%80%D0%B8%D0%B2%D0%BE%D1%88%D0%BB%D1%8B%D0%BA%D0%BE%D0%B2%D0%B0+24%2C+%D0%9F%D0%B5%D1%80%D1%81%D0%B8%D0%B0%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9",
+    "source_review_id": "visible-text-sha256:496cec973d00969b97a6c2ee50b8b87d9fcdcb1c4ff0c4a6feb35f281d9d0566",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
         "sentiment": "negative",
         "approved": true,
         "context": null
