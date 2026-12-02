@@ -134,7 +134,10 @@
     append(reviews, node('strong', '', integer(item.reviews_total ?? item.review_count ?? 0)), node('span', '', 'отзывов в базе'));
     append(stats, positive, reviews);
     const footer = node('div', 'card-footer');
-    append(footer, link('Подробнее →', `/universities/${encodeURIComponent(item.id)}`), node('span', 'reliability', reliabilityLabels[item.reliability] || (item.small_sample ? 'Недостаточно данных' : '')));
+    const actions = node('div', 'catalog-card-actions');
+    const universityId = encodeURIComponent(item.id);
+    append(actions, link('Подробнее →', `/universities/${universityId}`), link('Отзывы', `/reviews?university_id=${universityId}`));
+    append(footer, actions, node('span', 'reliability', reliabilityLabels[item.reliability] || (item.small_sample ? 'Недостаточно данных' : '')));
     append(card, stats, footer);
     return card;
   }
@@ -142,42 +145,85 @@
   async function initHome() {
     const form = $('#university-filters');
     const list = $('#university-list');
-    const initial = applyUrlParams(form);
-    let regionInitialized = false;
+    const pagination = $('#university-pagination');
+    const previous = $('#university-previous');
+    const next = $('#university-next');
+    const pageStatus = $('#university-page-status');
+    const region = $('#region');
+    const dateTo = form.elements.namedItem('date_to');
+    const pageSize = 9;
+    let items = [];
+    let applied = new URLSearchParams();
+    let currentPage = 1;
     let requestVersion = 0;
-    const load = async () => {
-      if (!validDateRange(form)) return;
+
+    const renderPage = (page, historyMethod) => {
+      const pages = Math.max(1, Math.ceil(items.length / pageSize));
+      currentPage = Math.min(page, pages);
+      const start = (currentPage - 1) * pageSize;
+      list.replaceChildren(...items.slice(start, start + pageSize).map(universityCard));
+      if (!items.length) list.append(empty('Университеты не найдены', 'Попробуйте изменить название, регион или период отзывов.'));
+      pagination.hidden = pages <= 1;
+      previous.disabled = currentPage <= 1;
+      next.disabled = currentPage >= pages;
+      pageStatus.textContent = pages > 1 ? `Страница ${integer(currentPage)} из ${integer(pages)}` : '';
+
+      const saved = new URLSearchParams(applied);
+      if (currentPage > 1) saved.set('page', String(currentPage));
+      const url = `${location.pathname}${saved.size ? `?${saved}` : ''}${location.hash}`;
+      if (url !== location.pathname + location.search + location.hash) history[historyMethod]({}, '', url);
+    };
+
+    const load = async (search, page = 1, historyMethod = 'replaceState') => {
       const version = ++requestVersion;
+      previous.disabled = next.disabled = true;
       list.setAttribute('aria-busy', 'true');
       try {
-        const search = params(form);
         const data = await api(`/api/universities?${search}`);
         if (version !== requestVersion) return;
-        fillSelect($('#region'), data.regions, item => typeof item === 'string' ? item : item.id || item.name, item => typeof item === 'string' ? item : item.name || item.label);
-        if (!regionInitialized && initial.has('region')) {
-          $('#region').value = initial.get('region');
-          regionInitialized = true;
-          if ($('#region').value && !search.has('region')) return load();
-        }
-        regionInitialized = true;
-        const items = data.items || [];
+        fillSelect(region, data.regions, item => typeof item === 'string' ? item : item.id || item.name, item => typeof item === 'string' ? item : item.name || item.label);
+        items = data.items || [];
+        applied = search;
         $('#university-count').textContent = `Найдено университетов: ${integer(items.length)}`;
         const publicationNote = $('.results-top > span');
         if (publicationNote && data.meta?.exported_at) publicationNote.textContent = `Публикация данных: ${date(data.meta.exported_at)}`;
-        list.replaceChildren(...items.map(universityCard));
-        if (!items.length) list.append(empty('Университеты не найдены', 'Попробуйте изменить название, регион или период отзывов.'));
+        renderPage(page, historyMethod);
         list.setAttribute('aria-busy', 'false');
-        const saved = params(form);
-        history.replaceState({}, '', `${location.pathname}${saved.size ? `?${saved}` : ''}${location.hash}`);
       } catch (error) {
         if (version !== requestVersion) return;
+        pagination.hidden = true;
         $('#university-count').textContent = 'Данные недоступны';
-        fail(list, error, load);
+        fail(list, error, () => load(search, page, historyMethod));
       }
     };
-    form.addEventListener('submit', event => {event.preventDefault(); load();});
-    form.addEventListener('input', () => { const to = form.elements.namedItem('date_to'); if (to) to.setCustomValidity(''); });
-    await load();
+
+    const restoreFromUrl = () => {
+      form.reset();
+      dateTo.setCustomValidity('');
+      const search = applyUrlParams(form);
+      const regionValue = search.get('region')?.trim();
+      if (regionValue) {
+        if (!Array.from(region.options).some(option => option.value === regionValue)) region.append(new Option(regionValue, regionValue));
+        region.value = regionValue;
+      }
+      const page = Number(search.get('page'));
+      return load(params(form), Number.isSafeInteger(page) && page > 0 ? page : 1);
+    };
+
+    const move = page => {
+      renderPage(page, 'pushState');
+      list.focus({preventScroll: true});
+      list.scrollIntoView({block: 'start'});
+    };
+    previous.addEventListener('click', () => move(currentPage - 1));
+    next.addEventListener('click', () => move(currentPage + 1));
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      if (validDateRange(form)) load(params(form), 1, 'pushState');
+    });
+    form.addEventListener('input', () => dateTo.setCustomValidity(''));
+    window.addEventListener('popstate', restoreFromUrl);
+    await restoreFromUrl();
   }
 
   function reviewCard(review) {
@@ -538,6 +584,16 @@
         for (const review of data.recent_reviews || []) reviewGrid.append(reviewCard({...review, university, university_id: id}));
         reviews.append(reviewGrid.childElementCount ? reviewGrid : empty('Пока нет отзывов', 'В базе ещё нет подтверждённых отзывов об этом университете. Случайные примеры не используются для рейтинга.'));
         const sources = detailSection('sources', 'Источники данных', link('Правила работы с данными →', '/methodology#sources', 'text-link'));
+        const reviewPages = node('div', 'source-list');
+        for (const source of university.review_sources || []) {
+          if (!safeUrl(source.url)) continue;
+          reviewPages.append(link(`Отзывы на площадке «${source.platform}» →`, source.url, 'source-card text-link', true));
+        }
+        if (reviewPages.childElementCount) {
+          const reviewDirectory = node('div', 'info-card');
+          append(reviewDirectory, node('h3', '', 'Где читать отзывы'), reviewPages);
+          sources.append(reviewDirectory);
+        }
         const sourceList = node('div', 'source-list');
         for (const source of data.sources || []) {
           const card = node('article', 'source-card');
@@ -547,7 +603,8 @@
           append(card, sourceCopy, safeUrl(source.url) ? link('Открыть →', source.url, '', true) : null);
           sourceList.append(card);
         }
-        sources.append(sourceList.childElementCount ? sourceList : empty('Источники ещё не подключены', 'Для сбора и показа отзывов необходимо проверить условия использования каждой площадки.'));
+        if (sourceList.childElementCount) sources.append(sourceList);
+        else if (!reviewPages.childElementCount) sources.append(empty('Источники ещё не подключены', 'Для сбора и показа отзывов необходимо проверить условия использования каждой площадки.'));
         append(container, distribution, signals, topics, dynamics, reviews, sources);
         container.setAttribute('aria-busy', 'false');
       } catch (error) { fail(container, error, load); }

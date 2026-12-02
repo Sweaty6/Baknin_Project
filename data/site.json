@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "exported_at": "2026-12-02T01:22:33Z",
+  "exported_at": "2026-12-02T12:32:12Z",
   "base_path": "/Baknin_Project/",
   "rules": {
     "version": "ru-aspect-rules-1",
@@ -107,6 +107,20 @@
         "region": "Краснодарский край",
         "official_url": "https://kubsau.ru/",
         "official_url_live_verified": false,
+        "review_sources": [
+          {
+            "platform": "Отзовик",
+            "url": "https://otzovik.com/reviews/kubanskiy_gosudarstvenniy_agrarniy_universitet_russia_krasnodar/"
+          },
+          {
+            "platform": "2ГИС",
+            "url": "https://2gis.ru/krasnodar/firm/3237490513155597/tab/reviews"
+          },
+          {
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.ru/maps/org/kubanskiy_gosudarstvenny_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/"
+          }
+        ],
         "reviews_total": 34,
         "eligible_reviews": 34,
         "pending_reviews": 0,
@@ -378,6 +392,20 @@
         "region": "Омская область",
         "official_url": "https://www.omgau.ru/",
         "official_url_live_verified": false,
+        "review_sources": [
+          {
+            "platform": "Отзовик",
+            "url": "https://otzovik.com/reviews/omskiy_gosudarstvenniy_agrarniy_universitet_im_p_a_stolipina_russia_omsk/"
+          },
+          {
+            "platform": "2ГИС",
+            "url": "https://2gis.ru/omsk/firm/282458524244754"
+          },
+          {
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.ru/maps/org/omskiy_gosudarstvenny_agrarny_universitet_imeni_p_a_stolypina/1200981853/reviews/"
+          }
+        ],
         "reviews_total": 26,
         "eligible_reviews": 26,
         "pending_reviews": 0,
@@ -596,6 +624,20 @@
         "region": "Москва",
         "official_url": "https://www.timacad.ru/",
         "official_url_live_verified": false,
+        "review_sources": [
+          {
+            "platform": "Отзовик",
+            "url": "https://otzovik.com/reviews/rgau-msha_im_k_a_timiryazeva_moscow_russia/"
+          },
+          {
+            "platform": "2ГИС",
+            "url": "https://2gis.ru/moscow/firm/70000001022253237/tab/reviews"
+          },
+          {
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.ru/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/"
+          }
+        ],
         "reviews_total": 41,
         "eligible_reviews": 40,
         "pending_reviews": 1,
@@ -907,6 +949,16 @@
         "region": "Ростовская область",
         "official_url": "https://www.dongau.ru/",
         "official_url_live_verified": false,
+        "review_sources": [
+          {
+            "platform": "Отзовик",
+            "url": "https://otzovik.com/reviews/donskoy_gosudarstvenniy_agrarniy_universitet_dgau_russia_persianovskiy/"
+          },
+          {
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.ru/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/"
+          }
+        ],
         "reviews_total": 45,
         "eligible_reviews": 44,
         "pending_reviews": 1,
@@ -1178,6 +1230,20 @@
         "region": "Республика Татарстан",
         "official_url": "https://kazgau.ru/",
         "official_url_live_verified": false,
+        "review_sources": [
+          {
+            "platform": "Отзовик",
+            "url": "https://otzovik.com/reviews/kazanskiy_gosudarstvenniy_agrarniy_universitet_russia_kazan/"
+          },
+          {
+            "platform": "2ГИС",
+            "url": "https://2gis.ru/kazan/firm/2956470802992559/tab/reviews"
+          },
+          {
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.ru/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/"
+          }
+        ],
         "reviews_total": 36,
         "eligible_reviews": 36,
         "pending_reviews": 0,
@@ -1414,7 +1480,7 @@
       "smoothing": 10,
       "total": 5,
       "parameter_status": "Пилотные параметры; калибровка на реальном корпусе ещё не выполнена.",
-      "exported_at": "2026-12-02T01:22:33Z"
+      "exported_at": "2026-12-02T12:32:12Z"
     }
   },
   "reviews": [
@@ -9712,6 +9778,20 @@
         "region": "Краснодарский край",
         "official_url": "https://kubsau.ru/",
         "official_url_live_verified": false,
+        "review_sources": [
+          {
+            "platform": "Отзовик",
+            "url": "https://otzovik.com/reviews/kubanskiy_gosudarstvenniy_agrarniy_universitet_russia_krasnodar/"
+          },
+          {
+            "platform": "2ГИС",
+            "url": "https://2gis.ru/krasnodar/firm/3237490513155597/tab/reviews"
+          },
+          {
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.ru/maps/org/kubanskiy_gosudarstvenny_agrarny_universitet_imeni_i_t_trubilina/1201799192/reviews/"
+          }
+        ],
         "reviews_total": 34,
         "eligible_reviews": 34,
         "pending_reviews": 0,
@@ -10770,7 +10850,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T01:22:33Z",
+        "exported_at": "2026-12-02T12:32:12Z",
         "aspects": [
           {
             "id": "teaching",
@@ -10834,6 +10914,20 @@
         "region": "Омская область",
         "official_url": "https://www.omgau.ru/",
         "official_url_live_verified": false,
+        "review_sources": [
+          {
+            "platform": "Отзовик",
+            "url": "https://otzovik.com/reviews/omskiy_gosudarstvenniy_agrarniy_universitet_im_p_a_stolipina_russia_omsk/"
+          },
+          {
+            "platform": "2ГИС",
+            "url": "https://2gis.ru/omsk/firm/282458524244754"
+          },
+          {
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.ru/maps/org/omskiy_gosudarstvenny_agrarny_universitet_imeni_p_a_stolypina/1200981853/reviews/"
+          }
+        ],
         "reviews_total": 26,
         "eligible_reviews": 26,
         "pending_reviews": 0,
@@ -11717,7 +11811,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T01:22:33Z",
+        "exported_at": "2026-12-02T12:32:12Z",
         "aspects": [
           {
             "id": "teaching",
@@ -11781,6 +11875,20 @@
         "region": "Москва",
         "official_url": "https://www.timacad.ru/",
         "official_url_live_verified": false,
+        "review_sources": [
+          {
+            "platform": "Отзовик",
+            "url": "https://otzovik.com/reviews/rgau-msha_im_k_a_timiryazeva_moscow_russia/"
+          },
+          {
+            "platform": "2ГИС",
+            "url": "https://2gis.ru/moscow/firm/70000001022253237/tab/reviews"
+          },
+          {
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.ru/maps/org/rossiyskiy_gosudarstvenny_agrarny_universitet_mskha_imeni_k_a_timiryazeva/106941561960/reviews/"
+          }
+        ],
         "reviews_total": 41,
         "eligible_reviews": 40,
         "pending_reviews": 1,
@@ -12933,7 +13041,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T01:22:33Z",
+        "exported_at": "2026-12-02T12:32:12Z",
         "aspects": [
           {
             "id": "teaching",
@@ -12997,6 +13105,16 @@
         "region": "Ростовская область",
         "official_url": "https://www.dongau.ru/",
         "official_url_live_verified": false,
+        "review_sources": [
+          {
+            "platform": "Отзовик",
+            "url": "https://otzovik.com/reviews/donskoy_gosudarstvenniy_agrarniy_universitet_dgau_russia_persianovskiy/"
+          },
+          {
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.ru/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/"
+          }
+        ],
         "reviews_total": 45,
         "eligible_reviews": 44,
         "pending_reviews": 1,
@@ -14122,7 +14240,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T01:22:33Z",
+        "exported_at": "2026-12-02T12:32:12Z",
         "aspects": [
           {
             "id": "teaching",
@@ -14186,6 +14304,20 @@
         "region": "Республика Татарстан",
         "official_url": "https://kazgau.ru/",
         "official_url_live_verified": false,
+        "review_sources": [
+          {
+            "platform": "Отзовик",
+            "url": "https://otzovik.com/reviews/kazanskiy_gosudarstvenniy_agrarniy_universitet_russia_kazan/"
+          },
+          {
+            "platform": "2ГИС",
+            "url": "https://2gis.ru/kazan/firm/2956470802992559/tab/reviews"
+          },
+          {
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.ru/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/"
+          }
+        ],
         "reviews_total": 36,
         "eligible_reviews": 36,
         "pending_reviews": 0,
@@ -15158,7 +15290,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T01:22:33Z",
+        "exported_at": "2026-12-02T12:32:12Z",
         "aspects": [
           {
             "id": "teaching",
@@ -15305,7 +15437,7 @@
     "server_api_available": false,
     "deployment": "github_pages",
     "snapshot": true,
-    "exported_at": "2026-12-02T01:22:33Z",
+    "exported_at": "2026-12-02T12:32:12Z",
     "aspects": [
       {
         "id": "teaching",
@@ -15368,7 +15500,7 @@
     "ml_trained": false,
     "model_diagnostic": null,
     "deployment": "github_pages",
-    "exported_at": "2026-12-02T01:22:33Z",
+    "exported_at": "2026-12-02T12:32:12Z",
     "limitation": "Публичные данные обновляются через GitHub. Анализ работает локально; обученная модель не подключена."
   }
 }
