@@ -35,6 +35,36 @@
     ]
   },
   {
+    "id": 80310586565,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_10586565.html",
+    "source_review_id": "10586565",
+    "text": null,
+    "published_at": "2020-09-03",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
     "id": 4174,
     "university_id": "timiryazev",
     "source": {
@@ -180,6 +210,210 @@
         "context": null
       }
     ]
+  },
+  {
+    "id": 80313002132,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_13002132.html",
+    "source_review_id": "13002132",
+    "text": null,
+    "published_at": "2022-01-30",
+    "collected_at": "2026-12-02",
+    "original_score": 3,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 80313168752,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_13168752.html",
+    "source_review_id": "13168752",
+    "text": null,
+    "published_at": "2022-03-12",
+    "collected_at": "2026-12-02",
+    "original_score": 3,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 80313346992,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_13346992.html",
+    "source_review_id": "13346992",
+    "text": null,
+    "published_at": "2022-05-05",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 80314038244,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_14038244.html",
+    "source_review_id": "14038244",
+    "text": null,
+    "published_at": "2022-11-26",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 80314131201,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_14131201.html",
+    "source_review_id": "14131201",
+    "text": null,
+    "published_at": "2022-12-23",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
   },
   {
     "id": 6166,
@@ -364,6 +598,54 @@
     ]
   },
   {
+    "id": 80317384948,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_17384948.html",
+    "source_review_id": "17384948",
+    "text": null,
+    "published_at": "2025-05-30",
+    "collected_at": "2026-12-02",
+    "original_score": 2,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
     "id": 10402,
     "university_id": "timiryazev",
     "source": {
@@ -481,6 +763,54 @@
     ]
   },
   {
+    "id": 80318094981,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_18094981.html",
+    "source_review_id": "18094981",
+    "text": null,
+    "published_at": "2026-02-07",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
     "id": 12182,
     "university_id": "timiryazev",
     "source": {
@@ -534,6 +864,117 @@
       {
         "aspect": "career",
         "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 12009,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 804,
+      "platform": "2ГИС",
+      "url": "https://2gis.ru/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://2gis.ru/moscow/firm/70000001022253237/tab/reviews",
+    "source_review_id": "visible-text-sha256:939c73b0dcc0b4ac2918f3fb74b9b37e5d35d2b9f9e216be8ef0060524c0684a",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 12010,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 804,
+      "platform": "2ГИС",
+      "url": "https://2gis.ru/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://2gis.ru/moscow/firm/70000001022253237/tab/reviews",
+    "source_review_id": "visible-text-sha256:5463087b540d7a6359ed24402f2e9f131c96b70e1a3d1758320bedb610d9fdcf",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 12011,
+    "university_id": "timiryazev",
+    "source": {
+      "id": 804,
+      "platform": "2ГИС",
+      "url": "https://2gis.ru/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://2gis.ru/moscow/firm/70000001022253237/tab/reviews",
+    "source_review_id": "visible-text-sha256:cf3a36a7ad3a3541b102e4b55929edc85808c2cd7ee81e8893e4ac836b6850d4",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
         "approved": true,
         "context": null
       }
@@ -661,6 +1102,42 @@
         "context": null
       }
     ]
+  },
+  {
+    "id": 80313654728,
+    "university_id": "kubsau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_13654728.html",
+    "source_review_id": "13654728",
+    "text": null,
+    "published_at": "2022-08-05",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
   },
   {
     "id": 5722,
@@ -804,6 +1281,96 @@
     ]
   },
   {
+    "id": 80314203195,
+    "university_id": "kubsau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_14203195.html",
+    "source_review_id": "14203195",
+    "text": null,
+    "published_at": "2023-01-14",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 80314304753,
+    "university_id": "kubsau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_14304753.html",
+    "source_review_id": "14304753",
+    "text": null,
+    "published_at": "2023-02-08",
+    "collected_at": "2026-12-02",
+    "original_score": 3,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
     "id": 6333,
     "university_id": "kubsau",
     "source": {
@@ -837,6 +1404,96 @@
         "context": null
       }
     ]
+  },
+  {
+    "id": 80314811079,
+    "university_id": "kubsau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_14811079.html",
+    "source_review_id": "14811079",
+    "text": null,
+    "published_at": "2023-06-06",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 80314830580,
+    "university_id": "kubsau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_14830580.html",
+    "source_review_id": "14830580",
+    "text": null,
+    "published_at": "2023-06-12",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
   },
   {
     "id": 6854,
@@ -915,6 +1572,504 @@
       {
         "aspect": "dormitory",
         "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80315641413,
+    "university_id": "kubsau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_15641413.html",
+    "source_review_id": "15641413",
+    "text": null,
+    "published_at": "2024-01-08",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 80317331205,
+    "university_id": "kubsau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_17331205.html",
+    "source_review_id": "17331205",
+    "text": null,
+    "published_at": "2025-05-13",
+    "collected_at": "2026-12-02",
+    "original_score": 4,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ],
+    "original_score_max": 5
+  },
+  {
+    "id": 12049,
+    "university_id": "kubsau",
+    "source": {
+      "id": 804,
+      "platform": "2ГИС",
+      "url": "https://2gis.ru/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://2gis.ru/krasnodar/firm/3237490513155597/tab/reviews",
+    "source_review_id": "visible-text-sha256:e31ddd061a1615dc4b133c00ae9652bb291040427770bac6bc91d3978e029844",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 12050,
+    "university_id": "kubsau",
+    "source": {
+      "id": 804,
+      "platform": "2ГИС",
+      "url": "https://2gis.ru/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://2gis.ru/krasnodar/firm/3237490513155597/tab/reviews",
+    "source_review_id": "visible-text-sha256:c2c299dbb043512fdd9625b7386c11f68b8ede7369a6f6b03e2fe6d0615c753a",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 12051,
+    "university_id": "kubsau",
+    "source": {
+      "id": 804,
+      "platform": "2ГИС",
+      "url": "https://2gis.ru/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://2gis.ru/krasnodar/firm/3237490513155597/tab/reviews",
+    "source_review_id": "visible-text-sha256:20f5d4fda67b96db45a3559dc6f90be0fe897cf42422c67ddd5f8ffc15ecdf97",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 12052,
+    "university_id": "kubsau",
+    "source": {
+      "id": 804,
+      "platform": "2ГИС",
+      "url": "https://2gis.ru/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://2gis.ru/krasnodar/firm/3237490513155597/tab/reviews",
+    "source_review_id": "visible-text-sha256:328be1e38f4937f03f58d241c56580f066a35bb98f031890ebe7e2e177df610e",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 12053,
+    "university_id": "kubsau",
+    "source": {
+      "id": 804,
+      "platform": "2ГИС",
+      "url": "https://2gis.ru/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://2gis.ru/krasnodar/firm/3237490513155597/tab/reviews",
+    "source_review_id": "visible-text-sha256:9494ddcefa16fcb2c5320b0aae2993dee1c1bd296864a5c5b436221aeb924a1f",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 13021,
+    "university_id": "dongau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_1706326.html",
+    "source_review_id": "1706326",
+    "text": null,
+    "published_at": "2015-01-22",
+    "collected_at": "2026-12-02",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 13018,
+    "university_id": "dongau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_6105489.html",
+    "source_review_id": "6105489",
+    "text": null,
+    "published_at": "2018-02-24",
+    "collected_at": "2026-12-02",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 13019,
+    "university_id": "dongau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_6296545.html",
+    "source_review_id": "6296545",
+    "text": null,
+    "published_at": "2018-04-03",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 13013,
+    "university_id": "dongau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_6421596.html",
+    "source_review_id": "6421596",
+    "text": null,
+    "published_at": "2018-05-08",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 13020,
+    "university_id": "dongau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_6783296.html",
+    "source_review_id": "6783296",
+    "text": null,
+    "published_at": "2018-08-01",
+    "collected_at": "2026-12-02",
+    "original_score": 2,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 13017,
+    "university_id": "dongau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_8552112.html",
+    "source_review_id": "8552112",
+    "text": null,
+    "published_at": "2019-07-31",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "positive",
         "approved": true,
         "context": null
       }
@@ -1223,6 +2378,48 @@
     ]
   },
   {
+    "id": 13016,
+    "university_id": "dongau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_13624089.html",
+    "source_review_id": "13624089",
+    "text": null,
+    "published_at": "2022-07-27",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
     "id": 302,
     "university_id": "dongau",
     "source": {
@@ -1299,6 +2496,228 @@
       {
         "aspect": "career",
         "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 13015,
+    "university_id": "dongau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_14891090.html",
+    "source_review_id": "14891090",
+    "text": null,
+    "published_at": "2023-06-27",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 13014,
+    "university_id": "dongau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_16359604.html",
+    "source_review_id": "16359604",
+    "text": null,
+    "published_at": "2024-07-26",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 4392219,
+    "university_id": "kazgau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_4392219.html",
+    "source_review_id": "4392219",
+    "text": null,
+    "published_at": "2017-01-23",
+    "collected_at": "2026-12-02",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 401,
+    "university_id": "kazgau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_4927492.html",
+    "source_review_id": "4927492",
+    "text": null,
+    "published_at": "2017-05-20",
+    "collected_at": "2026-12-02",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 6933169,
+    "university_id": "kazgau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_6933169.html",
+    "source_review_id": "6933169",
+    "text": null,
+    "published_at": "2018-09-06",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
         "approved": true,
         "context": null
       }
@@ -1419,48 +2838,6 @@
         "context": null
       }
     ]
-  },
-  {
-    "id": 401,
-    "university_id": "kazgau",
-    "source": {
-      "id": 801,
-      "platform": "РосОбразование",
-      "url": "https://ros-obrazovanie.ru/",
-      "terms_checked_at": "2026-12-01"
-    },
-    "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/?rating=4",
-    "source_review_id": "kazgau-fnv64-24717b75a593b845",
-    "text": null,
-    "published_at": "2019-04-25",
-    "collected_at": "2026-12-01",
-    "original_score": 4,
-    "sentiment": "positive",
-    "approved": true,
-    "verified": true,
-    "personal_data_removed": true,
-    "display_allowed": false,
-    "aspects": [
-      {
-        "aspect": "teaching",
-        "sentiment": "positive",
-        "approved": true,
-        "context": null
-      },
-      {
-        "aspect": "finance",
-        "sentiment": "positive",
-        "approved": true,
-        "context": null
-      },
-      {
-        "aspect": "infrastructure",
-        "sentiment": "positive",
-        "approved": true,
-        "context": null
-      }
-    ],
-    "original_score_max": 5
   },
   {
     "id": 402,
@@ -1691,6 +3068,96 @@
     ]
   },
   {
+    "id": 11163896,
+    "university_id": "kazgau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_11163896.html",
+    "source_review_id": "11163896",
+    "text": null,
+    "published_at": "2020-12-22",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 11505399,
+    "university_id": "kazgau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_11505399.html",
+    "source_review_id": "11505399",
+    "text": null,
+    "published_at": "2021-02-20",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
     "id": 405,
     "university_id": "kazgau",
     "source": {
@@ -1713,6 +3180,153 @@
     "aspects": [
       {
         "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 12028,
+    "university_id": "kazgau",
+    "source": {
+      "id": 804,
+      "platform": "2ГИС",
+      "url": "https://2gis.ru/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://2gis.ru/kazan/firm/2956470802992559/tab/reviews",
+    "source_review_id": "visible-text-sha256:3d51b7a70f8c096dd24293fddd4611561d53b8c82bc904af3e800ece5f105a3d",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 12029,
+    "university_id": "kazgau",
+    "source": {
+      "id": 804,
+      "platform": "2ГИС",
+      "url": "https://2gis.ru/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://2gis.ru/kazan/firm/2956470802992559/tab/reviews",
+    "source_review_id": "visible-text-sha256:9b3093e467e625466ac757fa2a0cbd1ded19c80a9d0a9a32476745312fe8e8ad",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 12030,
+    "university_id": "kazgau",
+    "source": {
+      "id": 804,
+      "platform": "2ГИС",
+      "url": "https://2gis.ru/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://2gis.ru/kazan/firm/2956470802992559/tab/reviews",
+    "source_review_id": "visible-text-sha256:4cc95244db647ffd014eacf78ae940d0c49afae1a73067e40bac4b37f86b747f",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 6749404,
+    "university_id": "omgau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_6749404.html",
+    "source_review_id": "6749404",
+    "text": null,
+    "published_at": "2018-07-24",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
         "sentiment": "positive",
         "approved": true,
         "context": null
@@ -2102,5 +3716,222 @@
       }
     ],
     "original_score_max": 5
+  },
+  {
+    "id": 12435560,
+    "university_id": "omgau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_12435560.html",
+    "source_review_id": "12435560",
+    "text": null,
+    "published_at": "2021-09-18",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 13289084,
+    "university_id": "omgau",
+    "source": {
+      "id": 803,
+      "platform": "Отзовик",
+      "url": "https://otzovik.com/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://otzovik.com/review_13289084.html",
+    "source_review_id": "13289084",
+    "text": null,
+    "published_at": "2022-04-16",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "finance",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 12037,
+    "university_id": "omgau",
+    "source": {
+      "id": 804,
+      "platform": "2ГИС",
+      "url": "https://2gis.ru/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://2gis.ru/omsk/firm/282458524244754/tab/reviews",
+    "source_review_id": "visible-text-sha256:d439a67a5b7133a17ac4408c55b603316b8171178ed90ae8492081567b4ccdf3",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 12038,
+    "university_id": "omgau",
+    "source": {
+      "id": 804,
+      "platform": "2ГИС",
+      "url": "https://2gis.ru/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://2gis.ru/omsk/firm/282458524244754/tab/reviews",
+    "source_review_id": "visible-text-sha256:7bbdf6dbb238c06b9fc6dfe86d501f39995104952511a9f21e39a8707cc96f13",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": null,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 12039,
+    "university_id": "omgau",
+    "source": {
+      "id": 804,
+      "platform": "2ГИС",
+      "url": "https://2gis.ru/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://2gis.ru/omsk/firm/282458524244754/tab/reviews",
+    "source_review_id": "visible-text-sha256:36175f8c1e67430e84985f8f9bf103e7c2cad67324e67943563d1dbd7f7278ee",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 12040,
+    "university_id": "omgau",
+    "source": {
+      "id": 804,
+      "platform": "2ГИС",
+      "url": "https://2gis.ru/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://2gis.ru/omsk/firm/282458524244754/tab/reviews",
+    "source_review_id": "visible-text-sha256:fd5ef15f80a4380046717d043d260103c78504c273fd66ff39a434df04ff5158",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": null,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
   }
 ]

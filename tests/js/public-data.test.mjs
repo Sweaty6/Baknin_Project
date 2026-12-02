@@ -194,6 +194,13 @@ test('source fragments cannot bypass canonical source identity', () => {
   assert.throws(() => build([first, second]), /другой ID/);
 });
 
+function requestsFor(snapshot) {
+  const context = createContext({URL, document: {querySelector: () => ({content: '/Baknin_Project/'})},
+    fetch: async () => ({ok: true, json: async () => snapshot})});
+  runInContext(readFileSync(new URL('../../static/pages-api.js', import.meta.url), 'utf8'), context);
+  return async path => JSON.parse(JSON.stringify(await context.BakninPagesAPI.request(path)));
+}
+
 test('date filters and monthly dynamics use the same Moscow dates visitors see', async () => {
   const snapshot = build([
     review({published_at: '2026-01-31T20:59:59Z'}),
@@ -202,10 +209,7 @@ test('date filters and monthly dynamics use the same Moscow dates visitors see',
     review({id: 3, text: 'Техническая нейтральная фикстура', sentiment: 'neutral',
       source_url: 'https://example.org/fixtures/3', published_at: '2026-02-01T21:00:00Z', aspects: []}),
   ]);
-  const context = createContext({URL, document: {querySelector: () => ({content: '/Baknin_Project/'})},
-    fetch: async () => ({ok: true, json: async () => snapshot})});
-  runInContext(readFileSync(new URL('../../static/pages-api.js', import.meta.url), 'utf8'), context);
-  const request = async path => JSON.parse(JSON.stringify(await context.BakninPagesAPI.request(path)));
+  const request = requestsFor(snapshot);
   const january = await request('/api/reviews?date_from=2026-01-31&date_to=2026-01-31');
   const february = await request('/api/reviews?date_from=2026-02-01&date_to=2026-02-01');
   assert.deepEqual(january.items.map(record => record.id), [1]);
@@ -220,4 +224,37 @@ test('date filters and monthly dynamics use the same Moscow dates visitors see',
   ]);
   assert.equal(snapshot.reviews[1].published_at, '2026-01-31T21:00:00Z');
   assert.equal((await request('/api/methodology')).timezone, 'Europe/Moscow');
+});
+
+test('undated reviews count overall and sort after dated reviews', async () => {
+  const undated = review({id: 2, source_url: 'https://example.org/fixtures/2', source_review_id: 'undated-2',
+    text: 'Техническая фикстура без даты', published_at: null, aspects: []});
+  const snapshot = build([
+    review(), undated,
+    review({id: 3, source_url: 'https://example.org/fixtures/3', text: 'Другая техническая фикстура',
+      published_at: '2026-02-01', aspects: []}),
+    {...undated, id: 4, university_id: 'kubsau', source_review_id: 'undated-4'},
+  ]);
+  assert.equal(snapshot.reviews[1].published_at, null);
+  assert.throws(() => build([{...undated, published_at: undefined}]), /published_at/);
+  assert.throws(() => build([{...undated, collected_at: null}]), /collected_at/);
+  const request = requestsFor(snapshot);
+  assert.deepEqual((await request('/api/reviews')).items.map(record => record.id), [3, 1, 4, 2]);
+  for (const range of ['date_from=2025-01-01', 'date_to=2026-10-15', 'date_from=2025-01-01&date_to=2026-10-15']) {
+    assert.deepEqual((await request('/api/reviews?' + range)).items.map(record => record.id), [3, 1]);
+    const listing = await request('/api/universities?university_id=timiryazev&' + range);
+    assert.equal(listing.items[0].reviews_total, 2);
+  }
+  const detail = await request('/api/universities/timiryazev');
+  assert.equal(detail.university.eligible_reviews, 3);
+  assert.equal(detail.university.period_start, '2026-01-01T00:00:00Z');
+  assert.equal(detail.university.period_end, '2026-02-01T00:00:00Z');
+  assert.equal(detail.sources[0].review_count, 3);
+  assert.deepEqual(detail.recent_reviews.map(record => record.id), [3, 1, 2]);
+  assert.deepEqual(detail.dynamics.map(month => [month.month, month.total]), [['2026-01', 1], ['2026-02', 1]]);
+  const undatedOnly = await request('/api/universities/kubsau');
+  assert.equal(undatedOnly.university.eligible_reviews, 1);
+  assert.equal(undatedOnly.university.period_start, null);
+  assert.equal(undatedOnly.university.period_end, null);
+  assert.deepEqual(undatedOnly.dynamics, []);
 });

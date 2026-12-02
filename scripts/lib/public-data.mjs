@@ -184,9 +184,9 @@ function reviewInputs(inputs, universities, rules) {
     }
     previousIds.push(externalId);
     sourcePages.set(pageKey, previousIds);
-    const publishedAt = iso(entry.published_at, `${label}.published_at`);
+    const publishedAt = entry.published_at === null ? null : iso(entry.published_at, `${label}.published_at`);
     const collectedAt = iso(entry.collected_at, `${label}.collected_at`);
-    if (collectedAt < publishedAt) fail(`${label}.collected_at`, 'дата сбора не может быть раньше публикации');
+    if (publishedAt !== null && collectedAt < publishedAt) fail(`${label}.collected_at`, 'дата сбора не может быть раньше публикации');
     const originalScore = entry.original_score === undefined ? null : entry.original_score;
     if (originalScore !== null && (typeof originalScore !== 'number' || !Number.isFinite(originalScore))) fail(`${label}.original_score`, 'ожидается конечное число или null');
     const originalScoreMax = entry.original_score_max ?? null;
