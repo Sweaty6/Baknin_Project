@@ -4185,5 +4185,538 @@
         "context": null
       }
     ]
+  },
+  {
+    "id": 15001,
+    "university_id": "kazgau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+    "source_review_id": "visible-text-sha256:576095cbb3cfb5a064365b3532d9d77b7f263c9fdef36ec2887bd859a07b0250",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 2,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 15002,
+    "university_id": "kazgau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+    "source_review_id": "visible-text-sha256:c246398b2c3d9696356857abbe8f5a2e9769bafa9f1cb1433a95e5ed19fdb42e",
+    "text": null,
+    "published_at": "2025-10-11",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 15003,
+    "university_id": "kazgau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+    "source_review_id": "visible-text-sha256:a96f4301aeff32e641eebfa2da0538cae6d1b5de29af5bd9f689ea261bee1152",
+    "text": null,
+    "published_at": "2025-09-23",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 15004,
+    "university_id": "kazgau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+    "source_review_id": "visible-text-sha256:3f27f1ed40b2b1ec7d5d3e395fb437990be7a9e32911ea83f2a7e82a2915f03b",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 15005,
+    "university_id": "kazgau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+    "source_review_id": "visible-text-sha256:5b7ecae854170a95188b7ec9221cd37daaf4b251882c6960f44cc096f571e8a6",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 15006,
+    "university_id": "kazgau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+    "source_review_id": "visible-text-sha256:43ae7d98d6738173129e8c1967f2d7a6821c6dd2ea7e46cdd122378899ea319f",
+    "text": null,
+    "published_at": "2025-04-14",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 15007,
+    "university_id": "kazgau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+    "source_review_id": "visible-text-sha256:9a983fd553181793826d52b0c27dd962bb205e05122566ce6edf9474cfe7b268",
+    "text": null,
+    "published_at": "2019-11-21",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 15008,
+    "university_id": "kazgau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+    "source_review_id": "visible-text-sha256:d3cce9c7e89dbd8dc6e9e3583ea663e61559721f8895e8e68be6854671107dcc",
+    "text": null,
+    "published_at": "2025-09-17",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 15009,
+    "university_id": "kazgau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+    "source_review_id": "visible-text-sha256:ea3fc60d4c16bcca1cf51b5536a46e764d5cf404775bc18d8692b74a3c13359f",
+    "text": null,
+    "published_at": "2025-08-11",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 15010,
+    "university_id": "kazgau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+    "source_review_id": "visible-text-sha256:e04adcf26509ba75e3c8b72d372e4d00e7b54bf17449f4f302353b58cab3003f",
+    "text": null,
+    "published_at": "2024-01-16",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 15011,
+    "university_id": "kazgau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+    "source_review_id": "visible-text-sha256:efd80982e1f48257ecbb4986770f46f2d465c77de5b8f867ca0d0e66ff9c44b3",
+    "text": null,
+    "published_at": "2018-08-25",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 15012,
+    "university_id": "kazgau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+    "source_review_id": "visible-text-sha256:e02a01219f3c12ac085134e3ec2ac4e3cd02b6258686b004dcf07c51c8ea0e37",
+    "text": null,
+    "published_at": "2019-11-16",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 15013,
+    "university_id": "kazgau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+    "source_review_id": "visible-text-sha256:5b3a57ed1ba6301a2648f9c1eb0e82150635f4a2c87b4905c7c2b743ba6cb9eb",
+    "text": null,
+    "published_at": "2025-09-17",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 15014,
+    "university_id": "kazgau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+    "source_review_id": "visible-text-sha256:d6c14fd807f1327168c3c5d7941c00bb7c81897af029863f436ad6cad5b7a5de",
+    "text": null,
+    "published_at": "2023-07-17",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 15015,
+    "university_id": "kazgau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+    "source_review_id": "visible-text-sha256:e2aca959500a26b2bb699c122318fd0457011041f76faa97d8ffb88403cd38fb",
+    "text": null,
+    "published_at": "2022-06-07",
+    "collected_at": "2026-12-02",
+    "original_score": 3,
+    "original_score_max": 5,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 15016,
+    "university_id": "kazgau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+    "source_review_id": "visible-text-sha256:d22e6aac7fcc89c87142b157d7a66f33a0d24ae35c775c8c8fac05200bd79d30",
+    "text": null,
+    "published_at": "2019-01-02",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      }
+    ]
   }
 ]
