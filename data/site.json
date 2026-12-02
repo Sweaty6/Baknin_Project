@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "exported_at": "2026-12-02T00:27:09Z",
+  "exported_at": "2026-12-02T00:50:24Z",
   "base_path": "/Baknin_Project/",
   "rules": {
     "version": "ru-aspect-rules-1",
@@ -107,14 +107,14 @@
         "region": "Омская область",
         "official_url": "https://www.omgau.ru/",
         "official_url_live_verified": false,
-        "reviews_total": 18,
-        "eligible_reviews": 18,
+        "reviews_total": 26,
+        "eligible_reviews": 26,
         "pending_reviews": 0,
-        "positive": 11,
-        "negative": 4,
-        "neutral": 3,
-        "positive_percent": 61.111111111111114,
-        "smoothed_score": 56.27600554785021,
+        "positive": 15,
+        "negative": 6,
+        "neutral": 5,
+        "positive_percent": 57.69230769230769,
+        "smoothed_score": 54.13385826771653,
         "rank": 1,
         "small_sample": false,
         "eligible": true,
@@ -163,10 +163,10 @@
           },
           {
             "aspect": "dormitory",
-            "count": 4,
+            "count": 5,
             "positive": 3,
             "negative": 1,
-            "neutral": 0,
+            "neutral": 1,
             "uncertain": 0,
             "evidence": [
               {
@@ -174,6 +174,12 @@
                 "text": null,
                 "source_url": "https://otzovik.com/review_13289084.html",
                 "sentiment": "positive"
+              },
+              {
+                "review_id": 14004,
+                "text": null,
+                "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURFeHJiVmdBRRAB!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+                "sentiment": "neutral"
               },
               {
                 "review_id": 423,
@@ -196,10 +202,10 @@
             ]
           },
           {
-            "aspect": "infrastructure",
-            "count": 9,
-            "positive": 6,
-            "negative": 3,
+            "aspect": "finance",
+            "count": 3,
+            "positive": 3,
+            "negative": 0,
             "neutral": 0,
             "uncertain": 0,
             "evidence": [
@@ -216,30 +222,58 @@
                 "sentiment": "positive"
               },
               {
-                "review_id": 423,
+                "review_id": 14005,
                 "text": null,
-                "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=3",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 421,
-                "text": null,
-                "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=3",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 420,
-                "text": null,
-                "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=5",
+                "source_url": "https://www.google.com/maps/place/@55.022616,73.312155,17z/data=!4m10!3m9!1s0x43aafde390bc26cf:0x7044557db8a353c4!5m2!4m1!1i2!8m2!3d55.022616!4d73.312155!9m1!1b1",
                 "sentiment": "positive"
               }
             ]
           },
           {
+            "aspect": "infrastructure",
+            "count": 14,
+            "positive": 8,
+            "negative": 5,
+            "neutral": 1,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 13289084,
+                "text": null,
+                "source_url": "https://otzovik.com/review_13289084.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 12435560,
+                "text": null,
+                "source_url": "https://otzovik.com/review_12435560.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 14001,
+                "text": null,
+                "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUM2MEtlTDVnRRAB!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 14002,
+                "text": null,
+                "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNxNnBqa3lnRRAB!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 14003,
+                "text": null,
+                "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURTbS1lN0pBEAE!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+                "sentiment": "neutral"
+              }
+            ]
+          },
+          {
             "aspect": "teaching",
-            "count": 12,
-            "positive": 9,
-            "negative": 1,
+            "count": 14,
+            "positive": 10,
+            "negative": 2,
             "neutral": 2,
             "uncertain": 0,
             "evidence": [
@@ -277,194 +311,9 @@
           }
         ],
         "weaknesses": [],
-        "baseline_positive_fraction": 0.47572815533980584,
+        "baseline_positive_fraction": 0.44881889763779526,
         "period_start": "2018-07-24T00:00:00Z",
         "period_end": "2022-04-16T00:00:00Z",
-        "last_collected_at": "2026-12-02T00:00:00Z",
-        "pending_percent": 0
-      },
-      {
-        "id": "kazgau",
-        "full_name": "Казанский государственный аграрный университет",
-        "short_name": "Казанский ГАУ",
-        "city": "Казань",
-        "region": "Республика Татарстан",
-        "official_url": "https://kazgau.ru/",
-        "official_url_live_verified": false,
-        "reviews_total": 20,
-        "eligible_reviews": 20,
-        "pending_reviews": 0,
-        "positive": 10,
-        "negative": 9,
-        "neutral": 1,
-        "positive_percent": 50,
-        "smoothed_score": 49.19093851132686,
-        "rank": 2,
-        "small_sample": false,
-        "eligible": true,
-        "status": "ranked",
-        "reliability": "limited",
-        "strengths": [
-          {
-            "aspect": "infrastructure",
-            "count": 12,
-            "positive": 7,
-            "negative": 4,
-            "neutral": 1,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 405,
-                "text": null,
-                "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 11505399,
-                "text": null,
-                "source_url": "https://otzovik.com/review_11505399.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 11163896,
-                "text": null,
-                "source_url": "https://otzovik.com/review_11163896.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 406,
-                "text": null,
-                "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 407,
-                "text": null,
-                "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-                "sentiment": "positive"
-              }
-            ]
-          },
-          {
-            "aspect": "teaching",
-            "count": 10,
-            "positive": 7,
-            "negative": 3,
-            "neutral": 0,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 11505399,
-                "text": null,
-                "source_url": "https://otzovik.com/review_11505399.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 11163896,
-                "text": null,
-                "source_url": "https://otzovik.com/review_11163896.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 407,
-                "text": null,
-                "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 402,
-                "text": null,
-                "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 410,
-                "text": null,
-                "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-                "sentiment": "positive"
-              }
-            ]
-          }
-        ],
-        "weaknesses": [
-          {
-            "aspect": "administration",
-            "count": 5,
-            "positive": 1,
-            "negative": 4,
-            "neutral": 0,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 11163896,
-                "text": null,
-                "source_url": "https://otzovik.com/review_11163896.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 404,
-                "text": null,
-                "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/?rating=2",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 6933169,
-                "text": null,
-                "source_url": "https://otzovik.com/review_6933169.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 12030,
-                "text": null,
-                "source_url": "https://2gis.ru/kazan/firm/2956470802992559/tab/reviews",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 12028,
-                "text": null,
-                "source_url": "https://2gis.ru/kazan/firm/2956470802992559/tab/reviews",
-                "sentiment": "positive"
-              }
-            ]
-          },
-          {
-            "aspect": "dormitory",
-            "count": 4,
-            "positive": 0,
-            "negative": 3,
-            "neutral": 1,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 11505399,
-                "text": null,
-                "source_url": "https://otzovik.com/review_11505399.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 404,
-                "text": null,
-                "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/?rating=2",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 402,
-                "text": null,
-                "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/",
-                "sentiment": "neutral"
-              },
-              {
-                "review_id": 4392219,
-                "text": null,
-                "source_url": "https://otzovik.com/review_4392219.html",
-                "sentiment": "negative"
-              }
-            ]
-          }
-        ],
-        "baseline_positive_fraction": 0.47572815533980584,
-        "period_start": "2017-01-23T00:00:00Z",
-        "period_end": "2021-04-03T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
         "pending_percent": 0
       },
@@ -483,8 +332,8 @@
         "negative": 7,
         "neutral": 4,
         "positive_percent": 47.61904761904762,
-        "smoothed_score": 47.604134043219545,
-        "rank": 3,
+        "smoothed_score": 46.73609347218694,
+        "rank": 2,
         "small_sample": false,
         "eligible": true,
         "status": "ranked",
@@ -687,7 +536,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.47572815533980584,
+        "baseline_positive_fraction": 0.44881889763779526,
         "period_start": "2015-01-22T00:00:00Z",
         "period_end": "2024-07-26T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -708,8 +557,8 @@
         "negative": 11,
         "neutral": 1,
         "positive_percent": 42.857142857142854,
-        "smoothed_score": 44.37832759160664,
-        "rank": 4,
+        "smoothed_score": 43.51028702057403,
+        "rank": 3,
         "small_sample": false,
         "eligible": true,
         "status": "ranked",
@@ -918,7 +767,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.47572815533980584,
+        "baseline_positive_fraction": 0.44881889763779526,
         "period_start": "2019-12-14T00:00:00Z",
         "period_end": "2025-05-13T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -939,8 +788,8 @@
         "negative": 13,
         "neutral": 1,
         "positive_percent": 39.130434782608695,
-        "smoothed_score": 41.68873197999412,
-        "rank": 5,
+        "smoothed_score": 40.873299928418035,
+        "rank": 4,
         "small_sample": false,
         "eligible": true,
         "status": "ranked",
@@ -1229,9 +1078,240 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.47572815533980584,
+        "baseline_positive_fraction": 0.44881889763779526,
         "period_start": "2015-11-03T00:00:00Z",
         "period_end": "2026-10-18T00:00:00Z",
+        "last_collected_at": "2026-12-02T00:00:00Z",
+        "pending_percent": 0
+      },
+      {
+        "id": "kazgau",
+        "full_name": "Казанский государственный аграрный университет",
+        "short_name": "Казанский ГАУ",
+        "city": "Казань",
+        "region": "Республика Татарстан",
+        "official_url": "https://kazgau.ru/",
+        "official_url_live_verified": false,
+        "reviews_total": 36,
+        "eligible_reviews": 36,
+        "pending_reviews": 0,
+        "positive": 14,
+        "negative": 19,
+        "neutral": 3,
+        "positive_percent": 38.888888888888886,
+        "smoothed_score": 40.191715166039025,
+        "rank": 5,
+        "small_sample": false,
+        "eligible": true,
+        "status": "ranked",
+        "reliability": "moderate",
+        "strengths": [
+          {
+            "aspect": "infrastructure",
+            "count": 14,
+            "positive": 8,
+            "negative": 5,
+            "neutral": 1,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 15006,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 405,
+                "text": null,
+                "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 11505399,
+                "text": null,
+                "source_url": "https://otzovik.com/review_11505399.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 11163896,
+                "text": null,
+                "source_url": "https://otzovik.com/review_11163896.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 406,
+                "text": null,
+                "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "teaching",
+            "count": 16,
+            "positive": 8,
+            "negative": 6,
+            "neutral": 2,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 15006,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 15010,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 15015,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "neutral"
+              },
+              {
+                "review_id": 11505399,
+                "text": null,
+                "source_url": "https://otzovik.com/review_11505399.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 11163896,
+                "text": null,
+                "source_url": "https://otzovik.com/review_11163896.html",
+                "sentiment": "negative"
+              }
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "aspect": "administration",
+            "count": 13,
+            "positive": 3,
+            "negative": 10,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 15003,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 15013,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 15009,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 15014,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 11163896,
+                "text": null,
+                "source_url": "https://otzovik.com/review_11163896.html",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "dormitory",
+            "count": 7,
+            "positive": 1,
+            "negative": 5,
+            "neutral": 1,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 15006,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 11505399,
+                "text": null,
+                "source_url": "https://otzovik.com/review_11505399.html",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 404,
+                "text": null,
+                "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/?rating=2",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 402,
+                "text": null,
+                "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/",
+                "sentiment": "neutral"
+              },
+              {
+                "review_id": 15011,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "finance",
+            "count": 6,
+            "positive": 2,
+            "negative": 4,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 15003,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 15008,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 15010,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 6933169,
+                "text": null,
+                "source_url": "https://otzovik.com/review_6933169.html",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 401,
+                "text": null,
+                "source_url": "https://otzovik.com/review_4927492.html",
+                "sentiment": "positive"
+              }
+            ]
+          }
+        ],
+        "baseline_positive_fraction": 0.44881889763779526,
+        "period_start": "2017-01-23T00:00:00Z",
+        "period_end": "2025-10-11T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
         "pending_percent": 0
       }
@@ -1248,7 +1328,7 @@
       "smoothing": 10,
       "total": 5,
       "parameter_status": "Пилотные параметры; калибровка на реальном корпусе ещё не выполнена.",
-      "exported_at": "2026-12-02T00:27:09Z"
+      "exported_at": "2026-12-02T00:50:24Z"
     }
   },
   "reviews": [
@@ -6219,6 +6299,994 @@
       "model_version": "manual-labels-v1",
       "confidence": null,
       "manual_reviewed": true
+    },
+    {
+      "id": 14001,
+      "university_id": "omgau",
+      "full_name": "Омский государственный аграрный университет имени П. А. Столыпина",
+      "short_name": "Омский ГАУ",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUM2MEtlTDVnRRAB!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+      "source_review_id": "ChdDSUhNMG9nS0VJQ0FnSUM2MEtlTDVnRRAB",
+      "text": null,
+      "published_at": "2021-08-28T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 3,
+      "original_score_max": 5,
+      "sentiment": "neutral",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "infrastructure",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 14002,
+      "university_id": "omgau",
+      "full_name": "Омский государственный аграрный университет имени П. А. Столыпина",
+      "short_name": "Омский ГАУ",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNxNnBqa3lnRRAB!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+      "source_review_id": "ChdDSUhNMG9nS0VJQ0FnSUNxNnBqa3lnRRAB",
+      "text": null,
+      "published_at": "2021-06-03T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 14003,
+      "university_id": "omgau",
+      "full_name": "Омский государственный аграрный университет имени П. А. Столыпина",
+      "short_name": "Омский ГАУ",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURTbS1lN0pBEAE!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+      "source_review_id": "ChZDSUhNMG9nS0VJQ0FnSURTbS1lN0pBEAE",
+      "text": null,
+      "published_at": "2021-01-10T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "infrastructure",
+          "sentiment": "neutral",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 14004,
+      "university_id": "omgau",
+      "full_name": "Омский государственный аграрный университет имени П. А. Столыпина",
+      "short_name": "Омский ГАУ",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURFeHJiVmdBRRAB!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+      "source_review_id": "ChdDSUhNMG9nS0VJQ0FnSURFeHJiVmdBRRAB",
+      "text": null,
+      "published_at": "2019-06-19T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "dormitory",
+          "sentiment": "neutral",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 14005,
+      "university_id": "omgau",
+      "full_name": "Омский государственный аграрный университет имени П. А. Столыпина",
+      "short_name": "Омский ГАУ",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/place/@55.022616,73.312155,17z/data=!4m10!3m9!1s0x43aafde390bc26cf:0x7044557db8a353c4!5m2!4m1!1i2!8m2!3d55.022616!4d73.312155!9m1!1b1",
+      "source_review_id": "visible-text-sha256:c42a5a6edb57106fdf0948d245006f531c6aeea0ca74df46b4c063b44301ee1e",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "finance",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 14006,
+      "university_id": "omgau",
+      "full_name": "Омский государственный аграрный университет имени П. А. Столыпина",
+      "short_name": "Омский ГАУ",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/place/@55.022616,73.312155,17z/data=!4m10!3m9!1s0x43aafde390bc26cf:0x7044557db8a353c4!5m2!4m1!1i2!8m2!3d55.022616!4d73.312155!9m1!1b1",
+      "source_review_id": "visible-text-sha256:fc9d6a9628a04097accafb15fde967719afc9e22e9496ffc3902d1bbe5e5ca20",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "teaching",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 14007,
+      "university_id": "omgau",
+      "full_name": "Омский государственный аграрный университет имени П. А. Столыпина",
+      "short_name": "Омский ГАУ",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/place/@55.022616,73.312155,17z/data=!4m10!3m9!1s0x43aafde390bc26cf:0x7044557db8a353c4!5m2!4m1!1i2!8m2!3d55.022616!4d73.312155!9m1!1b1",
+      "source_review_id": "visible-text-sha256:5d16d07b38ecf93d62ed7ce5e3ca7ce04123e43fb002ffee61c8ffe55e6a8c5f",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 4,
+      "original_score_max": 5,
+      "sentiment": "neutral",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "infrastructure",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 14008,
+      "university_id": "omgau",
+      "full_name": "Омский государственный аграрный университет имени П. А. Столыпина",
+      "short_name": "Омский ГАУ",
+      "source": {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://www.google.com/maps/place/@55.022616,73.312155,17z/data=!4m10!3m9!1s0x43aafde390bc26cf:0x7044557db8a353c4!5m2!4m1!1i2!8m2!3d55.022616!4d73.312155!9m1!1b1",
+      "source_review_id": "visible-text-sha256:57ff4770b86bedabd4b89e6ac169872e51ba92bafa85b066e19eb3b867250ac0",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 15001,
+      "university_id": "kazgau",
+      "full_name": "Казанский государственный аграрный университет",
+      "short_name": "Казанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+      "source_review_id": "visible-text-sha256:576095cbb3cfb5a064365b3532d9d77b7f263c9fdef36ec2887bd859a07b0250",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 2,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "career",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 15002,
+      "university_id": "kazgau",
+      "full_name": "Казанский государственный аграрный университет",
+      "short_name": "Казанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+      "source_review_id": "visible-text-sha256:c246398b2c3d9696356857abbe8f5a2e9769bafa9f1cb1433a95e5ed19fdb42e",
+      "text": null,
+      "published_at": "2025-10-11T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 15003,
+      "university_id": "kazgau",
+      "full_name": "Казанский государственный аграрный университет",
+      "short_name": "Казанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+      "source_review_id": "visible-text-sha256:a96f4301aeff32e641eebfa2da0538cae6d1b5de29af5bd9f689ea261bee1152",
+      "text": null,
+      "published_at": "2025-09-23T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "finance",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 15004,
+      "university_id": "kazgau",
+      "full_name": "Казанский государственный аграрный университет",
+      "short_name": "Казанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+      "source_review_id": "visible-text-sha256:3f27f1ed40b2b1ec7d5d3e395fb437990be7a9e32911ea83f2a7e82a2915f03b",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "dormitory",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 15005,
+      "university_id": "kazgau",
+      "full_name": "Казанский государственный аграрный университет",
+      "short_name": "Казанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+      "source_review_id": "visible-text-sha256:5b7ecae854170a95188b7ec9221cd37daaf4b251882c6960f44cc096f571e8a6",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 15006,
+      "university_id": "kazgau",
+      "full_name": "Казанский государственный аграрный университет",
+      "short_name": "Казанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+      "source_review_id": "visible-text-sha256:43ae7d98d6738173129e8c1967f2d7a6821c6dd2ea7e46cdd122378899ea319f",
+      "text": null,
+      "published_at": "2025-04-14T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "dormitory",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "infrastructure",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 15007,
+      "university_id": "kazgau",
+      "full_name": "Казанский государственный аграрный университет",
+      "short_name": "Казанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+      "source_review_id": "visible-text-sha256:9a983fd553181793826d52b0c27dd962bb205e05122566ce6edf9474cfe7b268",
+      "text": null,
+      "published_at": "2019-11-21T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "career",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "student_life",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 15008,
+      "university_id": "kazgau",
+      "full_name": "Казанский государственный аграрный университет",
+      "short_name": "Казанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+      "source_review_id": "visible-text-sha256:d3cce9c7e89dbd8dc6e9e3583ea663e61559721f8895e8e68be6854671107dcc",
+      "text": null,
+      "published_at": "2025-09-17T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "finance",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 15009,
+      "university_id": "kazgau",
+      "full_name": "Казанский государственный аграрный университет",
+      "short_name": "Казанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+      "source_review_id": "visible-text-sha256:ea3fc60d4c16bcca1cf51b5536a46e764d5cf404775bc18d8692b74a3c13359f",
+      "text": null,
+      "published_at": "2025-08-11T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 15010,
+      "university_id": "kazgau",
+      "full_name": "Казанский государственный аграрный университет",
+      "short_name": "Казанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+      "source_review_id": "visible-text-sha256:e04adcf26509ba75e3c8b72d372e4d00e7b54bf17449f4f302353b58cab3003f",
+      "text": null,
+      "published_at": "2024-01-16T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "finance",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 15011,
+      "university_id": "kazgau",
+      "full_name": "Казанский государственный аграрный университет",
+      "short_name": "Казанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+      "source_review_id": "visible-text-sha256:efd80982e1f48257ecbb4986770f46f2d465c77de5b8f867ca0d0e66ff9c44b3",
+      "text": null,
+      "published_at": "2018-08-25T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "dormitory",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 15012,
+      "university_id": "kazgau",
+      "full_name": "Казанский государственный аграрный университет",
+      "short_name": "Казанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+      "source_review_id": "visible-text-sha256:e02a01219f3c12ac085134e3ec2ac4e3cd02b6258686b004dcf07c51c8ea0e37",
+      "text": null,
+      "published_at": "2019-11-16T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 15013,
+      "university_id": "kazgau",
+      "full_name": "Казанский государственный аграрный университет",
+      "short_name": "Казанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+      "source_review_id": "visible-text-sha256:5b3a57ed1ba6301a2648f9c1eb0e82150635f4a2c87b4905c7c2b743ba6cb9eb",
+      "text": null,
+      "published_at": "2025-09-17T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 15014,
+      "university_id": "kazgau",
+      "full_name": "Казанский государственный аграрный университет",
+      "short_name": "Казанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+      "source_review_id": "visible-text-sha256:d6c14fd807f1327168c3c5d7941c00bb7c81897af029863f436ad6cad5b7a5de",
+      "text": null,
+      "published_at": "2023-07-17T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 15015,
+      "university_id": "kazgau",
+      "full_name": "Казанский государственный аграрный университет",
+      "short_name": "Казанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+      "source_review_id": "visible-text-sha256:e2aca959500a26b2bb699c122318fd0457011041f76faa97d8ffb88403cd38fb",
+      "text": null,
+      "published_at": "2022-06-07T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 3,
+      "original_score_max": 5,
+      "sentiment": "neutral",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "teaching",
+          "sentiment": "neutral",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 15016,
+      "university_id": "kazgau",
+      "full_name": "Казанский государственный аграрный университет",
+      "short_name": "Казанский ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+      "source_review_id": "visible-text-sha256:d22e6aac7fcc89c87142b157d7a66f33a0d24ae35c775c8c8fac05200bd79d30",
+      "text": null,
+      "published_at": "2019-01-02T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "neutral",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "teaching",
+          "sentiment": "neutral",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
     }
   ],
   "details": {
@@ -6231,14 +7299,14 @@
         "region": "Омская область",
         "official_url": "https://www.omgau.ru/",
         "official_url_live_verified": false,
-        "reviews_total": 18,
-        "eligible_reviews": 18,
+        "reviews_total": 26,
+        "eligible_reviews": 26,
         "pending_reviews": 0,
-        "positive": 11,
-        "negative": 4,
-        "neutral": 3,
-        "positive_percent": 61.111111111111114,
-        "smoothed_score": 56.27600554785021,
+        "positive": 15,
+        "negative": 6,
+        "neutral": 5,
+        "positive_percent": 57.69230769230769,
+        "smoothed_score": 54.13385826771653,
         "rank": 1,
         "small_sample": false,
         "eligible": true,
@@ -6287,10 +7355,10 @@
           },
           {
             "aspect": "dormitory",
-            "count": 4,
+            "count": 5,
             "positive": 3,
             "negative": 1,
-            "neutral": 0,
+            "neutral": 1,
             "uncertain": 0,
             "evidence": [
               {
@@ -6298,6 +7366,12 @@
                 "text": null,
                 "source_url": "https://otzovik.com/review_13289084.html",
                 "sentiment": "positive"
+              },
+              {
+                "review_id": 14004,
+                "text": null,
+                "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURFeHJiVmdBRRAB!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+                "sentiment": "neutral"
               },
               {
                 "review_id": 423,
@@ -6320,10 +7394,10 @@
             ]
           },
           {
-            "aspect": "infrastructure",
-            "count": 9,
-            "positive": 6,
-            "negative": 3,
+            "aspect": "finance",
+            "count": 3,
+            "positive": 3,
+            "negative": 0,
             "neutral": 0,
             "uncertain": 0,
             "evidence": [
@@ -6340,30 +7414,58 @@
                 "sentiment": "positive"
               },
               {
-                "review_id": 423,
+                "review_id": 14005,
                 "text": null,
-                "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=3",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 421,
-                "text": null,
-                "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=3",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 420,
-                "text": null,
-                "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=5",
+                "source_url": "https://www.google.com/maps/place/@55.022616,73.312155,17z/data=!4m10!3m9!1s0x43aafde390bc26cf:0x7044557db8a353c4!5m2!4m1!1i2!8m2!3d55.022616!4d73.312155!9m1!1b1",
                 "sentiment": "positive"
               }
             ]
           },
           {
+            "aspect": "infrastructure",
+            "count": 14,
+            "positive": 8,
+            "negative": 5,
+            "neutral": 1,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 13289084,
+                "text": null,
+                "source_url": "https://otzovik.com/review_13289084.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 12435560,
+                "text": null,
+                "source_url": "https://otzovik.com/review_12435560.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 14001,
+                "text": null,
+                "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUM2MEtlTDVnRRAB!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 14002,
+                "text": null,
+                "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNxNnBqa3lnRRAB!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 14003,
+                "text": null,
+                "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURTbS1lN0pBEAE!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+                "sentiment": "neutral"
+              }
+            ]
+          },
+          {
             "aspect": "teaching",
-            "count": 12,
-            "positive": 9,
-            "negative": 1,
+            "count": 14,
+            "positive": 10,
+            "negative": 2,
             "neutral": 2,
             "uncertain": 0,
             "evidence": [
@@ -6401,7 +7503,7 @@
           }
         ],
         "weaknesses": [],
-        "baseline_positive_fraction": 0.47572815533980584,
+        "baseline_positive_fraction": 0.44881889763779526,
         "period_start": "2018-07-24T00:00:00Z",
         "period_end": "2022-04-16T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -6425,6 +7527,38 @@
           "needs_review": 0
         },
         {
+          "month": "2019-06",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2021-01",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2021-06",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2021-08",
+          "total": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1,
+          "needs_review": 0
+        },
+        {
           "month": "2021-09",
           "total": 1,
           "positive": 1,
@@ -6444,9 +7578,9 @@
       "topics": [
         {
           "aspect": "administration",
-          "count": 3,
+          "count": 4,
           "positive": 2,
-          "negative": 1,
+          "negative": 2,
           "neutral": 0,
           "uncertain": 0,
           "evidence": [
@@ -6455,6 +7589,12 @@
               "text": null,
               "source_url": "https://otzovik.com/review_6749404.html",
               "sentiment": "positive"
+            },
+            {
+              "review_id": 14008,
+              "text": null,
+              "source_url": "https://www.google.com/maps/place/@55.022616,73.312155,17z/data=!4m10!3m9!1s0x43aafde390bc26cf:0x7044557db8a353c4!5m2!4m1!1i2!8m2!3d55.022616!4d73.312155!9m1!1b1",
+              "sentiment": "negative"
             },
             {
               "review_id": 12040,
@@ -6512,10 +7652,10 @@
         },
         {
           "aspect": "dormitory",
-          "count": 4,
+          "count": 5,
           "positive": 3,
           "negative": 1,
-          "neutral": 0,
+          "neutral": 1,
           "uncertain": 0,
           "evidence": [
             {
@@ -6523,6 +7663,12 @@
               "text": null,
               "source_url": "https://otzovik.com/review_13289084.html",
               "sentiment": "positive"
+            },
+            {
+              "review_id": 14004,
+              "text": null,
+              "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURFeHJiVmdBRRAB!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+              "sentiment": "neutral"
             },
             {
               "review_id": 423,
@@ -6546,8 +7692,8 @@
         },
         {
           "aspect": "finance",
-          "count": 2,
-          "positive": 2,
+          "count": 3,
+          "positive": 3,
           "negative": 0,
           "neutral": 0,
           "uncertain": 0,
@@ -6563,15 +7709,21 @@
               "text": null,
               "source_url": "https://otzovik.com/review_12435560.html",
               "sentiment": "positive"
+            },
+            {
+              "review_id": 14005,
+              "text": null,
+              "source_url": "https://www.google.com/maps/place/@55.022616,73.312155,17z/data=!4m10!3m9!1s0x43aafde390bc26cf:0x7044557db8a353c4!5m2!4m1!1i2!8m2!3d55.022616!4d73.312155!9m1!1b1",
+              "sentiment": "positive"
             }
           ]
         },
         {
           "aspect": "infrastructure",
-          "count": 9,
-          "positive": 6,
-          "negative": 3,
-          "neutral": 0,
+          "count": 14,
+          "positive": 8,
+          "negative": 5,
+          "neutral": 1,
           "uncertain": 0,
           "evidence": [
             {
@@ -6587,22 +7739,22 @@
               "sentiment": "positive"
             },
             {
-              "review_id": 423,
+              "review_id": 14001,
               "text": null,
-              "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=3",
+              "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUM2MEtlTDVnRRAB!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
               "sentiment": "negative"
             },
             {
-              "review_id": 421,
+              "review_id": 14002,
               "text": null,
-              "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=3",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 420,
-              "text": null,
-              "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=5",
+              "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNxNnBqa3lnRRAB!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
               "sentiment": "positive"
+            },
+            {
+              "review_id": 14003,
+              "text": null,
+              "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURTbS1lN0pBEAE!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+              "sentiment": "neutral"
             }
           ]
         },
@@ -6636,9 +7788,9 @@
         },
         {
           "aspect": "teaching",
-          "count": 12,
-          "positive": 9,
-          "negative": 1,
+          "count": 14,
+          "positive": 10,
+          "negative": 2,
           "neutral": 2,
           "uncertain": 0,
           "evidence": [
@@ -6682,6 +7834,13 @@
           "url": "https://2gis.ru/",
           "terms_checked_at": "2026-12-02T00:00:00Z",
           "review_count": 4
+        },
+        {
+          "id": 805,
+          "platform": "Google Maps",
+          "url": "https://www.google.com/maps/",
+          "terms_checked_at": "2026-12-02T00:00:00Z",
+          "review_count": 8
         },
         {
           "id": 803,
@@ -6818,21 +7977,59 @@
           "manual_reviewed": true
         },
         {
-          "id": 424,
+          "id": 14001,
           "university_id": "omgau",
           "full_name": "Омский государственный аграрный университет имени П. А. Столыпина",
           "short_name": "Омский ГАУ",
           "source": {
-            "id": 801,
-            "platform": "РосОбразование",
-            "url": "https://ros-obrazovanie.ru/",
-            "terms_checked_at": "2026-12-01T00:00:00Z"
+            "id": 805,
+            "platform": "Google Maps",
+            "url": "https://www.google.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
           },
-          "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=5",
-          "source_review_id": "omgau-fnv64-4c5b146ecf180210",
+          "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUM2MEtlTDVnRRAB!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+          "source_review_id": "ChdDSUhNMG9nS0VJQ0FnSUM2MEtlTDVnRRAB",
           "text": null,
-          "published_at": "2019-04-30T00:00:00Z",
-          "collected_at": "2026-12-01T00:00:00Z",
+          "published_at": "2021-08-28T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 3,
+          "original_score_max": 5,
+          "sentiment": "neutral",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "infrastructure",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        },
+        {
+          "id": 14002,
+          "university_id": "omgau",
+          "full_name": "Омский государственный аграрный университет имени П. А. Столыпина",
+          "short_name": "Омский ГАУ",
+          "source": {
+            "id": 805,
+            "platform": "Google Maps",
+            "url": "https://www.google.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
+          },
+          "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNxNnBqa3lnRRAB!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+          "source_review_id": "ChdDSUhNMG9nS0VJQ0FnSUNxNnBqa3lnRRAB",
+          "text": null,
+          "published_at": "2021-06-03T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
           "original_score": 5,
           "original_score_max": 5,
           "sentiment": "positive",
@@ -6842,7 +8039,7 @@
           "display_allowed": false,
           "aspects": [
             {
-              "aspect": "teaching",
+              "aspect": "infrastructure",
               "sentiment": "positive",
               "approved": true,
               "context": null,
@@ -6856,45 +8053,31 @@
           "manual_reviewed": true
         },
         {
-          "id": 423,
+          "id": 14003,
           "university_id": "omgau",
           "full_name": "Омский государственный аграрный университет имени П. А. Столыпина",
           "short_name": "Омский ГАУ",
           "source": {
-            "id": 801,
-            "platform": "РосОбразование",
-            "url": "https://ros-obrazovanie.ru/",
-            "terms_checked_at": "2026-12-01T00:00:00Z"
+            "id": 805,
+            "platform": "Google Maps",
+            "url": "https://www.google.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
           },
-          "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=3",
-          "source_review_id": "omgau-fnv64-d441872a32a29702",
+          "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURTbS1lN0pBEAE!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+          "source_review_id": "ChZDSUhNMG9nS0VJQ0FnSURTbS1lN0pBEAE",
           "text": null,
-          "published_at": "2019-04-30T00:00:00Z",
-          "collected_at": "2026-12-01T00:00:00Z",
-          "original_score": 3,
+          "published_at": "2021-01-10T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 5,
           "original_score_max": 5,
-          "sentiment": "negative",
+          "sentiment": "positive",
           "approved": true,
           "verified": true,
           "personal_data_removed": true,
           "display_allowed": false,
           "aspects": [
             {
-              "aspect": "dormitory",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
               "aspect": "infrastructure",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "teaching",
               "sentiment": "neutral",
               "approved": true,
               "context": null,
@@ -6906,58 +8089,6 @@
           "model_version": "manual-labels-v1",
           "confidence": null,
           "manual_reviewed": true
-        },
-        {
-          "id": 422,
-          "university_id": "omgau",
-          "full_name": "Омский государственный аграрный университет имени П. А. Столыпина",
-          "short_name": "Омский ГАУ",
-          "source": {
-            "id": 801,
-            "platform": "РосОбразование",
-            "url": "https://ros-obrazovanie.ru/",
-            "terms_checked_at": "2026-12-01T00:00:00Z"
-          },
-          "source_url": "https://ros-obrazovanie.ru/uz/2775/reviews/?rating=4",
-          "source_review_id": "omgau-fnv64-85e580a6a78b2486",
-          "text": null,
-          "published_at": "2019-04-30T00:00:00Z",
-          "collected_at": "2026-12-01T00:00:00Z",
-          "original_score": 4,
-          "original_score_max": 5,
-          "sentiment": "positive",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "career",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "dormitory",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "teaching",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
         }
       ],
       "methodology": {
@@ -6965,17 +8096,17 @@
         "timezone": "Europe/Moscow",
         "counts": {
           "universities": 5,
-          "reviews": 103,
-          "approved": 103,
+          "reviews": 127,
+          "approved": 127,
           "pending_moderation": 0,
-          "sources": 5
+          "sources": 7
         },
         "stats": {
           "universities": 5,
-          "reviews": 103,
-          "approved": 103,
+          "reviews": 127,
+          "approved": 127,
           "pending_moderation": 0,
-          "sources": 5
+          "sources": 7
         },
         "sources": [
           {
@@ -6984,6 +8115,13 @@
             "url": "https://2gis.ru/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
             "review_count": 15
+          },
+          {
+            "id": 805,
+            "platform": "Google Maps",
+            "url": "https://www.google.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 8
           },
           {
             "id": 803,
@@ -7012,6 +8150,13 @@
             "url": "https://rusedu.center/",
             "terms_checked_at": "2026-12-01T00:00:00Z",
             "review_count": 21
+          },
+          {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 16
           }
         ],
         "last_updated": "2026-12-02T00:00:00Z",
@@ -7020,7 +8165,7 @@
           {
             "model_version": "manual-labels-v1",
             "predictions": 0,
-            "reviews": 103
+            "reviews": 127
           }
         ],
         "min_reviews": 10,
@@ -7037,903 +8182,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T00:27:09Z",
-        "aspects": [
-          {
-            "id": "teaching",
-            "label": "Преподавание и учебный процесс"
-          },
-          {
-            "id": "career",
-            "label": "Практика и трудоустройство"
-          },
-          {
-            "id": "dormitory",
-            "label": "Общежитие"
-          },
-          {
-            "id": "infrastructure",
-            "label": "Инфраструктура"
-          },
-          {
-            "id": "administration",
-            "label": "Администрация"
-          },
-          {
-            "id": "student_life",
-            "label": "Студенческая жизнь"
-          },
-          {
-            "id": "finance",
-            "label": "Стоимость и финансы"
-          }
-        ],
-        "sections": [
-          {
-            "title": "Источники",
-            "text": "Для каждой записи указана площадка и ссылка на публикацию. В пилотной выборке доступны метаданные и тематические метки. Исходные тексты можно прочитать на площадке."
-          },
-          {
-            "title": "Тональность и проверка",
-            "text": "В статистику входят записи, принятые по разметке проекта. Метки ставятся по содержанию, отдельно от оценок авторов. Независимая экспертная проверка не проводилась. Словарный анализ нового текста выполняется в браузере и требует проверки по самому отзыву."
-          },
-          {
-            "title": "Рейтинг",
-            "text": "P — положительные, N — отрицательные, U — нейтральные проверенные отзывы. Среднее p₀ считается до фильтров. Вес сглаживания — 10; при менее чем 10 отзывах место и оценка не публикуются."
-          },
-          {
-            "title": "Аспекты",
-            "text": "Проверенная тема учитывается один раз на отзыв. Сильная или слабая сторона требует не менее трёх подтверждений соответствующей тональности. Непроверенные темы исключаются."
-          },
-          {
-            "title": "Ограничения",
-            "text": "Выборка собрана из открытых публикаций и отражает опыт их авторов. Источники и периоды различаются по вузам. Для решения о поступлении проверяйте повторяющиеся темы и актуальные условия конкретной программы."
-          }
-        ]
-      }
-    },
-    "kazgau": {
-      "university": {
-        "id": "kazgau",
-        "full_name": "Казанский государственный аграрный университет",
-        "short_name": "Казанский ГАУ",
-        "city": "Казань",
-        "region": "Республика Татарстан",
-        "official_url": "https://kazgau.ru/",
-        "official_url_live_verified": false,
-        "reviews_total": 20,
-        "eligible_reviews": 20,
-        "pending_reviews": 0,
-        "positive": 10,
-        "negative": 9,
-        "neutral": 1,
-        "positive_percent": 50,
-        "smoothed_score": 49.19093851132686,
-        "rank": 2,
-        "small_sample": false,
-        "eligible": true,
-        "status": "ranked",
-        "reliability": "limited",
-        "strengths": [
-          {
-            "aspect": "infrastructure",
-            "count": 12,
-            "positive": 7,
-            "negative": 4,
-            "neutral": 1,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 405,
-                "text": null,
-                "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 11505399,
-                "text": null,
-                "source_url": "https://otzovik.com/review_11505399.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 11163896,
-                "text": null,
-                "source_url": "https://otzovik.com/review_11163896.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 406,
-                "text": null,
-                "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 407,
-                "text": null,
-                "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-                "sentiment": "positive"
-              }
-            ]
-          },
-          {
-            "aspect": "teaching",
-            "count": 10,
-            "positive": 7,
-            "negative": 3,
-            "neutral": 0,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 11505399,
-                "text": null,
-                "source_url": "https://otzovik.com/review_11505399.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 11163896,
-                "text": null,
-                "source_url": "https://otzovik.com/review_11163896.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 407,
-                "text": null,
-                "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 402,
-                "text": null,
-                "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 410,
-                "text": null,
-                "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-                "sentiment": "positive"
-              }
-            ]
-          }
-        ],
-        "weaknesses": [
-          {
-            "aspect": "administration",
-            "count": 5,
-            "positive": 1,
-            "negative": 4,
-            "neutral": 0,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 11163896,
-                "text": null,
-                "source_url": "https://otzovik.com/review_11163896.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 404,
-                "text": null,
-                "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/?rating=2",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 6933169,
-                "text": null,
-                "source_url": "https://otzovik.com/review_6933169.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 12030,
-                "text": null,
-                "source_url": "https://2gis.ru/kazan/firm/2956470802992559/tab/reviews",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 12028,
-                "text": null,
-                "source_url": "https://2gis.ru/kazan/firm/2956470802992559/tab/reviews",
-                "sentiment": "positive"
-              }
-            ]
-          },
-          {
-            "aspect": "dormitory",
-            "count": 4,
-            "positive": 0,
-            "negative": 3,
-            "neutral": 1,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 11505399,
-                "text": null,
-                "source_url": "https://otzovik.com/review_11505399.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 404,
-                "text": null,
-                "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/?rating=2",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 402,
-                "text": null,
-                "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/",
-                "sentiment": "neutral"
-              },
-              {
-                "review_id": 4392219,
-                "text": null,
-                "source_url": "https://otzovik.com/review_4392219.html",
-                "sentiment": "negative"
-              }
-            ]
-          }
-        ],
-        "baseline_positive_fraction": 0.47572815533980584,
-        "period_start": "2017-01-23T00:00:00Z",
-        "period_end": "2021-04-03T00:00:00Z",
-        "last_collected_at": "2026-12-02T00:00:00Z",
-        "pending_percent": 0
-      },
-      "dynamics": [
-        {
-          "month": "2017-01",
-          "total": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2017-05",
-          "total": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2018-09",
-          "total": 2,
-          "positive": 0,
-          "negative": 2,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2018-11",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2019-04",
-          "total": 5,
-          "positive": 4,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2019-10",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2019-12",
-          "total": 1,
-          "positive": 0,
-          "negative": 0,
-          "neutral": 1,
-          "needs_review": 0
-        },
-        {
-          "month": "2020-03",
-          "total": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2020-04",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2020-12",
-          "total": 1,
-          "positive": 0,
-          "negative": 1,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2021-02",
-          "total": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0,
-          "needs_review": 0
-        },
-        {
-          "month": "2021-04",
-          "total": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0,
-          "needs_review": 0
-        }
-      ],
-      "topics": [
-        {
-          "aspect": "administration",
-          "count": 5,
-          "positive": 1,
-          "negative": 4,
-          "neutral": 0,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 11163896,
-              "text": null,
-              "source_url": "https://otzovik.com/review_11163896.html",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 404,
-              "text": null,
-              "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/?rating=2",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 6933169,
-              "text": null,
-              "source_url": "https://otzovik.com/review_6933169.html",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 12030,
-              "text": null,
-              "source_url": "https://2gis.ru/kazan/firm/2956470802992559/tab/reviews",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 12028,
-              "text": null,
-              "source_url": "https://2gis.ru/kazan/firm/2956470802992559/tab/reviews",
-              "sentiment": "positive"
-            }
-          ]
-        },
-        {
-          "aspect": "career",
-          "count": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 11505399,
-              "text": null,
-              "source_url": "https://otzovik.com/review_11505399.html",
-              "sentiment": "positive"
-            }
-          ]
-        },
-        {
-          "aspect": "dormitory",
-          "count": 4,
-          "positive": 0,
-          "negative": 3,
-          "neutral": 1,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 11505399,
-              "text": null,
-              "source_url": "https://otzovik.com/review_11505399.html",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 404,
-              "text": null,
-              "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/?rating=2",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 402,
-              "text": null,
-              "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/",
-              "sentiment": "neutral"
-            },
-            {
-              "review_id": 4392219,
-              "text": null,
-              "source_url": "https://otzovik.com/review_4392219.html",
-              "sentiment": "negative"
-            }
-          ]
-        },
-        {
-          "aspect": "finance",
-          "count": 3,
-          "positive": 2,
-          "negative": 1,
-          "neutral": 0,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 6933169,
-              "text": null,
-              "source_url": "https://otzovik.com/review_6933169.html",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 401,
-              "text": null,
-              "source_url": "https://otzovik.com/review_4927492.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 4392219,
-              "text": null,
-              "source_url": "https://otzovik.com/review_4392219.html",
-              "sentiment": "positive"
-            }
-          ]
-        },
-        {
-          "aspect": "infrastructure",
-          "count": 12,
-          "positive": 7,
-          "negative": 4,
-          "neutral": 1,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 405,
-              "text": null,
-              "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 11505399,
-              "text": null,
-              "source_url": "https://otzovik.com/review_11505399.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 11163896,
-              "text": null,
-              "source_url": "https://otzovik.com/review_11163896.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 406,
-              "text": null,
-              "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 407,
-              "text": null,
-              "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-              "sentiment": "positive"
-            }
-          ]
-        },
-        {
-          "aspect": "student_life",
-          "count": 1,
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 402,
-              "text": null,
-              "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/",
-              "sentiment": "positive"
-            }
-          ]
-        },
-        {
-          "aspect": "teaching",
-          "count": 10,
-          "positive": 7,
-          "negative": 3,
-          "neutral": 0,
-          "uncertain": 0,
-          "evidence": [
-            {
-              "review_id": 11505399,
-              "text": null,
-              "source_url": "https://otzovik.com/review_11505399.html",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 11163896,
-              "text": null,
-              "source_url": "https://otzovik.com/review_11163896.html",
-              "sentiment": "negative"
-            },
-            {
-              "review_id": 407,
-              "text": null,
-              "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 402,
-              "text": null,
-              "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 410,
-              "text": null,
-              "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-              "sentiment": "positive"
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "id": 804,
-          "platform": "2ГИС",
-          "url": "https://2gis.ru/",
-          "terms_checked_at": "2026-12-02T00:00:00Z",
-          "review_count": 3
-        },
-        {
-          "id": 803,
-          "platform": "Отзовик",
-          "url": "https://otzovik.com/",
-          "terms_checked_at": "2026-12-02T00:00:00Z",
-          "review_count": 5
-        },
-        {
-          "id": 801,
-          "platform": "РосОбразование",
-          "url": "https://ros-obrazovanie.ru/",
-          "terms_checked_at": "2026-12-01T00:00:00Z",
-          "review_count": 3
-        },
-        {
-          "id": 802,
-          "platform": "Центр российского образования",
-          "url": "https://rusedu.center/",
-          "terms_checked_at": "2026-12-01T00:00:00Z",
-          "review_count": 9
-        }
-      ],
-      "recent_reviews": [
-        {
-          "id": 405,
-          "university_id": "kazgau",
-          "full_name": "Казанский государственный аграрный университет",
-          "short_name": "Казанский ГАУ",
-          "source": {
-            "id": 802,
-            "platform": "Центр российского образования",
-            "url": "https://rusedu.center/",
-            "terms_checked_at": "2026-12-01T00:00:00Z"
-          },
-          "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-          "source_review_id": "kazgau-fnv64-99a80c5dae341751",
-          "text": null,
-          "published_at": "2021-04-03T00:00:00Z",
-          "collected_at": "2026-12-01T00:00:00Z",
-          "original_score": null,
-          "original_score_max": null,
-          "sentiment": "positive",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "infrastructure",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        },
-        {
-          "id": 11505399,
-          "university_id": "kazgau",
-          "full_name": "Казанский государственный аграрный университет",
-          "short_name": "Казанский ГАУ",
-          "source": {
-            "id": 803,
-            "platform": "Отзовик",
-            "url": "https://otzovik.com/",
-            "terms_checked_at": "2026-12-02T00:00:00Z"
-          },
-          "source_url": "https://otzovik.com/review_11505399.html",
-          "source_review_id": "11505399",
-          "text": null,
-          "published_at": "2021-02-20T00:00:00Z",
-          "collected_at": "2026-12-02T00:00:00Z",
-          "original_score": 5,
-          "original_score_max": 5,
-          "sentiment": "positive",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "career",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "dormitory",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "infrastructure",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "teaching",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        },
-        {
-          "id": 11163896,
-          "university_id": "kazgau",
-          "full_name": "Казанский государственный аграрный университет",
-          "short_name": "Казанский ГАУ",
-          "source": {
-            "id": 803,
-            "platform": "Отзовик",
-            "url": "https://otzovik.com/",
-            "terms_checked_at": "2026-12-02T00:00:00Z"
-          },
-          "source_url": "https://otzovik.com/review_11163896.html",
-          "source_review_id": "11163896",
-          "text": null,
-          "published_at": "2020-12-22T00:00:00Z",
-          "collected_at": "2026-12-02T00:00:00Z",
-          "original_score": 1,
-          "original_score_max": 5,
-          "sentiment": "negative",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "administration",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "infrastructure",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "teaching",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        },
-        {
-          "id": 406,
-          "university_id": "kazgau",
-          "full_name": "Казанский государственный аграрный университет",
-          "short_name": "Казанский ГАУ",
-          "source": {
-            "id": 802,
-            "platform": "Центр российского образования",
-            "url": "https://rusedu.center/",
-            "terms_checked_at": "2026-12-01T00:00:00Z"
-          },
-          "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-          "source_review_id": "kazgau-fnv64-a2bf4443f9e29808",
-          "text": null,
-          "published_at": "2020-04-12T00:00:00Z",
-          "collected_at": "2026-12-01T00:00:00Z",
-          "original_score": null,
-          "original_score_max": null,
-          "sentiment": "negative",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "infrastructure",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        },
-        {
-          "id": 407,
-          "university_id": "kazgau",
-          "full_name": "Казанский государственный аграрный университет",
-          "short_name": "Казанский ГАУ",
-          "source": {
-            "id": 802,
-            "platform": "Центр российского образования",
-            "url": "https://rusedu.center/",
-            "terms_checked_at": "2026-12-01T00:00:00Z"
-          },
-          "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
-          "source_review_id": "kazgau-fnv64-c87d2a2a00a204fb",
-          "text": null,
-          "published_at": "2020-03-25T00:00:00Z",
-          "collected_at": "2026-12-01T00:00:00Z",
-          "original_score": null,
-          "original_score_max": null,
-          "sentiment": "positive",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "infrastructure",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "teaching",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        }
-      ],
-      "methodology": {
-        "version": "public-data-v1",
-        "timezone": "Europe/Moscow",
-        "counts": {
-          "universities": 5,
-          "reviews": 103,
-          "approved": 103,
-          "pending_moderation": 0,
-          "sources": 5
-        },
-        "stats": {
-          "universities": 5,
-          "reviews": 103,
-          "approved": 103,
-          "pending_moderation": 0,
-          "sources": 5
-        },
-        "sources": [
-          {
-            "id": 804,
-            "platform": "2ГИС",
-            "url": "https://2gis.ru/",
-            "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 15
-          },
-          {
-            "id": 803,
-            "platform": "Отзовик",
-            "url": "https://otzovik.com/",
-            "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 32
-          },
-          {
-            "id": 801,
-            "platform": "РосОбразование",
-            "url": "https://ros-obrazovanie.ru/",
-            "terms_checked_at": "2026-12-01T00:00:00Z",
-            "review_count": 14
-          },
-          {
-            "id": 1,
-            "platform": "Табитуриент",
-            "url": "https://tabiturient.ru/",
-            "terms_checked_at": "2026-12-01T00:00:00Z",
-            "review_count": 21
-          },
-          {
-            "id": 802,
-            "platform": "Центр российского образования",
-            "url": "https://rusedu.center/",
-            "terms_checked_at": "2026-12-01T00:00:00Z",
-            "review_count": 21
-          }
-        ],
-        "last_updated": "2026-12-02T00:00:00Z",
-        "requires_corpus": false,
-        "models": [
-          {
-            "model_version": "manual-labels-v1",
-            "predictions": 0,
-            "reviews": 103
-          }
-        ],
-        "min_reviews": 10,
-        "smoothing": 10,
-        "min_topic_reviews": 3,
-        "score_formula": "100 × (P + 10 × p₀) / (P + N + U + 10)",
-        "positive_percent_formula": "100 × P / (P + N + U)",
-        "baseline_scope": "Все проверенные отзывы корпуса до применения фильтров",
-        "parameter_status": "Пилотные параметры; калибровка на реальном корпусе ещё не выполнена.",
-        "engine": "browser_rules",
-        "model_version": "ru-aspect-rules-1-browser",
-        "metrics_available": false,
-        "metrics": null,
-        "server_api_available": false,
-        "deployment": "github_pages",
-        "snapshot": true,
-        "exported_at": "2026-12-02T00:27:09Z",
+        "exported_at": "2026-12-02T00:50:24Z",
         "aspects": [
           {
             "id": "teaching",
@@ -8004,8 +8253,8 @@
         "negative": 7,
         "neutral": 4,
         "positive_percent": 47.61904761904762,
-        "smoothed_score": 47.604134043219545,
-        "rank": 3,
+        "smoothed_score": 46.73609347218694,
+        "rank": 2,
         "small_sample": false,
         "eligible": true,
         "status": "ranked",
@@ -8208,7 +8457,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.47572815533980584,
+        "baseline_positive_fraction": 0.44881889763779526,
         "period_start": "2015-01-22T00:00:00Z",
         "period_end": "2024-07-26T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -8865,17 +9114,17 @@
         "timezone": "Europe/Moscow",
         "counts": {
           "universities": 5,
-          "reviews": 103,
-          "approved": 103,
+          "reviews": 127,
+          "approved": 127,
           "pending_moderation": 0,
-          "sources": 5
+          "sources": 7
         },
         "stats": {
           "universities": 5,
-          "reviews": 103,
-          "approved": 103,
+          "reviews": 127,
+          "approved": 127,
           "pending_moderation": 0,
-          "sources": 5
+          "sources": 7
         },
         "sources": [
           {
@@ -8884,6 +9133,13 @@
             "url": "https://2gis.ru/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
             "review_count": 15
+          },
+          {
+            "id": 805,
+            "platform": "Google Maps",
+            "url": "https://www.google.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 8
           },
           {
             "id": 803,
@@ -8912,6 +9168,13 @@
             "url": "https://rusedu.center/",
             "terms_checked_at": "2026-12-01T00:00:00Z",
             "review_count": 21
+          },
+          {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 16
           }
         ],
         "last_updated": "2026-12-02T00:00:00Z",
@@ -8920,7 +9183,7 @@
           {
             "model_version": "manual-labels-v1",
             "predictions": 0,
-            "reviews": 103
+            "reviews": 127
           }
         ],
         "min_reviews": 10,
@@ -8937,7 +9200,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T00:27:09Z",
+        "exported_at": "2026-12-02T00:50:24Z",
         "aspects": [
           {
             "id": "teaching",
@@ -9008,8 +9271,8 @@
         "negative": 11,
         "neutral": 1,
         "positive_percent": 42.857142857142854,
-        "smoothed_score": 44.37832759160664,
-        "rank": 4,
+        "smoothed_score": 43.51028702057403,
+        "rank": 3,
         "small_sample": false,
         "eligible": true,
         "status": "ranked",
@@ -9218,7 +9481,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.47572815533980584,
+        "baseline_positive_fraction": 0.44881889763779526,
         "period_start": "2019-12-14T00:00:00Z",
         "period_end": "2025-05-13T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -9865,17 +10128,17 @@
         "timezone": "Europe/Moscow",
         "counts": {
           "universities": 5,
-          "reviews": 103,
-          "approved": 103,
+          "reviews": 127,
+          "approved": 127,
           "pending_moderation": 0,
-          "sources": 5
+          "sources": 7
         },
         "stats": {
           "universities": 5,
-          "reviews": 103,
-          "approved": 103,
+          "reviews": 127,
+          "approved": 127,
           "pending_moderation": 0,
-          "sources": 5
+          "sources": 7
         },
         "sources": [
           {
@@ -9884,6 +10147,13 @@
             "url": "https://2gis.ru/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
             "review_count": 15
+          },
+          {
+            "id": 805,
+            "platform": "Google Maps",
+            "url": "https://www.google.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 8
           },
           {
             "id": 803,
@@ -9912,6 +10182,13 @@
             "url": "https://rusedu.center/",
             "terms_checked_at": "2026-12-01T00:00:00Z",
             "review_count": 21
+          },
+          {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 16
           }
         ],
         "last_updated": "2026-12-02T00:00:00Z",
@@ -9920,7 +10197,7 @@
           {
             "model_version": "manual-labels-v1",
             "predictions": 0,
-            "reviews": 103
+            "reviews": 127
           }
         ],
         "min_reviews": 10,
@@ -9937,7 +10214,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T00:27:09Z",
+        "exported_at": "2026-12-02T00:50:24Z",
         "aspects": [
           {
             "id": "teaching",
@@ -10008,8 +10285,8 @@
         "negative": 13,
         "neutral": 1,
         "positive_percent": 39.130434782608695,
-        "smoothed_score": 41.68873197999412,
-        "rank": 5,
+        "smoothed_score": 40.873299928418035,
+        "rank": 4,
         "small_sample": false,
         "eligible": true,
         "status": "ranked",
@@ -10298,7 +10575,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.47572815533980584,
+        "baseline_positive_fraction": 0.44881889763779526,
         "period_start": "2015-11-03T00:00:00Z",
         "period_end": "2026-10-18T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -11043,17 +11320,17 @@
         "timezone": "Europe/Moscow",
         "counts": {
           "universities": 5,
-          "reviews": 103,
-          "approved": 103,
+          "reviews": 127,
+          "approved": 127,
           "pending_moderation": 0,
-          "sources": 5
+          "sources": 7
         },
         "stats": {
           "universities": 5,
-          "reviews": 103,
-          "approved": 103,
+          "reviews": 127,
+          "approved": 127,
           "pending_moderation": 0,
-          "sources": 5
+          "sources": 7
         },
         "sources": [
           {
@@ -11062,6 +11339,13 @@
             "url": "https://2gis.ru/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
             "review_count": 15
+          },
+          {
+            "id": 805,
+            "platform": "Google Maps",
+            "url": "https://www.google.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 8
           },
           {
             "id": 803,
@@ -11090,6 +11374,13 @@
             "url": "https://rusedu.center/",
             "terms_checked_at": "2026-12-01T00:00:00Z",
             "review_count": 21
+          },
+          {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 16
           }
         ],
         "last_updated": "2026-12-02T00:00:00Z",
@@ -11098,7 +11389,7 @@
           {
             "model_version": "manual-labels-v1",
             "predictions": 0,
-            "reviews": 103
+            "reviews": 127
           }
         ],
         "min_reviews": 10,
@@ -11115,7 +11406,1043 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T00:27:09Z",
+        "exported_at": "2026-12-02T00:50:24Z",
+        "aspects": [
+          {
+            "id": "teaching",
+            "label": "Преподавание и учебный процесс"
+          },
+          {
+            "id": "career",
+            "label": "Практика и трудоустройство"
+          },
+          {
+            "id": "dormitory",
+            "label": "Общежитие"
+          },
+          {
+            "id": "infrastructure",
+            "label": "Инфраструктура"
+          },
+          {
+            "id": "administration",
+            "label": "Администрация"
+          },
+          {
+            "id": "student_life",
+            "label": "Студенческая жизнь"
+          },
+          {
+            "id": "finance",
+            "label": "Стоимость и финансы"
+          }
+        ],
+        "sections": [
+          {
+            "title": "Источники",
+            "text": "Для каждой записи указана площадка и ссылка на публикацию. В пилотной выборке доступны метаданные и тематические метки. Исходные тексты можно прочитать на площадке."
+          },
+          {
+            "title": "Тональность и проверка",
+            "text": "В статистику входят записи, принятые по разметке проекта. Метки ставятся по содержанию, отдельно от оценок авторов. Независимая экспертная проверка не проводилась. Словарный анализ нового текста выполняется в браузере и требует проверки по самому отзыву."
+          },
+          {
+            "title": "Рейтинг",
+            "text": "P — положительные, N — отрицательные, U — нейтральные проверенные отзывы. Среднее p₀ считается до фильтров. Вес сглаживания — 10; при менее чем 10 отзывах место и оценка не публикуются."
+          },
+          {
+            "title": "Аспекты",
+            "text": "Проверенная тема учитывается один раз на отзыв. Сильная или слабая сторона требует не менее трёх подтверждений соответствующей тональности. Непроверенные темы исключаются."
+          },
+          {
+            "title": "Ограничения",
+            "text": "Выборка собрана из открытых публикаций и отражает опыт их авторов. Источники и периоды различаются по вузам. Для решения о поступлении проверяйте повторяющиеся темы и актуальные условия конкретной программы."
+          }
+        ]
+      }
+    },
+    "kazgau": {
+      "university": {
+        "id": "kazgau",
+        "full_name": "Казанский государственный аграрный университет",
+        "short_name": "Казанский ГАУ",
+        "city": "Казань",
+        "region": "Республика Татарстан",
+        "official_url": "https://kazgau.ru/",
+        "official_url_live_verified": false,
+        "reviews_total": 36,
+        "eligible_reviews": 36,
+        "pending_reviews": 0,
+        "positive": 14,
+        "negative": 19,
+        "neutral": 3,
+        "positive_percent": 38.888888888888886,
+        "smoothed_score": 40.191715166039025,
+        "rank": 5,
+        "small_sample": false,
+        "eligible": true,
+        "status": "ranked",
+        "reliability": "moderate",
+        "strengths": [
+          {
+            "aspect": "infrastructure",
+            "count": 14,
+            "positive": 8,
+            "negative": 5,
+            "neutral": 1,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 15006,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 405,
+                "text": null,
+                "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 11505399,
+                "text": null,
+                "source_url": "https://otzovik.com/review_11505399.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 11163896,
+                "text": null,
+                "source_url": "https://otzovik.com/review_11163896.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 406,
+                "text": null,
+                "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "teaching",
+            "count": 16,
+            "positive": 8,
+            "negative": 6,
+            "neutral": 2,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 15006,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 15010,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 15015,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "neutral"
+              },
+              {
+                "review_id": 11505399,
+                "text": null,
+                "source_url": "https://otzovik.com/review_11505399.html",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 11163896,
+                "text": null,
+                "source_url": "https://otzovik.com/review_11163896.html",
+                "sentiment": "negative"
+              }
+            ]
+          }
+        ],
+        "weaknesses": [
+          {
+            "aspect": "administration",
+            "count": 13,
+            "positive": 3,
+            "negative": 10,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 15003,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 15013,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 15009,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 15014,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 11163896,
+                "text": null,
+                "source_url": "https://otzovik.com/review_11163896.html",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "dormitory",
+            "count": 7,
+            "positive": 1,
+            "negative": 5,
+            "neutral": 1,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 15006,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 11505399,
+                "text": null,
+                "source_url": "https://otzovik.com/review_11505399.html",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 404,
+                "text": null,
+                "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/?rating=2",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 402,
+                "text": null,
+                "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/",
+                "sentiment": "neutral"
+              },
+              {
+                "review_id": 15011,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              }
+            ]
+          },
+          {
+            "aspect": "finance",
+            "count": 6,
+            "positive": 2,
+            "negative": 4,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 15003,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 15008,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 15010,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 6933169,
+                "text": null,
+                "source_url": "https://otzovik.com/review_6933169.html",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 401,
+                "text": null,
+                "source_url": "https://otzovik.com/review_4927492.html",
+                "sentiment": "positive"
+              }
+            ]
+          }
+        ],
+        "baseline_positive_fraction": 0.44881889763779526,
+        "period_start": "2017-01-23T00:00:00Z",
+        "period_end": "2025-10-11T00:00:00Z",
+        "last_collected_at": "2026-12-02T00:00:00Z",
+        "pending_percent": 0
+      },
+      "dynamics": [
+        {
+          "month": "2017-01",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2017-05",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2018-08",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2018-09",
+          "total": 2,
+          "positive": 0,
+          "negative": 2,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2018-11",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2019-01",
+          "total": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1,
+          "needs_review": 0
+        },
+        {
+          "month": "2019-04",
+          "total": 5,
+          "positive": 4,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2019-10",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2019-11",
+          "total": 2,
+          "positive": 2,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2019-12",
+          "total": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1,
+          "needs_review": 0
+        },
+        {
+          "month": "2020-03",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2020-04",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2020-12",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2021-02",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2021-04",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2022-06",
+          "total": 1,
+          "positive": 0,
+          "negative": 0,
+          "neutral": 1,
+          "needs_review": 0
+        },
+        {
+          "month": "2023-07",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2024-01",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2025-04",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2025-08",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2025-09",
+          "total": 3,
+          "positive": 0,
+          "negative": 3,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2025-10",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        }
+      ],
+      "topics": [
+        {
+          "aspect": "administration",
+          "count": 13,
+          "positive": 3,
+          "negative": 10,
+          "neutral": 0,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 15003,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 15013,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 15009,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 15014,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 11163896,
+              "text": null,
+              "source_url": "https://otzovik.com/review_11163896.html",
+              "sentiment": "negative"
+            }
+          ]
+        },
+        {
+          "aspect": "career",
+          "count": 3,
+          "positive": 2,
+          "negative": 1,
+          "neutral": 0,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 11505399,
+              "text": null,
+              "source_url": "https://otzovik.com/review_11505399.html",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 15007,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 15001,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+              "sentiment": "negative"
+            }
+          ]
+        },
+        {
+          "aspect": "dormitory",
+          "count": 7,
+          "positive": 1,
+          "negative": 5,
+          "neutral": 1,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 15006,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 11505399,
+              "text": null,
+              "source_url": "https://otzovik.com/review_11505399.html",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 404,
+              "text": null,
+              "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/?rating=2",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 402,
+              "text": null,
+              "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/",
+              "sentiment": "neutral"
+            },
+            {
+              "review_id": 15011,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+              "sentiment": "negative"
+            }
+          ]
+        },
+        {
+          "aspect": "finance",
+          "count": 6,
+          "positive": 2,
+          "negative": 4,
+          "neutral": 0,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 15003,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 15008,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 15010,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 6933169,
+              "text": null,
+              "source_url": "https://otzovik.com/review_6933169.html",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 401,
+              "text": null,
+              "source_url": "https://otzovik.com/review_4927492.html",
+              "sentiment": "positive"
+            }
+          ]
+        },
+        {
+          "aspect": "infrastructure",
+          "count": 14,
+          "positive": 8,
+          "negative": 5,
+          "neutral": 1,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 15006,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 405,
+              "text": null,
+              "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 11505399,
+              "text": null,
+              "source_url": "https://otzovik.com/review_11505399.html",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 11163896,
+              "text": null,
+              "source_url": "https://otzovik.com/review_11163896.html",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 406,
+              "text": null,
+              "source_url": "https://rusedu.center/org/kazanskiy-gau-agronomicheskiy-fakultet-000088876/",
+              "sentiment": "negative"
+            }
+          ]
+        },
+        {
+          "aspect": "student_life",
+          "count": 2,
+          "positive": 2,
+          "negative": 0,
+          "neutral": 0,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 15007,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 402,
+              "text": null,
+              "source_url": "https://ros-obrazovanie.ru/uz/2586/reviews/",
+              "sentiment": "positive"
+            }
+          ]
+        },
+        {
+          "aspect": "teaching",
+          "count": 16,
+          "positive": 8,
+          "negative": 6,
+          "neutral": 2,
+          "uncertain": 0,
+          "evidence": [
+            {
+              "review_id": 15006,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 15010,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 15015,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+              "sentiment": "neutral"
+            },
+            {
+              "review_id": 11505399,
+              "text": null,
+              "source_url": "https://otzovik.com/review_11505399.html",
+              "sentiment": "positive"
+            },
+            {
+              "review_id": 11163896,
+              "text": null,
+              "source_url": "https://otzovik.com/review_11163896.html",
+              "sentiment": "negative"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "id": 804,
+          "platform": "2ГИС",
+          "url": "https://2gis.ru/",
+          "terms_checked_at": "2026-12-02T00:00:00Z",
+          "review_count": 3
+        },
+        {
+          "id": 803,
+          "platform": "Отзовик",
+          "url": "https://otzovik.com/",
+          "terms_checked_at": "2026-12-02T00:00:00Z",
+          "review_count": 5
+        },
+        {
+          "id": 801,
+          "platform": "РосОбразование",
+          "url": "https://ros-obrazovanie.ru/",
+          "terms_checked_at": "2026-12-01T00:00:00Z",
+          "review_count": 3
+        },
+        {
+          "id": 802,
+          "platform": "Центр российского образования",
+          "url": "https://rusedu.center/",
+          "terms_checked_at": "2026-12-01T00:00:00Z",
+          "review_count": 9
+        },
+        {
+          "id": 806,
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/",
+          "terms_checked_at": "2026-12-02T00:00:00Z",
+          "review_count": 16
+        }
+      ],
+      "recent_reviews": [
+        {
+          "id": 15002,
+          "university_id": "kazgau",
+          "full_name": "Казанский государственный аграрный университет",
+          "short_name": "Казанский ГАУ",
+          "source": {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
+          },
+          "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+          "source_review_id": "visible-text-sha256:c246398b2c3d9696356857abbe8f5a2e9769bafa9f1cb1433a95e5ed19fdb42e",
+          "text": null,
+          "published_at": "2025-10-11T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 5,
+          "original_score_max": 5,
+          "sentiment": "positive",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        },
+        {
+          "id": 15003,
+          "university_id": "kazgau",
+          "full_name": "Казанский государственный аграрный университет",
+          "short_name": "Казанский ГАУ",
+          "source": {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
+          },
+          "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+          "source_review_id": "visible-text-sha256:a96f4301aeff32e641eebfa2da0538cae6d1b5de29af5bd9f689ea261bee1152",
+          "text": null,
+          "published_at": "2025-09-23T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 1,
+          "original_score_max": 5,
+          "sentiment": "negative",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "administration",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "finance",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        },
+        {
+          "id": 15013,
+          "university_id": "kazgau",
+          "full_name": "Казанский государственный аграрный университет",
+          "short_name": "Казанский ГАУ",
+          "source": {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
+          },
+          "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+          "source_review_id": "visible-text-sha256:5b3a57ed1ba6301a2648f9c1eb0e82150635f4a2c87b4905c7c2b743ba6cb9eb",
+          "text": null,
+          "published_at": "2025-09-17T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 1,
+          "original_score_max": 5,
+          "sentiment": "negative",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "administration",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        },
+        {
+          "id": 15008,
+          "university_id": "kazgau",
+          "full_name": "Казанский государственный аграрный университет",
+          "short_name": "Казанский ГАУ",
+          "source": {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
+          },
+          "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+          "source_review_id": "visible-text-sha256:d3cce9c7e89dbd8dc6e9e3583ea663e61559721f8895e8e68be6854671107dcc",
+          "text": null,
+          "published_at": "2025-09-17T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 1,
+          "original_score_max": 5,
+          "sentiment": "negative",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "finance",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        },
+        {
+          "id": 15009,
+          "university_id": "kazgau",
+          "full_name": "Казанский государственный аграрный университет",
+          "short_name": "Казанский ГАУ",
+          "source": {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
+          },
+          "source_url": "https://yandex.com/maps/org/kazanskiy_gosudarstvenny_agrarny_universitet/1170732233/reviews/",
+          "source_review_id": "visible-text-sha256:ea3fc60d4c16bcca1cf51b5536a46e764d5cf404775bc18d8692b74a3c13359f",
+          "text": null,
+          "published_at": "2025-08-11T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 1,
+          "original_score_max": 5,
+          "sentiment": "negative",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "administration",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        }
+      ],
+      "methodology": {
+        "version": "public-data-v1",
+        "timezone": "Europe/Moscow",
+        "counts": {
+          "universities": 5,
+          "reviews": 127,
+          "approved": 127,
+          "pending_moderation": 0,
+          "sources": 7
+        },
+        "stats": {
+          "universities": 5,
+          "reviews": 127,
+          "approved": 127,
+          "pending_moderation": 0,
+          "sources": 7
+        },
+        "sources": [
+          {
+            "id": 804,
+            "platform": "2ГИС",
+            "url": "https://2gis.ru/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 15
+          },
+          {
+            "id": 805,
+            "platform": "Google Maps",
+            "url": "https://www.google.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 8
+          },
+          {
+            "id": 803,
+            "platform": "Отзовик",
+            "url": "https://otzovik.com/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 32
+          },
+          {
+            "id": 801,
+            "platform": "РосОбразование",
+            "url": "https://ros-obrazovanie.ru/",
+            "terms_checked_at": "2026-12-01T00:00:00Z",
+            "review_count": 14
+          },
+          {
+            "id": 1,
+            "platform": "Табитуриент",
+            "url": "https://tabiturient.ru/",
+            "terms_checked_at": "2026-12-01T00:00:00Z",
+            "review_count": 21
+          },
+          {
+            "id": 802,
+            "platform": "Центр российского образования",
+            "url": "https://rusedu.center/",
+            "terms_checked_at": "2026-12-01T00:00:00Z",
+            "review_count": 21
+          },
+          {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z",
+            "review_count": 16
+          }
+        ],
+        "last_updated": "2026-12-02T00:00:00Z",
+        "requires_corpus": false,
+        "models": [
+          {
+            "model_version": "manual-labels-v1",
+            "predictions": 0,
+            "reviews": 127
+          }
+        ],
+        "min_reviews": 10,
+        "smoothing": 10,
+        "min_topic_reviews": 3,
+        "score_formula": "100 × (P + 10 × p₀) / (P + N + U + 10)",
+        "positive_percent_formula": "100 × P / (P + N + U)",
+        "baseline_scope": "Все проверенные отзывы корпуса до применения фильтров",
+        "parameter_status": "Пилотные параметры; калибровка на реальном корпусе ещё не выполнена.",
+        "engine": "browser_rules",
+        "model_version": "ru-aspect-rules-1-browser",
+        "metrics_available": false,
+        "metrics": null,
+        "server_api_available": false,
+        "deployment": "github_pages",
+        "snapshot": true,
+        "exported_at": "2026-12-02T00:50:24Z",
         "aspects": [
           {
             "id": "teaching",
@@ -11176,17 +12503,17 @@
     "timezone": "Europe/Moscow",
     "counts": {
       "universities": 5,
-      "reviews": 103,
-      "approved": 103,
+      "reviews": 127,
+      "approved": 127,
       "pending_moderation": 0,
-      "sources": 5
+      "sources": 7
     },
     "stats": {
       "universities": 5,
-      "reviews": 103,
-      "approved": 103,
+      "reviews": 127,
+      "approved": 127,
       "pending_moderation": 0,
-      "sources": 5
+      "sources": 7
     },
     "sources": [
       {
@@ -11195,6 +12522,13 @@
         "url": "https://2gis.ru/",
         "terms_checked_at": "2026-12-02T00:00:00Z",
         "review_count": 15
+      },
+      {
+        "id": 805,
+        "platform": "Google Maps",
+        "url": "https://www.google.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z",
+        "review_count": 8
       },
       {
         "id": 803,
@@ -11223,6 +12557,13 @@
         "url": "https://rusedu.center/",
         "terms_checked_at": "2026-12-01T00:00:00Z",
         "review_count": 21
+      },
+      {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z",
+        "review_count": 16
       }
     ],
     "last_updated": "2026-12-02T00:00:00Z",
@@ -11231,7 +12572,7 @@
       {
         "model_version": "manual-labels-v1",
         "predictions": 0,
-        "reviews": 103
+        "reviews": 127
       }
     ],
     "min_reviews": 10,
@@ -11248,7 +12589,7 @@
     "server_api_available": false,
     "deployment": "github_pages",
     "snapshot": true,
-    "exported_at": "2026-12-02T00:27:09Z",
+    "exported_at": "2026-12-02T00:50:24Z",
     "aspects": [
       {
         "id": "teaching",
@@ -11311,7 +12652,7 @@
     "ml_trained": false,
     "model_diagnostic": null,
     "deployment": "github_pages",
-    "exported_at": "2026-12-02T00:27:09Z",
+    "exported_at": "2026-12-02T00:50:24Z",
     "limitation": "Публичные данные обновляются через GitHub. Анализ работает локально; обученная модель не подключена."
   }
 }
