@@ -3933,5 +3933,257 @@
         "context": null
       }
     ]
+  },
+  {
+    "id": 14001,
+    "university_id": "omgau",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUM2MEtlTDVnRRAB!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+    "source_review_id": "ChdDSUhNMG9nS0VJQ0FnSUM2MEtlTDVnRRAB",
+    "text": null,
+    "published_at": "2021-08-28",
+    "collected_at": "2026-12-02",
+    "original_score": 3,
+    "original_score_max": 5,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 14002,
+    "university_id": "omgau",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUNxNnBqa3lnRRAB!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+    "source_review_id": "ChdDSUhNMG9nS0VJQ0FnSUNxNnBqa3lnRRAB",
+    "text": null,
+    "published_at": "2021-06-03",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 14003,
+    "university_id": "omgau",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnSURTbS1lN0pBEAE!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+    "source_review_id": "ChZDSUhNMG9nS0VJQ0FnSURTbS1lN0pBEAE",
+    "text": null,
+    "published_at": "2021-01-10",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 14004,
+    "university_id": "omgau",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSURFeHJiVmdBRRAB!2m1!1s0x43aafde390bc26cf:0x7044557db8a353c4!3m1!1s2",
+    "source_review_id": "ChdDSUhNMG9nS0VJQ0FnSURFeHJiVmdBRRAB",
+    "text": null,
+    "published_at": "2019-06-19",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 14005,
+    "university_id": "omgau",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/place/@55.022616,73.312155,17z/data=!4m10!3m9!1s0x43aafde390bc26cf:0x7044557db8a353c4!5m2!4m1!1i2!8m2!3d55.022616!4d73.312155!9m1!1b1",
+    "source_review_id": "visible-text-sha256:c42a5a6edb57106fdf0948d245006f531c6aeea0ca74df46b4c063b44301ee1e",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 14006,
+    "university_id": "omgau",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/place/@55.022616,73.312155,17z/data=!4m10!3m9!1s0x43aafde390bc26cf:0x7044557db8a353c4!5m2!4m1!1i2!8m2!3d55.022616!4d73.312155!9m1!1b1",
+    "source_review_id": "visible-text-sha256:fc9d6a9628a04097accafb15fde967719afc9e22e9496ffc3902d1bbe5e5ca20",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 14007,
+    "university_id": "omgau",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/place/@55.022616,73.312155,17z/data=!4m10!3m9!1s0x43aafde390bc26cf:0x7044557db8a353c4!5m2!4m1!1i2!8m2!3d55.022616!4d73.312155!9m1!1b1",
+    "source_review_id": "visible-text-sha256:5d16d07b38ecf93d62ed7ce5e3ca7ce04123e43fb002ffee61c8ffe55e6a8c5f",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 14008,
+    "university_id": "omgau",
+    "source": {
+      "id": 805,
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://www.google.com/maps/place/@55.022616,73.312155,17z/data=!4m10!3m9!1s0x43aafde390bc26cf:0x7044557db8a353c4!5m2!4m1!1i2!8m2!3d55.022616!4d73.312155!9m1!1b1",
+    "source_review_id": "visible-text-sha256:57ff4770b86bedabd4b89e6ac169872e51ba92bafa85b066e19eb3b867250ac0",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
   }
 ]
