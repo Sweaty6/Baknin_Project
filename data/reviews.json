@@ -2423,17 +2423,17 @@
     "id": 302,
     "university_id": "dongau",
     "source": {
-      "id": 802,
-      "platform": "Центр российского образования",
-      "url": "https://rusedu.center/",
-      "terms_checked_at": "2026-12-01"
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
     },
-    "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-    "source_review_id": "000093054-2022-07-30T18:02",
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:e2065965f3e702f7cdbbce7a6f622dd27da8101c977c10b6e04edf44eb8f460d",
     "text": null,
     "published_at": "2022-07-30",
-    "collected_at": "2026-12-01",
-    "original_score": null,
+    "collected_at": "2026-12-02",
+    "original_score": 5,
     "sentiment": "positive",
     "approved": true,
     "verified": true,
@@ -2464,7 +2464,8 @@
         "approved": true,
         "context": null
       }
-    ]
+    ],
+    "original_score_max": 5
   },
   {
     "id": 301,
@@ -4714,6 +4715,191 @@
       {
         "aspect": "teaching",
         "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16001,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:51c606c2479bc554fd08f4f2c4e09d5ca9861a2f94e66f6c0095b01977a6dc14",
+    "text": null,
+    "published_at": "2025-08-13",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16002,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:60dbe9658cc79886ea729c915d8ab22fc3c6b3038dd8ca687178a6ab2e196ebe",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 16003,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:58308a5ee8196f48accfab550f9378b016f98b371558d141fb5b6e8f22707ed1",
+    "text": null,
+    "published_at": "2025-09-09",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16004,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:3ce5579d4189d48ae77473ee1de319d0db83876e3f2541b88cc1e67492448a81",
+    "text": null,
+    "published_at": "2024-03-19",
+    "collected_at": "2026-12-02",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 16005,
+    "university_id": "dongau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+    "source_review_id": "visible-text-sha256:c15b45b9cbb3784d3a1afd9053fb81d061604781359ce9f26b0849815b2bbe9d",
+    "text": null,
+    "published_at": "2025-12-09",
+    "collected_at": "2026-12-02",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
         "approved": true,
         "context": null
       }

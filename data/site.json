@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "exported_at": "2026-12-02T00:50:24Z",
+  "exported_at": "2026-12-02T00:54:38Z",
   "base_path": "/Baknin_Project/",
   "rules": {
     "version": "ru-aspect-rules-1",
@@ -114,7 +114,7 @@
         "negative": 6,
         "neutral": 5,
         "positive_percent": 57.69230769230769,
-        "smoothed_score": 54.13385826771653,
+        "smoothed_score": 54.082491582491585,
         "rank": 1,
         "small_sample": false,
         "eligible": true,
@@ -311,7 +311,7 @@
           }
         ],
         "weaknesses": [],
-        "baseline_positive_fraction": 0.44881889763779526,
+        "baseline_positive_fraction": 0.44696969696969696,
         "period_start": "2018-07-24T00:00:00Z",
         "period_end": "2022-04-16T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -325,14 +325,14 @@
         "region": "Ростовская область",
         "official_url": "https://www.dongau.ru/",
         "official_url_live_verified": false,
-        "reviews_total": 21,
-        "eligible_reviews": 21,
+        "reviews_total": 26,
+        "eligible_reviews": 26,
         "pending_reviews": 0,
-        "positive": 10,
-        "negative": 7,
-        "neutral": 4,
-        "positive_percent": 47.61904761904762,
-        "smoothed_score": 46.73609347218694,
+        "positive": 12,
+        "negative": 9,
+        "neutral": 5,
+        "positive_percent": 46.15384615384615,
+        "smoothed_score": 45.74915824915825,
         "rank": 2,
         "small_sample": false,
         "eligible": true,
@@ -341,12 +341,18 @@
         "strengths": [
           {
             "aspect": "career",
-            "count": 6,
-            "positive": 4,
+            "count": 7,
+            "positive": 5,
             "negative": 2,
             "neutral": 0,
             "uncertain": 0,
             "evidence": [
+              {
+                "review_id": 16001,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "positive"
+              },
               {
                 "review_id": 13014,
                 "text": null,
@@ -368,14 +374,8 @@
               {
                 "review_id": 302,
                 "text": null,
-                "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
                 "sentiment": "positive"
-              },
-              {
-                "review_id": 307,
-                "text": null,
-                "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-                "sentiment": "negative"
               }
             ]
           },
@@ -396,7 +396,7 @@
               {
                 "review_id": 302,
                 "text": null,
-                "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
                 "sentiment": "positive"
               },
               {
@@ -415,12 +415,24 @@
           },
           {
             "aspect": "teaching",
-            "count": 14,
-            "positive": 10,
-            "negative": 3,
+            "count": 17,
+            "positive": 12,
+            "negative": 4,
             "neutral": 1,
             "uncertain": 0,
             "evidence": [
+              {
+                "review_id": 16005,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 16001,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "positive"
+              },
               {
                 "review_id": 13014,
                 "text": null,
@@ -428,41 +440,81 @@
                 "sentiment": "negative"
               },
               {
+                "review_id": 16004,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "positive"
+              },
+              {
                 "review_id": 13015,
                 "text": null,
                 "source_url": "https://otzovik.com/review_14891090.html",
                 "sentiment": "positive"
-              },
-              {
-                "review_id": 301,
-                "text": null,
-                "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 302,
-                "text": null,
-                "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 13016,
-                "text": null,
-                "source_url": "https://otzovik.com/review_13624089.html",
-                "sentiment": "negative"
               }
             ]
           }
         ],
         "weaknesses": [
           {
-            "aspect": "dormitory",
+            "aspect": "administration",
             "count": 6,
             "positive": 2,
-            "negative": 3,
+            "negative": 4,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 16005,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 16003,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 16001,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 306,
+                "text": null,
+                "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 13017,
+                "text": null,
+                "source_url": "https://otzovik.com/review_8552112.html",
+                "sentiment": "positive"
+              }
+            ]
+          },
+          {
+            "aspect": "dormitory",
+            "count": 8,
+            "positive": 3,
+            "negative": 4,
             "neutral": 1,
             "uncertain": 0,
             "evidence": [
+              {
+                "review_id": 16005,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 16004,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "positive"
+              },
               {
                 "review_id": 13015,
                 "text": null,
@@ -480,65 +532,13 @@
                 "text": null,
                 "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
                 "sentiment": "neutral"
-              },
-              {
-                "review_id": 13020,
-                "text": null,
-                "source_url": "https://otzovik.com/review_6783296.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 13019,
-                "text": null,
-                "source_url": "https://otzovik.com/review_6296545.html",
-                "sentiment": "positive"
-              }
-            ]
-          },
-          {
-            "aspect": "infrastructure",
-            "count": 13,
-            "positive": 5,
-            "negative": 6,
-            "neutral": 2,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 13014,
-                "text": null,
-                "source_url": "https://otzovik.com/review_16359604.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 13015,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14891090.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 302,
-                "text": null,
-                "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 13016,
-                "text": null,
-                "source_url": "https://otzovik.com/review_13624089.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 303,
-                "text": null,
-                "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-                "sentiment": "positive"
               }
             ]
           }
         ],
-        "baseline_positive_fraction": 0.44881889763779526,
+        "baseline_positive_fraction": 0.44696969696969696,
         "period_start": "2015-01-22T00:00:00Z",
-        "period_end": "2024-07-26T00:00:00Z",
+        "period_end": "2025-12-09T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
         "pending_percent": 0
       },
@@ -557,7 +557,7 @@
         "negative": 11,
         "neutral": 1,
         "positive_percent": 42.857142857142854,
-        "smoothed_score": 43.51028702057403,
+        "smoothed_score": 43.45063538611926,
         "rank": 3,
         "small_sample": false,
         "eligible": true,
@@ -767,7 +767,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.44881889763779526,
+        "baseline_positive_fraction": 0.44696969696969696,
         "period_start": "2019-12-14T00:00:00Z",
         "period_end": "2025-05-13T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -788,7 +788,7 @@
         "negative": 13,
         "neutral": 1,
         "positive_percent": 39.130434782608695,
-        "smoothed_score": 40.873299928418035,
+        "smoothed_score": 40.817263544536274,
         "rank": 4,
         "small_sample": false,
         "eligible": true,
@@ -1078,7 +1078,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.44881889763779526,
+        "baseline_positive_fraction": 0.44696969696969696,
         "period_start": "2015-11-03T00:00:00Z",
         "period_end": "2026-10-18T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -1099,7 +1099,7 @@
         "negative": 19,
         "neutral": 3,
         "positive_percent": 38.888888888888886,
-        "smoothed_score": 40.191715166039025,
+        "smoothed_score": 40.15151515151515,
         "rank": 5,
         "small_sample": false,
         "eligible": true,
@@ -1309,7 +1309,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.44881889763779526,
+        "baseline_positive_fraction": 0.44696969696969696,
         "period_start": "2017-01-23T00:00:00Z",
         "period_end": "2025-10-11T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -1328,7 +1328,7 @@
       "smoothing": 10,
       "total": 5,
       "parameter_status": "Пилотные параметры; калибровка на реальном корпусе ещё не выполнена.",
-      "exported_at": "2026-12-02T00:50:24Z"
+      "exported_at": "2026-12-02T00:54:38Z"
     }
   },
   "reviews": [
@@ -4390,18 +4390,18 @@
       "full_name": "Донской государственный аграрный университет",
       "short_name": "Донской ГАУ",
       "source": {
-        "id": 802,
-        "platform": "Центр российского образования",
-        "url": "https://rusedu.center/",
-        "terms_checked_at": "2026-12-01T00:00:00Z"
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
       },
-      "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-      "source_review_id": "000093054-2022-07-30T18:02",
+      "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+      "source_review_id": "visible-text-sha256:e2065965f3e702f7cdbbce7a6f622dd27da8101c977c10b6e04edf44eb8f460d",
       "text": null,
       "published_at": "2022-07-30T00:00:00Z",
-      "collected_at": "2026-12-01T00:00:00Z",
-      "original_score": null,
-      "original_score_max": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
       "sentiment": "positive",
       "approved": true,
       "verified": true,
@@ -7287,6 +7287,237 @@
       "model_version": "manual-labels-v1",
       "confidence": null,
       "manual_reviewed": true
+    },
+    {
+      "id": 16001,
+      "university_id": "dongau",
+      "full_name": "Донской государственный аграрный университет",
+      "short_name": "Донской ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+      "source_review_id": "visible-text-sha256:51c606c2479bc554fd08f4f2c4e09d5ca9861a2f94e66f6c0095b01977a6dc14",
+      "text": null,
+      "published_at": "2025-08-13T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "career",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 16002,
+      "university_id": "dongau",
+      "full_name": "Донской государственный аграрный университет",
+      "short_name": "Донской ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+      "source_review_id": "visible-text-sha256:60dbe9658cc79886ea729c915d8ab22fc3c6b3038dd8ca687178a6ab2e196ebe",
+      "text": null,
+      "published_at": null,
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "neutral",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 16003,
+      "university_id": "dongau",
+      "full_name": "Донской государственный аграрный университет",
+      "short_name": "Донской ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+      "source_review_id": "visible-text-sha256:58308a5ee8196f48accfab550f9378b016f98b371558d141fb5b6e8f22707ed1",
+      "text": null,
+      "published_at": "2025-09-09T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 16004,
+      "university_id": "dongau",
+      "full_name": "Донской государственный аграрный университет",
+      "short_name": "Донской ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+      "source_review_id": "visible-text-sha256:3ce5579d4189d48ae77473ee1de319d0db83876e3f2541b88cc1e67492448a81",
+      "text": null,
+      "published_at": "2024-03-19T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 5,
+      "original_score_max": 5,
+      "sentiment": "positive",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "dormitory",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "infrastructure",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "positive",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
+    },
+    {
+      "id": 16005,
+      "university_id": "dongau",
+      "full_name": "Донской государственный аграрный университет",
+      "short_name": "Донской ГАУ",
+      "source": {
+        "id": 806,
+        "platform": "Яндекс Карты",
+        "url": "https://yandex.com/maps/",
+        "terms_checked_at": "2026-12-02T00:00:00Z"
+      },
+      "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+      "source_review_id": "visible-text-sha256:c15b45b9cbb3784d3a1afd9053fb81d061604781359ce9f26b0849815b2bbe9d",
+      "text": null,
+      "published_at": "2025-12-09T00:00:00Z",
+      "collected_at": "2026-12-02T00:00:00Z",
+      "original_score": 1,
+      "original_score_max": 5,
+      "sentiment": "negative",
+      "approved": true,
+      "verified": true,
+      "personal_data_removed": true,
+      "display_allowed": false,
+      "aspects": [
+        {
+          "aspect": "administration",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "dormitory",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "finance",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        },
+        {
+          "aspect": "teaching",
+          "sentiment": "negative",
+          "approved": true,
+          "context": null,
+          "confidence": null
+        }
+      ],
+      "needs_review": false,
+      "label_origin": "manual",
+      "model_version": "manual-labels-v1",
+      "confidence": null,
+      "manual_reviewed": true
     }
   ],
   "details": {
@@ -7306,7 +7537,7 @@
         "negative": 6,
         "neutral": 5,
         "positive_percent": 57.69230769230769,
-        "smoothed_score": 54.13385826771653,
+        "smoothed_score": 54.082491582491585,
         "rank": 1,
         "small_sample": false,
         "eligible": true,
@@ -7503,7 +7734,7 @@
           }
         ],
         "weaknesses": [],
-        "baseline_positive_fraction": 0.44881889763779526,
+        "baseline_positive_fraction": 0.44696969696969696,
         "period_start": "2018-07-24T00:00:00Z",
         "period_end": "2022-04-16T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -8096,15 +8327,15 @@
         "timezone": "Europe/Moscow",
         "counts": {
           "universities": 5,
-          "reviews": 127,
-          "approved": 127,
+          "reviews": 132,
+          "approved": 132,
           "pending_moderation": 0,
           "sources": 7
         },
         "stats": {
           "universities": 5,
-          "reviews": 127,
-          "approved": 127,
+          "reviews": 132,
+          "approved": 132,
           "pending_moderation": 0,
           "sources": 7
         },
@@ -8149,14 +8380,14 @@
             "platform": "Центр российского образования",
             "url": "https://rusedu.center/",
             "terms_checked_at": "2026-12-01T00:00:00Z",
-            "review_count": 21
+            "review_count": 20
           },
           {
             "id": 806,
             "platform": "Яндекс Карты",
             "url": "https://yandex.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 16
+            "review_count": 22
           }
         ],
         "last_updated": "2026-12-02T00:00:00Z",
@@ -8165,7 +8396,7 @@
           {
             "model_version": "manual-labels-v1",
             "predictions": 0,
-            "reviews": 127
+            "reviews": 132
           }
         ],
         "min_reviews": 10,
@@ -8182,7 +8413,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T00:50:24Z",
+        "exported_at": "2026-12-02T00:54:38Z",
         "aspects": [
           {
             "id": "teaching",
@@ -8246,14 +8477,14 @@
         "region": "Ростовская область",
         "official_url": "https://www.dongau.ru/",
         "official_url_live_verified": false,
-        "reviews_total": 21,
-        "eligible_reviews": 21,
+        "reviews_total": 26,
+        "eligible_reviews": 26,
         "pending_reviews": 0,
-        "positive": 10,
-        "negative": 7,
-        "neutral": 4,
-        "positive_percent": 47.61904761904762,
-        "smoothed_score": 46.73609347218694,
+        "positive": 12,
+        "negative": 9,
+        "neutral": 5,
+        "positive_percent": 46.15384615384615,
+        "smoothed_score": 45.74915824915825,
         "rank": 2,
         "small_sample": false,
         "eligible": true,
@@ -8262,12 +8493,18 @@
         "strengths": [
           {
             "aspect": "career",
-            "count": 6,
-            "positive": 4,
+            "count": 7,
+            "positive": 5,
             "negative": 2,
             "neutral": 0,
             "uncertain": 0,
             "evidence": [
+              {
+                "review_id": 16001,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "positive"
+              },
               {
                 "review_id": 13014,
                 "text": null,
@@ -8289,14 +8526,8 @@
               {
                 "review_id": 302,
                 "text": null,
-                "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
                 "sentiment": "positive"
-              },
-              {
-                "review_id": 307,
-                "text": null,
-                "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-                "sentiment": "negative"
               }
             ]
           },
@@ -8317,7 +8548,7 @@
               {
                 "review_id": 302,
                 "text": null,
-                "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
                 "sentiment": "positive"
               },
               {
@@ -8336,12 +8567,24 @@
           },
           {
             "aspect": "teaching",
-            "count": 14,
-            "positive": 10,
-            "negative": 3,
+            "count": 17,
+            "positive": 12,
+            "negative": 4,
             "neutral": 1,
             "uncertain": 0,
             "evidence": [
+              {
+                "review_id": 16005,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 16001,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "positive"
+              },
               {
                 "review_id": 13014,
                 "text": null,
@@ -8349,41 +8592,81 @@
                 "sentiment": "negative"
               },
               {
+                "review_id": 16004,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "positive"
+              },
+              {
                 "review_id": 13015,
                 "text": null,
                 "source_url": "https://otzovik.com/review_14891090.html",
                 "sentiment": "positive"
-              },
-              {
-                "review_id": 301,
-                "text": null,
-                "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 302,
-                "text": null,
-                "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 13016,
-                "text": null,
-                "source_url": "https://otzovik.com/review_13624089.html",
-                "sentiment": "negative"
               }
             ]
           }
         ],
         "weaknesses": [
           {
-            "aspect": "dormitory",
+            "aspect": "administration",
             "count": 6,
             "positive": 2,
-            "negative": 3,
+            "negative": 4,
+            "neutral": 0,
+            "uncertain": 0,
+            "evidence": [
+              {
+                "review_id": 16005,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 16003,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 16001,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "positive"
+              },
+              {
+                "review_id": 306,
+                "text": null,
+                "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 13017,
+                "text": null,
+                "source_url": "https://otzovik.com/review_8552112.html",
+                "sentiment": "positive"
+              }
+            ]
+          },
+          {
+            "aspect": "dormitory",
+            "count": 8,
+            "positive": 3,
+            "negative": 4,
             "neutral": 1,
             "uncertain": 0,
             "evidence": [
+              {
+                "review_id": 16005,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "negative"
+              },
+              {
+                "review_id": 16004,
+                "text": null,
+                "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+                "sentiment": "positive"
+              },
               {
                 "review_id": 13015,
                 "text": null,
@@ -8401,65 +8684,13 @@
                 "text": null,
                 "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
                 "sentiment": "neutral"
-              },
-              {
-                "review_id": 13020,
-                "text": null,
-                "source_url": "https://otzovik.com/review_6783296.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 13019,
-                "text": null,
-                "source_url": "https://otzovik.com/review_6296545.html",
-                "sentiment": "positive"
-              }
-            ]
-          },
-          {
-            "aspect": "infrastructure",
-            "count": 13,
-            "positive": 5,
-            "negative": 6,
-            "neutral": 2,
-            "uncertain": 0,
-            "evidence": [
-              {
-                "review_id": 13014,
-                "text": null,
-                "source_url": "https://otzovik.com/review_16359604.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 13015,
-                "text": null,
-                "source_url": "https://otzovik.com/review_14891090.html",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 302,
-                "text": null,
-                "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-                "sentiment": "positive"
-              },
-              {
-                "review_id": 13016,
-                "text": null,
-                "source_url": "https://otzovik.com/review_13624089.html",
-                "sentiment": "negative"
-              },
-              {
-                "review_id": 303,
-                "text": null,
-                "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-                "sentiment": "positive"
               }
             ]
           }
         ],
-        "baseline_positive_fraction": 0.44881889763779526,
+        "baseline_positive_fraction": 0.44696969696969696,
         "period_start": "2015-01-22T00:00:00Z",
-        "period_end": "2024-07-26T00:00:00Z",
+        "period_end": "2025-12-09T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
         "pending_percent": 0
       },
@@ -8585,7 +8816,39 @@
           "needs_review": 0
         },
         {
+          "month": "2024-03",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
           "month": "2024-07",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2025-08",
+          "total": 1,
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2025-09",
+          "total": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "needs_review": 0
+        },
+        {
+          "month": "2025-12",
           "total": 1,
           "positive": 0,
           "negative": 1,
@@ -8596,12 +8859,30 @@
       "topics": [
         {
           "aspect": "administration",
-          "count": 3,
-          "positive": 1,
-          "negative": 2,
+          "count": 6,
+          "positive": 2,
+          "negative": 4,
           "neutral": 0,
           "uncertain": 0,
           "evidence": [
+            {
+              "review_id": 16005,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 16003,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 16001,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+              "sentiment": "positive"
+            },
             {
               "review_id": 306,
               "text": null,
@@ -8613,23 +8894,23 @@
               "text": null,
               "source_url": "https://otzovik.com/review_8552112.html",
               "sentiment": "positive"
-            },
-            {
-              "review_id": 13013,
-              "text": null,
-              "source_url": "https://otzovik.com/review_6421596.html",
-              "sentiment": "negative"
             }
           ]
         },
         {
           "aspect": "career",
-          "count": 6,
-          "positive": 4,
+          "count": 7,
+          "positive": 5,
           "negative": 2,
           "neutral": 0,
           "uncertain": 0,
           "evidence": [
+            {
+              "review_id": 16001,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+              "sentiment": "positive"
+            },
             {
               "review_id": 13014,
               "text": null,
@@ -8651,25 +8932,31 @@
             {
               "review_id": 302,
               "text": null,
-              "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+              "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
               "sentiment": "positive"
-            },
-            {
-              "review_id": 307,
-              "text": null,
-              "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-              "sentiment": "negative"
             }
           ]
         },
         {
           "aspect": "dormitory",
-          "count": 6,
-          "positive": 2,
-          "negative": 3,
+          "count": 8,
+          "positive": 3,
+          "negative": 4,
           "neutral": 1,
           "uncertain": 0,
           "evidence": [
+            {
+              "review_id": 16005,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 16004,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+              "sentiment": "positive"
+            },
             {
               "review_id": 13015,
               "text": null,
@@ -8687,25 +8974,29 @@
               "text": null,
               "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
               "sentiment": "neutral"
-            },
+            }
+          ]
+        },
+        {
+          "aspect": "finance",
+          "count": 1,
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "uncertain": 0,
+          "evidence": [
             {
-              "review_id": 13020,
+              "review_id": 16005,
               "text": null,
-              "source_url": "https://otzovik.com/review_6783296.html",
+              "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
               "sentiment": "negative"
-            },
-            {
-              "review_id": 13019,
-              "text": null,
-              "source_url": "https://otzovik.com/review_6296545.html",
-              "sentiment": "positive"
             }
           ]
         },
         {
           "aspect": "infrastructure",
-          "count": 13,
-          "positive": 5,
+          "count": 14,
+          "positive": 6,
           "negative": 6,
           "neutral": 2,
           "uncertain": 0,
@@ -8717,6 +9008,12 @@
               "sentiment": "negative"
             },
             {
+              "review_id": 16004,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+              "sentiment": "positive"
+            },
+            {
               "review_id": 13015,
               "text": null,
               "source_url": "https://otzovik.com/review_14891090.html",
@@ -8725,7 +9022,7 @@
             {
               "review_id": 302,
               "text": null,
-              "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+              "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
               "sentiment": "positive"
             },
             {
@@ -8733,12 +9030,6 @@
               "text": null,
               "source_url": "https://otzovik.com/review_13624089.html",
               "sentiment": "negative"
-            },
-            {
-              "review_id": 303,
-              "text": null,
-              "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-              "sentiment": "positive"
             }
           ]
         },
@@ -8759,7 +9050,7 @@
             {
               "review_id": 302,
               "text": null,
-              "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
+              "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
               "sentiment": "positive"
             },
             {
@@ -8778,12 +9069,24 @@
         },
         {
           "aspect": "teaching",
-          "count": 14,
-          "positive": 10,
-          "negative": 3,
+          "count": 17,
+          "positive": 12,
+          "negative": 4,
           "neutral": 1,
           "uncertain": 0,
           "evidence": [
+            {
+              "review_id": 16005,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+              "sentiment": "negative"
+            },
+            {
+              "review_id": 16001,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+              "sentiment": "positive"
+            },
             {
               "review_id": 13014,
               "text": null,
@@ -8791,28 +9094,16 @@
               "sentiment": "negative"
             },
             {
+              "review_id": 16004,
+              "text": null,
+              "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+              "sentiment": "positive"
+            },
+            {
               "review_id": 13015,
               "text": null,
               "source_url": "https://otzovik.com/review_14891090.html",
               "sentiment": "positive"
-            },
-            {
-              "review_id": 301,
-              "text": null,
-              "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 302,
-              "text": null,
-              "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-              "sentiment": "positive"
-            },
-            {
-              "review_id": 13016,
-              "text": null,
-              "source_url": "https://otzovik.com/review_13624089.html",
-              "sentiment": "negative"
             }
           ]
         }
@@ -8830,10 +9121,166 @@
           "platform": "Центр российского образования",
           "url": "https://rusedu.center/",
           "terms_checked_at": "2026-12-01T00:00:00Z",
-          "review_count": 12
+          "review_count": 11
+        },
+        {
+          "id": 806,
+          "platform": "Яндекс Карты",
+          "url": "https://yandex.com/maps/",
+          "terms_checked_at": "2026-12-02T00:00:00Z",
+          "review_count": 6
         }
       ],
       "recent_reviews": [
+        {
+          "id": 16005,
+          "university_id": "dongau",
+          "full_name": "Донской государственный аграрный университет",
+          "short_name": "Донской ГАУ",
+          "source": {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
+          },
+          "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+          "source_review_id": "visible-text-sha256:c15b45b9cbb3784d3a1afd9053fb81d061604781359ce9f26b0849815b2bbe9d",
+          "text": null,
+          "published_at": "2025-12-09T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 1,
+          "original_score_max": 5,
+          "sentiment": "negative",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "administration",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "dormitory",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "finance",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "teaching",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        },
+        {
+          "id": 16003,
+          "university_id": "dongau",
+          "full_name": "Донской государственный аграрный университет",
+          "short_name": "Донской ГАУ",
+          "source": {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
+          },
+          "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+          "source_review_id": "visible-text-sha256:58308a5ee8196f48accfab550f9378b016f98b371558d141fb5b6e8f22707ed1",
+          "text": null,
+          "published_at": "2025-09-09T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 1,
+          "original_score_max": 5,
+          "sentiment": "negative",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "administration",
+              "sentiment": "negative",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        },
+        {
+          "id": 16001,
+          "university_id": "dongau",
+          "full_name": "Донской государственный аграрный университет",
+          "short_name": "Донской ГАУ",
+          "source": {
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
+            "terms_checked_at": "2026-12-02T00:00:00Z"
+          },
+          "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+          "source_review_id": "visible-text-sha256:51c606c2479bc554fd08f4f2c4e09d5ca9861a2f94e66f6c0095b01977a6dc14",
+          "text": null,
+          "published_at": "2025-08-13T00:00:00Z",
+          "collected_at": "2026-12-02T00:00:00Z",
+          "original_score": 5,
+          "original_score_max": 5,
+          "sentiment": "positive",
+          "approved": true,
+          "verified": true,
+          "personal_data_removed": true,
+          "display_allowed": false,
+          "aspects": [
+            {
+              "aspect": "administration",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "career",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            },
+            {
+              "aspect": "teaching",
+              "sentiment": "positive",
+              "approved": true,
+              "context": null,
+              "confidence": null
+            }
+          ],
+          "needs_review": false,
+          "label_origin": "manual",
+          "model_version": "manual-labels-v1",
+          "confidence": null,
+          "manual_reviewed": true
+        },
         {
           "id": 13014,
           "university_id": "dongau",
@@ -8887,20 +9334,20 @@
           "manual_reviewed": true
         },
         {
-          "id": 13015,
+          "id": 16004,
           "university_id": "dongau",
           "full_name": "Донской государственный аграрный университет",
           "short_name": "Донской ГАУ",
           "source": {
-            "id": 803,
-            "platform": "Отзовик",
-            "url": "https://otzovik.com/",
+            "id": 806,
+            "platform": "Яндекс Карты",
+            "url": "https://yandex.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z"
           },
-          "source_url": "https://otzovik.com/review_14891090.html",
-          "source_review_id": "14891090",
+          "source_url": "https://yandex.com/maps/org/donskoy_gosudarstvenny_agrarny_universitet/1071076336/reviews/",
+          "source_review_id": "visible-text-sha256:3ce5579d4189d48ae77473ee1de319d0db83876e3f2541b88cc1e67492448a81",
           "text": null,
-          "published_at": "2023-06-27T00:00:00Z",
+          "published_at": "2024-03-19T00:00:00Z",
           "collected_at": "2026-12-02T00:00:00Z",
           "original_score": 5,
           "original_score_max": 5,
@@ -8911,13 +9358,6 @@
           "display_allowed": false,
           "aspects": [
             {
-              "aspect": "career",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
               "aspect": "dormitory",
               "sentiment": "positive",
               "approved": true,
@@ -8932,171 +9372,8 @@
               "confidence": null
             },
             {
-              "aspect": "student_life",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
               "aspect": "teaching",
               "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        },
-        {
-          "id": 301,
-          "university_id": "dongau",
-          "full_name": "Донской государственный аграрный университет",
-          "short_name": "Донской ГАУ",
-          "source": {
-            "id": 802,
-            "platform": "Центр российского образования",
-            "url": "https://rusedu.center/",
-            "terms_checked_at": "2026-12-01T00:00:00Z"
-          },
-          "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-          "source_review_id": "000093054-2023-01-18T17:31",
-          "text": null,
-          "published_at": "2023-01-18T00:00:00Z",
-          "collected_at": "2026-12-01T00:00:00Z",
-          "original_score": null,
-          "original_score_max": null,
-          "sentiment": "positive",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "career",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "teaching",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        },
-        {
-          "id": 302,
-          "university_id": "dongau",
-          "full_name": "Донской государственный аграрный университет",
-          "short_name": "Донской ГАУ",
-          "source": {
-            "id": 802,
-            "platform": "Центр российского образования",
-            "url": "https://rusedu.center/",
-            "terms_checked_at": "2026-12-01T00:00:00Z"
-          },
-          "source_url": "https://rusedu.center/org/donskoy-gosudarstvennyy-agrarnyy-universitet-000093054/",
-          "source_review_id": "000093054-2022-07-30T18:02",
-          "text": null,
-          "published_at": "2022-07-30T00:00:00Z",
-          "collected_at": "2026-12-01T00:00:00Z",
-          "original_score": null,
-          "original_score_max": null,
-          "sentiment": "positive",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "career",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "infrastructure",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "student_life",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "teaching",
-              "sentiment": "positive",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            }
-          ],
-          "needs_review": false,
-          "label_origin": "manual",
-          "model_version": "manual-labels-v1",
-          "confidence": null,
-          "manual_reviewed": true
-        },
-        {
-          "id": 13016,
-          "university_id": "dongau",
-          "full_name": "Донской государственный аграрный университет",
-          "short_name": "Донской ГАУ",
-          "source": {
-            "id": 803,
-            "platform": "Отзовик",
-            "url": "https://otzovik.com/",
-            "terms_checked_at": "2026-12-02T00:00:00Z"
-          },
-          "source_url": "https://otzovik.com/review_13624089.html",
-          "source_review_id": "13624089",
-          "text": null,
-          "published_at": "2022-07-27T00:00:00Z",
-          "collected_at": "2026-12-02T00:00:00Z",
-          "original_score": 1,
-          "original_score_max": 5,
-          "sentiment": "negative",
-          "approved": true,
-          "verified": true,
-          "personal_data_removed": true,
-          "display_allowed": false,
-          "aspects": [
-            {
-              "aspect": "dormitory",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "infrastructure",
-              "sentiment": "negative",
-              "approved": true,
-              "context": null,
-              "confidence": null
-            },
-            {
-              "aspect": "teaching",
-              "sentiment": "negative",
               "approved": true,
               "context": null,
               "confidence": null
@@ -9114,15 +9391,15 @@
         "timezone": "Europe/Moscow",
         "counts": {
           "universities": 5,
-          "reviews": 127,
-          "approved": 127,
+          "reviews": 132,
+          "approved": 132,
           "pending_moderation": 0,
           "sources": 7
         },
         "stats": {
           "universities": 5,
-          "reviews": 127,
-          "approved": 127,
+          "reviews": 132,
+          "approved": 132,
           "pending_moderation": 0,
           "sources": 7
         },
@@ -9167,14 +9444,14 @@
             "platform": "Центр российского образования",
             "url": "https://rusedu.center/",
             "terms_checked_at": "2026-12-01T00:00:00Z",
-            "review_count": 21
+            "review_count": 20
           },
           {
             "id": 806,
             "platform": "Яндекс Карты",
             "url": "https://yandex.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 16
+            "review_count": 22
           }
         ],
         "last_updated": "2026-12-02T00:00:00Z",
@@ -9183,7 +9460,7 @@
           {
             "model_version": "manual-labels-v1",
             "predictions": 0,
-            "reviews": 127
+            "reviews": 132
           }
         ],
         "min_reviews": 10,
@@ -9200,7 +9477,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T00:50:24Z",
+        "exported_at": "2026-12-02T00:54:38Z",
         "aspects": [
           {
             "id": "teaching",
@@ -9271,7 +9548,7 @@
         "negative": 11,
         "neutral": 1,
         "positive_percent": 42.857142857142854,
-        "smoothed_score": 43.51028702057403,
+        "smoothed_score": 43.45063538611926,
         "rank": 3,
         "small_sample": false,
         "eligible": true,
@@ -9481,7 +9758,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.44881889763779526,
+        "baseline_positive_fraction": 0.44696969696969696,
         "period_start": "2019-12-14T00:00:00Z",
         "period_end": "2025-05-13T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -10128,15 +10405,15 @@
         "timezone": "Europe/Moscow",
         "counts": {
           "universities": 5,
-          "reviews": 127,
-          "approved": 127,
+          "reviews": 132,
+          "approved": 132,
           "pending_moderation": 0,
           "sources": 7
         },
         "stats": {
           "universities": 5,
-          "reviews": 127,
-          "approved": 127,
+          "reviews": 132,
+          "approved": 132,
           "pending_moderation": 0,
           "sources": 7
         },
@@ -10181,14 +10458,14 @@
             "platform": "Центр российского образования",
             "url": "https://rusedu.center/",
             "terms_checked_at": "2026-12-01T00:00:00Z",
-            "review_count": 21
+            "review_count": 20
           },
           {
             "id": 806,
             "platform": "Яндекс Карты",
             "url": "https://yandex.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 16
+            "review_count": 22
           }
         ],
         "last_updated": "2026-12-02T00:00:00Z",
@@ -10197,7 +10474,7 @@
           {
             "model_version": "manual-labels-v1",
             "predictions": 0,
-            "reviews": 127
+            "reviews": 132
           }
         ],
         "min_reviews": 10,
@@ -10214,7 +10491,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T00:50:24Z",
+        "exported_at": "2026-12-02T00:54:38Z",
         "aspects": [
           {
             "id": "teaching",
@@ -10285,7 +10562,7 @@
         "negative": 13,
         "neutral": 1,
         "positive_percent": 39.130434782608695,
-        "smoothed_score": 40.873299928418035,
+        "smoothed_score": 40.817263544536274,
         "rank": 4,
         "small_sample": false,
         "eligible": true,
@@ -10575,7 +10852,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.44881889763779526,
+        "baseline_positive_fraction": 0.44696969696969696,
         "period_start": "2015-11-03T00:00:00Z",
         "period_end": "2026-10-18T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -11320,15 +11597,15 @@
         "timezone": "Europe/Moscow",
         "counts": {
           "universities": 5,
-          "reviews": 127,
-          "approved": 127,
+          "reviews": 132,
+          "approved": 132,
           "pending_moderation": 0,
           "sources": 7
         },
         "stats": {
           "universities": 5,
-          "reviews": 127,
-          "approved": 127,
+          "reviews": 132,
+          "approved": 132,
           "pending_moderation": 0,
           "sources": 7
         },
@@ -11373,14 +11650,14 @@
             "platform": "Центр российского образования",
             "url": "https://rusedu.center/",
             "terms_checked_at": "2026-12-01T00:00:00Z",
-            "review_count": 21
+            "review_count": 20
           },
           {
             "id": 806,
             "platform": "Яндекс Карты",
             "url": "https://yandex.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 16
+            "review_count": 22
           }
         ],
         "last_updated": "2026-12-02T00:00:00Z",
@@ -11389,7 +11666,7 @@
           {
             "model_version": "manual-labels-v1",
             "predictions": 0,
-            "reviews": 127
+            "reviews": 132
           }
         ],
         "min_reviews": 10,
@@ -11406,7 +11683,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T00:50:24Z",
+        "exported_at": "2026-12-02T00:54:38Z",
         "aspects": [
           {
             "id": "teaching",
@@ -11477,7 +11754,7 @@
         "negative": 19,
         "neutral": 3,
         "positive_percent": 38.888888888888886,
-        "smoothed_score": 40.191715166039025,
+        "smoothed_score": 40.15151515151515,
         "rank": 5,
         "small_sample": false,
         "eligible": true,
@@ -11687,7 +11964,7 @@
             ]
           }
         ],
-        "baseline_positive_fraction": 0.44881889763779526,
+        "baseline_positive_fraction": 0.44696969696969696,
         "period_start": "2017-01-23T00:00:00Z",
         "period_end": "2025-10-11T00:00:00Z",
         "last_collected_at": "2026-12-02T00:00:00Z",
@@ -12356,15 +12633,15 @@
         "timezone": "Europe/Moscow",
         "counts": {
           "universities": 5,
-          "reviews": 127,
-          "approved": 127,
+          "reviews": 132,
+          "approved": 132,
           "pending_moderation": 0,
           "sources": 7
         },
         "stats": {
           "universities": 5,
-          "reviews": 127,
-          "approved": 127,
+          "reviews": 132,
+          "approved": 132,
           "pending_moderation": 0,
           "sources": 7
         },
@@ -12409,14 +12686,14 @@
             "platform": "Центр российского образования",
             "url": "https://rusedu.center/",
             "terms_checked_at": "2026-12-01T00:00:00Z",
-            "review_count": 21
+            "review_count": 20
           },
           {
             "id": 806,
             "platform": "Яндекс Карты",
             "url": "https://yandex.com/maps/",
             "terms_checked_at": "2026-12-02T00:00:00Z",
-            "review_count": 16
+            "review_count": 22
           }
         ],
         "last_updated": "2026-12-02T00:00:00Z",
@@ -12425,7 +12702,7 @@
           {
             "model_version": "manual-labels-v1",
             "predictions": 0,
-            "reviews": 127
+            "reviews": 132
           }
         ],
         "min_reviews": 10,
@@ -12442,7 +12719,7 @@
         "server_api_available": false,
         "deployment": "github_pages",
         "snapshot": true,
-        "exported_at": "2026-12-02T00:50:24Z",
+        "exported_at": "2026-12-02T00:54:38Z",
         "aspects": [
           {
             "id": "teaching",
@@ -12503,15 +12780,15 @@
     "timezone": "Europe/Moscow",
     "counts": {
       "universities": 5,
-      "reviews": 127,
-      "approved": 127,
+      "reviews": 132,
+      "approved": 132,
       "pending_moderation": 0,
       "sources": 7
     },
     "stats": {
       "universities": 5,
-      "reviews": 127,
-      "approved": 127,
+      "reviews": 132,
+      "approved": 132,
       "pending_moderation": 0,
       "sources": 7
     },
@@ -12556,14 +12833,14 @@
         "platform": "Центр российского образования",
         "url": "https://rusedu.center/",
         "terms_checked_at": "2026-12-01T00:00:00Z",
-        "review_count": 21
+        "review_count": 20
       },
       {
         "id": 806,
         "platform": "Яндекс Карты",
         "url": "https://yandex.com/maps/",
         "terms_checked_at": "2026-12-02T00:00:00Z",
-        "review_count": 16
+        "review_count": 22
       }
     ],
     "last_updated": "2026-12-02T00:00:00Z",
@@ -12572,7 +12849,7 @@
       {
         "model_version": "manual-labels-v1",
         "predictions": 0,
-        "reviews": 127
+        "reviews": 132
       }
     ],
     "min_reviews": 10,
@@ -12589,7 +12866,7 @@
     "server_api_available": false,
     "deployment": "github_pages",
     "snapshot": true,
-    "exported_at": "2026-12-02T00:50:24Z",
+    "exported_at": "2026-12-02T00:54:38Z",
     "aspects": [
       {
         "id": "teaching",
@@ -12652,7 +12929,7 @@
     "ml_trained": false,
     "model_diagnostic": null,
     "deployment": "github_pages",
-    "exported_at": "2026-12-02T00:50:24Z",
+    "exported_at": "2026-12-02T00:54:38Z",
     "limitation": "Публичные данные обновляются через GitHub. Анализ работает локально; обученная модель не подключена."
   }
 }
