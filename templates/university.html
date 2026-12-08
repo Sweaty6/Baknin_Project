@@ -1,5 +1,5 @@
 {% extends 'base.html' %}
-{% block title %}Университет — АГРО / ОТЗЫВЫ{% endblock %}
+{% block title %}Университет — {{ site_name }}{% endblock %}
 {% block page %}university{% endblock %}
 {% block body_attributes %}data-university-id="{{ university_id | default(id | default('')) }}"{% endblock %}
 {% block content %}
