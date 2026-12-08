@@ -3,7 +3,6 @@
 (() => {
   const $ = (selector, root = document) => root.querySelector(selector);
   const siteBase = $('meta[name="baknin-base"]')?.content || '/';
-  const siteName = $('meta[name="application-name"]')?.content || 'AGRO / REVIEWS';
   const siteUrl = href => href.startsWith('/') && !href.startsWith('//') ? siteBase + href.slice(1) : href;
   const sentimentLabels = {positive: 'Положительная', negative: 'Отрицательная', neutral: 'Нейтральная', mixed: 'Смешанная'};
   const reliabilityLabels = {insufficient: 'Недостаточно данных', limited: 'Ограниченная выборка', moderate: 'Умеренная выборка', high: 'Большая выборка'};
@@ -497,7 +496,7 @@
       try {
         const data = await api(`/api/universities/${encodeURIComponent(id)}`);
         const university = data.university || data;
-        document.title = `${name(university)} — ${siteName}`;
+        document.title = `${name(university)} — АГРО / ОТЗЫВЫ`;
         container.replaceChildren();
         const heading = node('div', 'detail-heading');
         const copy = node('div');
