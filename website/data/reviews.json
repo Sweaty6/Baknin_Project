@@ -6575,5 +6575,3405 @@
         "context": null
       }
     ]
+  },
+  {
+    "id": 80318094982,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:7ea06e99e1890e23a560a672ae0bf6cfabbabed7365470dcd74aa7e3285a318e",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-08",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318094983,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:430cdaa7e7aceb5136c2191eb9dd034a22d1131c98847ba438235a67ea161499",
+    "text": null,
+    "published_at": "2025-08-30",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318094984,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:07d23b2b8a85cd8f00982a3ddb731ee66b1c3614622799b5c6998cf5448b73c3",
+    "text": null,
+    "published_at": "2025-07-30",
+    "collected_at": "2026-12-08",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318094985,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:b3ec0f3e2922f30395e102f5695d518c5ecb0344649a6bab483a5df085f7b38a",
+    "text": null,
+    "published_at": "2025-02-28",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318094986,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:542854c93b5b48d1d0ac9594702cc53322cae036d64e06d4239fe3fe93e5d291",
+    "text": null,
+    "published_at": "2024-09-14",
+    "collected_at": "2026-12-08",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318094987,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:4c2dfe239f8d0c3d09182cceb094d1ce0e3476bef09b366867518d36d1d0f254",
+    "text": null,
+    "published_at": "2024-09-07",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318094988,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:5b2241fea08d6251ba6d829ada3a1be2b74248d8972eb750fdc6e4b6e18f8fcd",
+    "text": null,
+    "published_at": "2022-07-07",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318094989,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:3c67ef2c7aba21400ea719426a87bf24798e321a7362c02badd6b1097dfff7fe",
+    "text": null,
+    "published_at": "2022-07-01",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318094990,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:53ad6d7c7a00fde0bb114ed4f786e1935285c43d90c1869814f55e543e04a16f",
+    "text": null,
+    "published_at": "2022-02-16",
+    "collected_at": "2026-12-08",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318094991,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:24ffa3814c6c6f5df903acf1339e16a14ed55537d8a83a6f5981a24ca8d4b50f",
+    "text": null,
+    "published_at": "2022-01-12",
+    "collected_at": "2026-12-08",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318094992,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:ebb4ddc41bd979530bbdd7fd469cea0bba0e92c683e1a6e39f4fa0c026e958ab",
+    "text": null,
+    "published_at": "2021-12-18",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318094993,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:96fde8bfb20002cbb87eecab2cd53c82a3d93c624a839f78a1ccfe36d030c22c",
+    "text": null,
+    "published_at": "2021-10-11",
+    "collected_at": "2026-12-08",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318094994,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:6086cb1f63aa8b70ed1f58bd5512f1a7de01fc0f414166ed635c521bb9b524c3",
+    "text": null,
+    "published_at": "2021-08-30",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318094995,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:c5db9d5c359ae411a3ef2b2314b7fa281128a0f33819ecc762731081289d4357",
+    "text": null,
+    "published_at": "2021-08-22",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318094996,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:8caef55a8285d83a83ee45a2f71bdd1b4d8051921bd8f24bfcc35fb4b1750c64",
+    "text": null,
+    "published_at": "2021-07-22",
+    "collected_at": "2026-12-08",
+    "original_score": 2,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318094997,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:df722397f1ba30503311fb46701633ac55f5e89e245818d72f9f3c99212a6ff8",
+    "text": null,
+    "published_at": "2021-06-21",
+    "collected_at": "2026-12-08",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318094998,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:b9fb6c45fa51223059a16e68febadd413f78f0f7003a3dca793b925852f7cf57",
+    "text": null,
+    "published_at": "2021-05-21",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318094999,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:291846e18c5a2591ca584a7e72b15ba78372107f81e6f3ee3d91e1961650759c",
+    "text": null,
+    "published_at": "2021-04-09",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095000,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:e863ffa605abcd140eabb58595b4da729c8be838527de5ccf7ee9344e2869501",
+    "text": null,
+    "published_at": "2021-02-07",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095001,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:06a0df7b331a36b8960b71ffa15c6f29745f1ac70a2dd9a2132b69316a6863c0",
+    "text": null,
+    "published_at": "2021-01-26",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095002,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:5695e97f7f4e5a62f9bd138be9804931d96a26f547d30515ede2af372ae02bc3",
+    "text": null,
+    "published_at": "2020-08-06",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095003,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:624aae60bf6929af33c69fef27d70835eca45cef81be539f90ae01bda7b3b6e7",
+    "text": null,
+    "published_at": "2020-07-14",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095004,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:f3dff4abe347024bfd50bbcfc48ce3005f19ee8efa766f5934f9410425a6f498",
+    "text": null,
+    "published_at": "2020-06-14",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095005,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:d6bac242b17193f7940a4c1e1c35ccbed2ab9f9091be9a4b742538ff8c9723cf",
+    "text": null,
+    "published_at": "2020-03-29",
+    "collected_at": "2026-12-08",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095006,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:da777c0510ce06dcc04b19de4a13599427bf62999732e2a7c770744b8dde1476",
+    "text": null,
+    "published_at": "2020-03-11",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095007,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:9b1bc28fd1811bb4ada7a9eab7f905a2e5cde40e3f843871132a4275efd2bca5",
+    "text": null,
+    "published_at": "2020-03-08",
+    "collected_at": "2026-12-08",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095008,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:bfc693f41e0b22f32ac37156cba40655d9523c846d6abc61c43243cc4ecb792b",
+    "text": null,
+    "published_at": "2020-03-01",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095009,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:960ff9f494cf5ac8e5a4ac106768532d034117f183632666e81215835b62d5f9",
+    "text": null,
+    "published_at": "2020-02-16",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095010,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:063bc6d0364f3fa852f36f7b11ae0ed964498b588fa1477aec5ffc0d4466b026",
+    "text": null,
+    "published_at": "2020-02-04",
+    "collected_at": "2026-12-08",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095011,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:99858e481955565a98e8d193de11561eee559e26e492da1a5b787d9dd569d94d",
+    "text": null,
+    "published_at": "2020-02-04",
+    "collected_at": "2026-12-08",
+    "original_score": 3,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095012,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:d5f9a2bdfb4d2ba9bc70d3c031e369a0ea52aa98a276a9c25c87d4b6cbbd753c",
+    "text": null,
+    "published_at": "2020-01-19",
+    "collected_at": "2026-12-08",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095013,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:14d5db57d60e2fe724a598a850923b846721567a8689e7c011da6b07bc65c16f",
+    "text": null,
+    "published_at": "2019-12-25",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095014,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:1538bbeabab6dcb856ea7f135b571954bbc46b94e9119baecc4275e12c57f1ac",
+    "text": null,
+    "published_at": "2019-12-24",
+    "collected_at": "2026-12-08",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095015,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:614f854f140233513490fba51fe89b505fe5bbe2c923b9a1efac2d59dad4dc36",
+    "text": null,
+    "published_at": "2019-12-22",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": false,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095016,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:c92218102eab3079c6c78c423c100a6c202066fc2f3a29c2b5c80f3647f84e3b",
+    "text": null,
+    "published_at": "2019-12-06",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095017,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:8b17c3b043b5949cf407780a50578bfcd3b59582bd1ada201a69cd60a3bf5c3e",
+    "text": null,
+    "published_at": "2019-11-05",
+    "collected_at": "2026-12-08",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "neutral",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095018,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:8e7871a296a31731e7478d61e86117fbcf8ad1914302d4a2dfb4b499c577e4a1",
+    "text": null,
+    "published_at": "2019-10-30",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095019,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:a2960c7fce9e738d69a167a61f0ebf4e3db729aa064ea77fa2e90d0cacced001",
+    "text": null,
+    "published_at": "2019-07-17",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095020,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:2e710cf129d9229cf998163ff91a0ec9b983ef1f251d2a86f965b96eb077d52e",
+    "text": null,
+    "published_at": "2019-07-12",
+    "collected_at": "2026-12-08",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095021,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:ee2b5876ae2b16c63418354114cc6e19fe228557212afd441d50cb41101a3ad4",
+    "text": null,
+    "published_at": "2019-06-06",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095022,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:53f17080d129334cc6064140c998084f7ef7486f42a0eb9bff7424b941efad0c",
+    "text": null,
+    "published_at": "2019-06-01",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095023,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:29a49cfddaeba3cf7fca26587bb42fab024b4a14f71921c64bd3e6c385497fcc",
+    "text": null,
+    "published_at": "2019-05-17",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095024,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:5317d3fc081e102f9d5abc664efebe30a06a5a45d98ffc3f96568d282d0300b6",
+    "text": null,
+    "published_at": "2019-05-12",
+    "collected_at": "2026-12-08",
+    "original_score": 3,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095025,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:ee50cfaaa537ce961d700fbe77ee0daf586081224abf13e9e6aeddce97070ddf",
+    "text": null,
+    "published_at": "2019-04-27",
+    "collected_at": "2026-12-08",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095026,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:1a9f06f30c71af751c366ab81438648a9ed6e8379756894a952ac834c489779f",
+    "text": null,
+    "published_at": "2019-04-15",
+    "collected_at": "2026-12-08",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095027,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:1275664e1214e648fb0922c7dd7a5a12308ce22bfac0578289f1efaaafdfa340",
+    "text": null,
+    "published_at": "2019-04-10",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095028,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:90d11f1144dde951eaceec9bedd1a24f283d0500ce5db1de0dd9e64f36866815",
+    "text": null,
+    "published_at": "2019-03-15",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095029,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:469614c30c6419f7214adbc07cae690a68190c616bc092807c9ce218dacffd82",
+    "text": null,
+    "published_at": "2019-03-10",
+    "collected_at": "2026-12-08",
+    "original_score": 2,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095030,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:f9bbe8a8a37dddfcef5f45f63a4ddad97243b501dc96ab28bea0ad67668aebbd",
+    "text": null,
+    "published_at": "2019-03-02",
+    "collected_at": "2026-12-08",
+    "original_score": 3,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095031,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:218ee58bc54505a491d705a6e5bad885bd8391ddbf23bd4465b4e4dd4be113ce",
+    "text": null,
+    "published_at": "2019-02-23",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095032,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:acc08c763f04b5e751f948fd1e068e992915231298f4e4d755bfc0cf442a1391",
+    "text": null,
+    "published_at": "2019-01-23",
+    "collected_at": "2026-12-08",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095033,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:c3d2abd2115fdfac70a77720935631d8470baa921bcd0a8dba42382fcbb24c67",
+    "text": null,
+    "published_at": "2019-01-02",
+    "collected_at": "2026-12-08",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095034,
+    "university_id": "orengau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1072917759/reviews/",
+    "source_review_id": "orengau-ymaps-sha256:6ee59f03fff2e02d9dc36d2f81ceaee3281d201d4cbffabccd003ff38a2196a2",
+    "text": null,
+    "published_at": "2018-11-27",
+    "collected_at": "2026-12-08",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095035,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:59863ace6d7946ae7f31b40ef2aa35539a48127885c2d1721226cb28446a1834",
+    "text": null,
+    "published_at": null,
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "neutral",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095036,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:52e48093bc108ca9c3a3a6ba217a0ff06960e5e7a929ed98e18081629b56609f",
+    "text": null,
+    "published_at": "2025-10-21",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095037,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:680566c5ca353697f25cc3d145a9b5c0db9af92c12b57e1da6e88c8bf4b365e3",
+    "text": null,
+    "published_at": "2025-05-20",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095038,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:6e937cb532c18df829a9a83fa3c9605480b851c60fcc08642c0e0268b7d478b0",
+    "text": null,
+    "published_at": "2025-04-16",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095039,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:a79df43e9e983ece06944789cd8baeaabe63ec3a5f28feb53beb2ae6ce31280d",
+    "text": null,
+    "published_at": "2024-10-15",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095040,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:33657e1c32f27c77eee480bb99360222ce9768760231f24c8d2a922ec35e1f89",
+    "text": null,
+    "published_at": "2024-10-14",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095041,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:5ab2f906ad4fd3bd2fde250ea3b7857276d259cce3971647aeedb1bc0c65ba3d",
+    "text": null,
+    "published_at": "2024-02-26",
+    "collected_at": "2026-12-08",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095042,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:bd7549aa836d1572c0df2ed48b7ce6f9b2ff0805cf10756028a73fbd0398124d",
+    "text": null,
+    "published_at": "2024-02-05",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095043,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:40cdbced99704fa1a9dbf09ff7270459a7378ad7f8234b13f90541096e08cae8",
+    "text": null,
+    "published_at": "2023-09-13",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095044,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:7eeff44ea99c0e4492c24414f958f48c579658244d832803519a69a9d8231371",
+    "text": null,
+    "published_at": "2023-06-29",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095045,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:a22f6555ec062eb0bacd9c87b239147f79add9717456fe06b9d17fb084a11a82",
+    "text": null,
+    "published_at": "2023-06-29",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095046,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:ebbf473c4eda408d9787901e37429a477236dcd0d71b6ba0ba7110c10b71b757",
+    "text": null,
+    "published_at": "2023-06-29",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095047,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:cacb5e3a18c243c3d3b56d5b76514cf39e017072827f706edab0ed582bd98055",
+    "text": null,
+    "published_at": "2023-06-29",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095048,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:23c1bc149736edf81f156f183290965971da8b88b4a300441946a7453be6af46",
+    "text": null,
+    "published_at": "2023-06-29",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095049,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:899df409daa5341ce329f723ec6292781d9973dfd79539cecd387feee0e6bca8",
+    "text": null,
+    "published_at": "2023-06-29",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095050,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:4254101617325ef7adf62b0aef8c39896747b3b314578ba7926efa05e74711ca",
+    "text": null,
+    "published_at": "2023-03-25",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095051,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:e235e9bcea77f8f90e49e029017ad248a89e306ebcb2ea9d882cadee1a2c4415",
+    "text": null,
+    "published_at": "2022-07-29",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095052,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:81e66f578e57955fb752b7bb7ec5fe701a6b52624c5380688bcb6fb65efc681d",
+    "text": null,
+    "published_at": "2021-10-06",
+    "collected_at": "2026-12-08",
+    "original_score": 1,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095053,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:1726bc503bb3143331b984886d386244b2b4088f38c24b8d877fe6402ad4c210",
+    "text": null,
+    "published_at": "2019-10-16",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095054,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:220d7446e0bc2058279bc266d87477107575907966a7a39bf6ccb8818f13a783",
+    "text": null,
+    "published_at": "2020-10-23",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095055,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:b28efc460b42c0daaa0221e4ba70c8c6b0784835160f5642669aeeb17c09e077",
+    "text": null,
+    "published_at": "2020-09-02",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095056,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:20930f1b5eb3b71fb3a4f661f5331f89922050ea8de9f4632d74ca68931b0453",
+    "text": null,
+    "published_at": "2020-08-30",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095057,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:43727da274dec00f4c5c71a82eb89534a553c0e5250324e5a3df647f96783335",
+    "text": null,
+    "published_at": "2020-08-10",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095058,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:bc489f3bb2323f227ee387b77209c9fb43cd9c8fa756c42a549c6d8a45a99ef8",
+    "text": null,
+    "published_at": "2020-06-15",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095059,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:60149e441c60223f3578f428a8c4d338280b6feae4dbf4de02a35d291ac96081",
+    "text": null,
+    "published_at": "2020-05-14",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095060,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:83abb42f70f6c5c1e29792acabdb975884e323cd2e538de49eb7ac5cc6cc5fc5",
+    "text": null,
+    "published_at": "2020-04-30",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095061,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:513cc27a1cf8a925137fee7fc87c0595912e56938bb962a906d964df2908f3d4",
+    "text": null,
+    "published_at": "2020-03-22",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "administration",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "finance",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095062,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:70625472ea6ff443db49ccc1e9b07080ee83f8985f93bf62bcdefd8f73ae4bcd",
+    "text": null,
+    "published_at": "2020-03-12",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095063,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:0ed03ab9885bf7c02b49380ab3a4b079dee69964e9fc55cd8e3eaf195136aa2a",
+    "text": null,
+    "published_at": "2020-03-11",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095064,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:dc182a0774d738f74a0ceea6160b3cee6ef7babc1f05c5443ccd6587e7c85344",
+    "text": null,
+    "published_at": "2020-03-02",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095065,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:96ed302b7ab62852b27bb9baadd858c097bd6ee032a9b8eb3443bae46645c498",
+    "text": null,
+    "published_at": "2020-02-25",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095066,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:36fab89f03221edef7cf602b67707f4d0129f465a9db2829f76e88c1177f3af8",
+    "text": null,
+    "published_at": "2020-02-12",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095067,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:e3b475dff339ea865e7cad0d5b0a237e645b3e42972f80b623e11ed8132f58ae",
+    "text": null,
+    "published_at": "2020-02-12",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095068,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:7cf222073129faee2660cfe12f0ca4a16b3bf4ddee834128f8a043be2a706e20",
+    "text": null,
+    "published_at": "2020-02-08",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095069,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:65afde32697132ce4da489bb7771e286b176457a9a79c2f971233282cedbdbbe",
+    "text": null,
+    "published_at": "2020-02-07",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "career",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "student_life",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095070,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:7a81605f80ebf4f66963f34ba6f6407e714c92982b694982465becd93856bfcc",
+    "text": null,
+    "published_at": "2019-12-24",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095071,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:c2d69a8ce03effd97b552ec7b59b925ee65288f818916934bab23349044b6f7b",
+    "text": null,
+    "published_at": "2019-12-22",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095072,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:0720a2d9e4e5f495b81c25a9f9abf889f50e5cf41e8ee156fdfed651c33c4578",
+    "text": null,
+    "published_at": "2019-12-21",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095073,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:204232724b6defeac551150c604bb1d99ae73c981bab46b4629b6af221a720fe",
+    "text": null,
+    "published_at": "2019-12-19",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095074,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:d07063ada6fd0e75ac9b7dfc85b0f15d9488559651381547f1d45a3e483caece",
+    "text": null,
+    "published_at": "2019-10-30",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095075,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:416a3aff7cfc7af3dc79d8c912ca2fa9067f7872dadc74ce5ab31f5344a6e3d2",
+    "text": null,
+    "published_at": "2019-10-12",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095076,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:f1fbdbca35f30c6bdee5e990b98e648daef787274f1a1ed27471ae37692390d9",
+    "text": null,
+    "published_at": "2019-10-08",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "neutral",
+    "approved": false,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095077,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:7eb40980d5c50e1d58e85a2a995518e8a90bd1a91ccb9907acfd005892df99d8",
+    "text": null,
+    "published_at": "2019-10-02",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095078,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:e76988c104922611d41bcacda03c0032b3dcf1050d46b630b06592f709de2e84",
+    "text": null,
+    "published_at": "2019-09-28",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095079,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:7ac65abad75952cc265a91f2d2bd78ee40ca1edae3c0b5aea70dc72534f337eb",
+    "text": null,
+    "published_at": "2019-09-26",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095080,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:bd68124702f45f8d513643590da59134973140c2244e00f8524aa48cc7d9e776",
+    "text": null,
+    "published_at": "2019-09-22",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095081,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:192ace468813168bfbf059ff1c5798b93f3ba789fdb1392390ff840bb8451197",
+    "text": null,
+    "published_at": "2019-09-16",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095082,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:8c52e2d09c990f9196cda34a66140e605323c7007da792aee595b3cd8e84c671",
+    "text": null,
+    "published_at": "2019-09-10",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095083,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:a4ec310fd9fad7b993d6f7437fb4a60125e6871eedda5f245641cbbb046c2b70",
+    "text": null,
+    "published_at": "2019-09-01",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095084,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:9706dda1cb51e7f14d7e106add1de7a16c48a9e4bd363f7cca1a435de75022fb",
+    "text": null,
+    "published_at": "2019-07-03",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "finance",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095085,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:dd4d486179cd93667a186b37e1d6a3850610f4484b0304928297d29cac3ed3de",
+    "text": null,
+    "published_at": "2019-06-14",
+    "collected_at": "2026-12-08",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095086,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:5872f3a888ff5384ab5bb296686cacb4715c9c0f83bfea8148ad335ec16ea44d",
+    "text": null,
+    "published_at": "2018-10-03",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095087,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:1ef05f940b871780b510528c9a3862c45ced74175b2c58e1289e84145400999e",
+    "text": null,
+    "published_at": "2018-06-18",
+    "collected_at": "2026-12-08",
+    "original_score": 4,
+    "original_score_max": 5,
+    "sentiment": "negative",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "dormitory",
+        "sentiment": "negative",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095088,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:2a3a9f4f372cafa5eb6c29cc1d2d12aba1a1ca43a85302ae3e2860bd90e6937b",
+    "text": null,
+    "published_at": "2018-04-16",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095089,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:b3cf4e320669f4ebb9a9563a9582bf8a94bd977527a88d63efdd39e1a6925eb9",
+    "text": null,
+    "published_at": "2018-02-14",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095090,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:c1b3d148355db2890861a7f1502ae49993bc963a9f43cd9a99a06a90cbfbfe10",
+    "text": null,
+    "published_at": "2019-03-02",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "dormitory",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      },
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095091,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:fee5e5e4cbaced74a5c87e754061bce1089e847f9c263351a01971b9cf930585",
+    "text": null,
+    "published_at": "2018-12-07",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095092,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:8155807d56ad847365e27df070a440620fd234368568e9fd3c75c2dbf9d09f3c",
+    "text": null,
+    "published_at": "2018-11-02",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "infrastructure",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095093,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:e9b299aed7e98dda3367a5452775b5e7dbcedac2c834267be4feba9119976b0b",
+    "text": null,
+    "published_at": "2019-05-23",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": []
+  },
+  {
+    "id": 80318095094,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:3fa6416f17f23b136f3c6e9b6d2df9980db9f99a8d03cd631b0c7c14c3b7093a",
+    "text": null,
+    "published_at": "2019-04-27",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
+  },
+  {
+    "id": 80318095095,
+    "university_id": "penzagau",
+    "source": {
+      "id": 806,
+      "platform": "Яндекс Карты",
+      "url": "https://yandex.com/maps/",
+      "terms_checked_at": "2026-12-02"
+    },
+    "source_url": "https://yandex.com/maps/org/1104667449/reviews/",
+    "source_review_id": "penzagau-ymaps-sha256:cc4673a848c692bc34e3dd8878b36693cc5cb4ca6dc810baed96a75cd6160939",
+    "text": null,
+    "published_at": "2019-03-17",
+    "collected_at": "2026-12-08",
+    "original_score": 5,
+    "original_score_max": 5,
+    "sentiment": "positive",
+    "approved": true,
+    "verified": true,
+    "personal_data_removed": true,
+    "display_allowed": false,
+    "aspects": [
+      {
+        "aspect": "teaching",
+        "sentiment": "positive",
+        "approved": true,
+        "context": null
+      }
+    ]
   }
 ]
